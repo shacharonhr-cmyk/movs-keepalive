@@ -1,0 +1,68 @@
+# Runs INSIDE the Composio remote workbench (helpers upload_local_file / run_composio_tool are preloaded).
+# Usage in one workbench call:
+#   import subprocess; exec(subprocess.run(["curl","-sfL",
+#     "https://raw.githubusercontent.com/shacharonhr-cmyk/movs-keepalive/heartflix-engine/engine/uploader_wb.py"],
+#     capture_output=True,text=True).stdout); print(upload_next(1))
+import subprocess, os, json, datetime
+
+BASE = "https://raw.githubusercontent.com/shacharonhr-cmyk/movs-keepalive/heartflix-uploads/"
+STATE = "/mnt/files/heartflix_uploaded.json"
+
+
+def _state():
+    try:
+        return json.load(open(STATE))
+    except Exception:
+        return {"done": {}}
+
+
+def _channel_titles():
+    res, e = run_composio_tool("YOUTUBE_LIST_CHANNEL_VIDEOS", {"mine": True, "maxResults": 50})
+    if e:
+        return None
+    d = res.get("data", res)
+    return {it.get("snippet", {}).get("title", "").strip() for it in d.get("items", [])}
+
+
+def upload_next(n=1):
+    st = _state()
+    r = subprocess.run(["curl", "-sfL", BASE + "manifest.json"], capture_output=True, timeout=60)
+    if r.returncode:
+        return {"result": "no manifest"}
+    man = json.loads(r.stdout)
+    titles = _channel_titles()
+    if titles is None:
+        return {"result": "error", "err": "cannot read channel (quota or auth)"}
+    todo = [m for m in man if m["file"] not in st["done"] and m["title"][:100].strip() not in titles][:n]
+    if not todo:
+        return {"result": "queue empty"}
+    out = []
+    for m in todo:
+        p = "/home/user/" + m["file"]
+        try:
+            subprocess.run(["curl", "-sfL", "-o", p, BASE + m["file"]], timeout=120, check=True)
+        except Exception as ex:
+            out.append({"file": m["file"], "err": "download " + str(ex)[:100]})
+            continue
+        rr, e = upload_local_file(p)
+        if e:
+            out.append({"file": m["file"], "err": "stage " + str(e)[:150]})
+            continue
+        res, e = run_composio_tool("YOUTUBE_MULTIPART_UPLOAD_VIDEO", {
+            "title": m["title"][:100], "description": m["description"], "tags": m["tags"], "categoryId": "1",
+            "privacyStatus": "public",
+            "videoFile": {"name": m["file"], "mimetype": "video/mp4", "s3key": rr["s3key"]}})
+        try:
+            os.remove(p)
+        except Exception:
+            pass
+        if e:
+            out.append({"file": m["file"], "err": str(e)[:300]})
+            break
+        d = res.get("data", res)
+        v = d.get("video", d)
+        st["done"][m["file"]] = {"id": v.get("id"), "at": datetime.datetime.utcnow().isoformat()}
+        json.dump(st, open(STATE, "w"))
+        out.append({"file": m["file"], "id": v.get("id")})
+    left = len([m for m in man if m["file"] not in st["done"]])
+    return {"uploaded": out, "left_in_queue": left}
