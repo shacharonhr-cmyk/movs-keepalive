@@ -1,0 +1,32 @@
+{
+ "id": "07_lemonade_in_the_rain",
+ "title": "A Boy Sold Lemonade In The Rain... Then A Fire Truck Stopped 🚒 #shorts",
+ "voice": "af_heart",
+ "hook": "NOBODY STOPPED... UNTIL A FIRE TRUCK DID",
+ "speed": 1.0,
+ "target": [48, 60],
+ "cast": {
+  "narrator": {"af_heart": 0.75, "af_bella": 0.25},
+  "sam": {"am_puck": 0.5, "af_sky": 0.5},
+  "chief": {"am_onyx": 0.6, "am_michael": 0.4}
+ },
+ "char_speed": {"sam": 1.04, "chief": 0.95},
+ "chars": {
+  "sam": {"type": "human", "age": "child", "skin": "#e8b48f", "hair": "#3b2414", "style": "short_messy", "shirt": "#f2c94c", "pants": "#3f5277", "extras": []},
+  "chief": {"type": "human", "age": "adult", "skin": "#d9a27c", "hair": "#4a3b30", "style": "short", "shirt": "#b8332a", "pants": "#2c2c34", "extras": ["cap", "beard"]},
+  "ff2": {"type": "human", "age": "adult", "skin": "#8d5b3e", "hair": "#1d1510", "style": "buzz", "shirt": "#b8332a", "pants": "#2c2c34", "extras": ["cap"]}
+ },
+ "shots": [
+  {"t": "A seven-year-old boy sold lemonade in the pouring rain... and then, a *fire truck* stopped right in front of him.", "bg": "street", "time": "day", "weather": "rain", "chars": [["sam", 0.5, "sad", "idle", 1]], "cam": "close:sam", "mood": "tense", "tone": "whisper", "sfx": ["rain", "heartbeat"]},
+  {"t": "His name was *Sam*. For three hours, not one car stopped.", "bg": "street", "time": "day", "weather": "rain", "chars": [["sam", 0.5, "sad", "idle", 1]], "cam": "wide", "mood": "sad", "sfx": ["rain", "traffic"]},
+  {"t": "{sam|It's okay... somebody will come.}", "bg": "street", "time": "day", "weather": "rain", "chars": [["sam", 0.5, "hope", "idle", 1]], "cam": "close:sam", "dtone": "whisper", "sfx": ["rain"]},
+  {"t": "Sam wasn't saving for toys. He was saving for a birthday cake... for his *dad*.", "bg": "street", "time": "day", "weather": "rain", "chars": [["sam", 0.5, "sad", "idle", 1]], "cam": "med:sam", "sfx": ["rain"]},
+  {"t": "His dad was a firefighter. Last spring, he ran into a burning building... and never came out.", "bg": "room", "time": "night", "chars": [["sam", 0.5, "cry", "sit", 1]], "cam": "close:sam", "mood": "sad", "sfx": ["heartbeat"]},
+  {"t": "Then the fire truck stopped, and six firefighters stepped out into the rain.", "bg": "street", "time": "day", "weather": "rain", "chars": [["sam", 0.3, "surprised", "idle", 1], ["chief", 0.6, "warm", "walk", -1], ["ff2", 0.8, "warm", "walk", -1]], "cam": "wide", "mood": "tense", "sfx": ["rain", "whoosh"]},
+  {"t": "{chief|How much for all of it, buddy?}", "bg": "street", "time": "day", "weather": "rain", "chars": [["chief", 0.5, "warm", "idle", -1]], "cam": "close:chief", "dtone": "warm", "sfx": ["rain"]},
+  {"t": "Then the chief saw the little name on Sam's jacket. And he froze.", "bg": "street", "time": "day", "weather": "rain", "chars": [["chief", 0.5, "surprised", "idle", -1]], "cam": "close:chief", "sfx": ["rain", "heartbeat"]},
+  {"t": "{chief|You're Mike's boy... aren't you? Your dad saved my life.}", "bg": "street", "time": "day", "weather": "rain", "chars": [["chief", 0.6, "cry", "kneel", -1], ["sam", 0.36, "surprised", "idle", 1]], "cam": "close:chief", "dtone": "cry", "sfx": ["rain"]},
+  {"t": "They bought every single cup. An hour later... they came back with a cake.", "bg": "street", "time": "sunset", "chars": [["sam", 0.32, "joy", "idle", 1], ["chief", 0.55, "joy", "idle", -1], ["ff2", 0.78, "happy", "idle", -1]], "cam": "wide", "mood": "hope", "sfx": ["bell"]},
+  {"t": "Now, every year on his dad's birthday, a fire truck parks outside Sam's house. Follow for more.", "bg": "park", "time": "sunset", "chars": [["sam", 0.4, "joy", "idle", 1], ["chief", 0.62, "joy", "idle", -1]], "cam": "wide", "mood": "joy"}
+ ]
+}

@@ -1,0 +1,590 @@
+{
+ "id": "06_the_wrong_number",
+ "title": "The Wrong Number",
+ "voice": "af_heart",
+ "hook": "SHE CALLED A DEAD MAN'S PHONE... SOMEONE ANSWERED",
+ "speed": 1.0,
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "lily": {
+   "af_sky": 0.7,
+   "af_nova": 0.3
+  },
+  "daniel": {
+   "am_michael": 0.6,
+   "am_fenrir": 0.4
+  },
+  "grandpa": {
+   "am_onyx": 0.7,
+   "bm_george": 0.3
+  },
+  "mom": {
+   "af_sarah": 0.8,
+   "af_heart": 0.2
+  }
+ },
+ "char_speed": {
+  "lily": 1.04,
+  "grandpa": 0.9
+ },
+ "names": [
+  "lily",
+  "daniel",
+  "joe"
+ ],
+ "chars": {
+  "lily": {
+   "type": "human",
+   "age": "child",
+   "skin": "#f1c7a3",
+   "hair": "#6b3a1e",
+   "style": "pigtails",
+   "shirt": "#f39ac0",
+   "pants": "#4a5d8a",
+   "extras": []
+  },
+  "lily_phone": {
+   "type": "human",
+   "age": "child",
+   "skin": "#f1c7a3",
+   "hair": "#6b3a1e",
+   "style": "pigtails",
+   "shirt": "#f39ac0",
+   "pants": "#4a5d8a",
+   "extras": [
+    "phone"
+   ]
+  },
+  "grandpa": {
+   "type": "human",
+   "age": "elder",
+   "skin": "#efc4a0",
+   "hair": "#e2e2e2",
+   "style": "bald_sides",
+   "shirt": "#a33b3b",
+   "pants": "#4a4033",
+   "extras": [
+    "glasses",
+    "beard"
+   ]
+  },
+  "daniel": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#c9926b",
+   "hair": "#2a1d14",
+   "style": "short_messy",
+   "shirt": "#2f4858",
+   "pants": "#30343b",
+   "extras": [
+    "beard_trim"
+   ]
+  },
+  "daniel_phone": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#c9926b",
+   "hair": "#2a1d14",
+   "style": "short_messy",
+   "shirt": "#2f4858",
+   "pants": "#30343b",
+   "extras": [
+    "beard_trim",
+    "phone"
+   ]
+  },
+  "mom": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#f1c7a3",
+   "hair": "#6b3a1e",
+   "style": "long",
+   "shirt": "#6c9a8b",
+   "pants": "#3e3e5e",
+   "extras": []
+  }
+ },
+ "shots": [
+  {
+   "t": "Every night for one year, an eight-year-old girl called a dead man's phone number... and one night, *someone answered*.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "lily_phone",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:lily_phone",
+   "mood": "tense",
+   "tone": "whisper",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "Her name was *Lily*. And the number belonged to her grandpa, Joe.",
+   "bg": "park",
+   "time": "sunset",
+   "chars": [
+    [
+     "grandpa",
+     0.4,
+     "joy",
+     "sit",
+     1
+    ],
+    [
+     "lily",
+     0.62,
+     "joy",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "warm"
+  },
+  {
+   "t": "Every Sunday, he bought her strawberry ice cream and told her the same thing.",
+   "bg": "park",
+   "time": "sunset",
+   "chars": [
+    [
+     "grandpa",
+     0.4,
+     "warm",
+     "sit",
+     1
+    ],
+    [
+     "lily",
+     0.62,
+     "happy",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "med:grandpa"
+  },
+  {
+   "t": "{grandpa|Whenever you need me, kiddo... just call. I'll always pick up.}",
+   "bg": "park",
+   "time": "sunset",
+   "chars": [
+    [
+     "grandpa",
+     0.5,
+     "warm",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:grandpa",
+   "dtone": "warm"
+  },
+  {
+   "t": "Last winter, Grandpa Joe got sick. And in February... he was gone.",
+   "bg": "hospital",
+   "time": "night",
+   "chars": [
+    [
+     "lily",
+     0.4,
+     "cry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:lily",
+   "mood": "sad",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "But Lily didn't stop calling.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "lily_phone",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "med:lily_phone"
+  },
+  {
+   "t": "Every night, after her mom fell asleep, she left him a message.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "lily_phone",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "tone": "whisper"
+  },
+  {
+   "t": "{lily|Hi Grandpa. I got a gold star today. I miss you. Goodnight.}",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "lily_phone",
+     0.5,
+     "warm",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:lily_phone",
+   "dtone": "whisper"
+  },
+  {
+   "t": "What Lily didn't know... was that the phone company had given Grandpa's number to someone new.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "daniel_phone",
+     0.5,
+     "surprised",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "tense",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "t": "A thirty-four-year-old man named *Daniel*. And he heard every single message.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "daniel_phone",
+     0.5,
+     "sad",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "close:daniel_phone"
+  },
+  {
+   "t": "Daniel lived alone. He had lost his own father, and never got to say goodbye.",
+   "bg": "stairs",
+   "time": "night",
+   "chars": [
+    [
+     "daniel",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "med:daniel",
+   "mood": "sad"
+  },
+  {
+   "t": "He couldn't bring himself to delete her messages. Some nights, he played them twice.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "daniel_phone",
+     0.5,
+     "cry",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "close:daniel_phone"
+  },
+  {
+   "t": "Then, one night, Lily's voice sounded different.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "lily_phone",
+     0.5,
+     "cry",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:lily_phone",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "{lily|Grandpa, tomorrow is my school play. Everyone's family is coming. I saved you a seat in the front row... please come.}",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "lily_phone",
+     0.5,
+     "cry",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:lily_phone",
+   "dtone": "cry"
+  },
+  {
+   "t": "Daniel stared at his phone for an hour. Then... he called back.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "daniel_phone",
+     0.5,
+     "scared",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "med:daniel_phone",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "But he didn't call Lily. He called her *mom*.",
+   "bg": "hallway",
+   "time": "night",
+   "chars": [
+    [
+     "mom",
+     0.5,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:mom",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "t": "He told her everything. About the messages. About the gold stars. About the empty seat.",
+   "bg": "hallway",
+   "time": "night",
+   "chars": [
+    [
+     "mom",
+     0.5,
+     "cry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "med:mom",
+   "mood": "sad"
+  },
+  {
+   "t": "{mom|She never told me... she never told me she was still calling him.}",
+   "bg": "hallway",
+   "time": "night",
+   "chars": [
+    [
+     "mom",
+     0.5,
+     "cry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:mom",
+   "dtone": "cry"
+  },
+  {
+   "t": "The next evening, the school play began. And in the front row... the seat was still empty.",
+   "bg": "stage",
+   "time": "day",
+   "chars": [
+    [
+     "lily",
+     0.5,
+     "sad",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:lily",
+   "mood": "tense",
+   "sfx": [
+    "crowd"
+   ]
+  },
+  {
+   "t": "Lily looked at the door one last time. And then, it opened.",
+   "bg": "stage",
+   "time": "day",
+   "chars": [
+    [
+     "lily",
+     0.5,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:lily",
+   "sfx": [
+    "whoosh",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "Her mom walked in, holding the hand of a man Lily had never seen before.",
+   "bg": "stage",
+   "time": "day",
+   "chars": [
+    [
+     "mom",
+     0.4,
+     "warm",
+     "walk",
+     1
+    ],
+    [
+     "daniel",
+     0.6,
+     "warm",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "hope"
+  },
+  {
+   "t": "After the show, he knelt down in front of her.",
+   "bg": "stage",
+   "time": "day",
+   "chars": [
+    [
+     "daniel",
+     0.62,
+     "warm",
+     "kneel",
+     -1
+    ],
+    [
+     "lily",
+     0.36,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "wide"
+  },
+  {
+   "t": "{daniel|Hi, Lily. I'm not your grandpa. But I've been listening to you for a whole year. And I think he'd be so proud of you.}",
+   "bg": "stage",
+   "time": "day",
+   "chars": [
+    [
+     "daniel",
+     0.5,
+     "cry",
+     "kneel",
+     -1
+    ]
+   ],
+   "cam": "close:daniel",
+   "dtone": "warm"
+  },
+  {
+   "t": "Lily threw her arms around him. Then she whispered something that made him cry.",
+   "bg": "stage",
+   "time": "day",
+   "chars": [
+    [
+     "lily",
+     0.42,
+     "cry",
+     "idle",
+     1
+    ],
+    [
+     "daniel",
+     0.6,
+     "cry",
+     "kneel",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "t": "{lily|Grandpa said he'd always pick up. I guess he sent you.}",
+   "bg": "stage",
+   "time": "day",
+   "chars": [
+    [
+     "lily",
+     0.5,
+     "joy",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:lily",
+   "mood": "joy",
+   "dtone": "warm"
+  },
+  {
+   "t": "Today, Daniel still has that number. And every Sunday, it rings. Sometimes the wrong number reaches exactly the right person. Follow for more.",
+   "bg": "park",
+   "time": "sunset",
+   "chars": [
+    [
+     "daniel",
+     0.38,
+     "joy",
+     "sit",
+     1
+    ],
+    [
+     "lily",
+     0.6,
+     "joy",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide"
+  }
+ ]
+}

@@ -1,0 +1,3368 @@
+[
+ {
+  "id": "01_the_dog_who_waited",
+  "title": "The Dog Who Waited",
+  "voice": "af_heart",
+  "hook": "HE WAITED 41 DAYS",
+  "chars": {
+   "walter": {
+    "type": "human",
+    "age": "elder",
+    "skin": "#e8b896",
+    "hair": "#d9d9d9",
+    "style": "bald_sides",
+    "shirt": "#6b4f3a",
+    "pants": "#3b3f4a",
+    "extras": [
+     "glasses",
+     "cap",
+     "cane"
+    ],
+    "cap": "#4a5a3c"
+   },
+   "biscuit": {
+    "type": "dog",
+    "fur": "#c98a4b",
+    "fur2": "#f2dcc0",
+    "ears": "#8a5a2e",
+    "collar": "#c0392b"
+   },
+   "mia": {
+    "type": "human",
+    "age": "child",
+    "skin": "#c68c64",
+    "hair": "#2b1a12",
+    "style": "pigtails",
+    "shirt": "#e84a6b",
+    "pants": "#2f4f7f",
+    "extras": [
+     "backpack"
+    ],
+    "bag": "#f2b134"
+   }
+  },
+  "shots": [
+   {
+    "t": "Every evening at exactly five o'clock, a little dog sat at this bus stop... and refused to leave.",
+    "bg": "busstop",
+    "time": "sunset",
+    "chars": [
+     [
+      "biscuit",
+      0.5,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:biscuit",
+    "mood": "sad",
+    "sfx": [
+     "traffic"
+    ]
+   },
+   {
+    "t": "His name was *Biscuit*. And he was waiting for the only person who ever loved him.",
+    "bg": "busstop",
+    "time": "sunset",
+    "chars": [
+     [
+      "biscuit",
+      0.5,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "wide"
+   },
+   {
+    "t": "That person was *Walter*, an eighty-year-old widower who lived alone at the end of the street.",
+    "bg": "street",
+    "time": "day",
+    "chars": [
+     [
+      "walter",
+      0.45,
+      "warm",
+      "walk",
+      1
+     ],
+     [
+      "biscuit",
+      0.62,
+      "happy",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "med:walter",
+    "mood": "warm",
+    "sfx": [
+     "birds"
+    ]
+   },
+   {
+    "t": "Ten years ago, Walter found Biscuit shivering in a cardboard box behind the grocery store.",
+    "bg": "street",
+    "time": "night",
+    "weather": "rain",
+    "chars": [
+     [
+      "biscuit",
+      0.5,
+      "scared",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:biscuit",
+    "sfx": [
+     "rain"
+    ]
+   },
+   {
+    "t": "Since that night, they had never spent a single day apart.",
+    "bg": "park",
+    "time": "day",
+    "chars": [
+     [
+      "walter",
+      0.4,
+      "happy",
+      "sit",
+      1
+     ],
+     [
+      "biscuit",
+      0.6,
+      "happy",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "sfx": [
+     "birds"
+    ]
+   },
+   {
+    "t": "Every morning, Biscuit walked Walter to the bus. Every evening, he waited for him to come home.",
+    "bg": "busstop",
+    "time": "day",
+    "chars": [
+     [
+      "walter",
+      0.42,
+      "warm",
+      "idle",
+      1
+     ],
+     [
+      "biscuit",
+      0.6,
+      "happy",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "med:walter",
+    "sfx": [
+     "traffic"
+    ]
+   },
+   {
+    "t": "But one cold Tuesday, the five o'clock bus arrived... and Walter was *not* on it.",
+    "bg": "busstop",
+    "time": "sunset",
+    "chars": [
+     [
+      "biscuit",
+      0.5,
+      "surprised",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:biscuit",
+    "mood": "tense",
+    "sfx": [
+     "whoosh",
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "Biscuit didn't know that Walter had collapsed that morning, and was rushed to the hospital.",
+    "bg": "hospital",
+    "time": "night",
+    "chars": [
+     [
+      "walter",
+      0.5,
+      "sad",
+      "bed",
+      1
+     ]
+    ],
+    "cam": "med:walter",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "So he waited. One day. Then two. Then a week.",
+    "bg": "busstop",
+    "time": "night",
+    "chars": [
+     [
+      "biscuit",
+      0.5,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "sad",
+    "sfx": [
+     "traffic"
+    ]
+   },
+   {
+    "t": "Neighbors tried to take him inside, but every time, he slipped away and ran back to the bus stop.",
+    "bg": "street",
+    "time": "day",
+    "chars": [
+     [
+      "biscuit",
+      0.5,
+      "scared",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "med:biscuit",
+    "sfx": [
+     "whoosh"
+    ]
+   },
+   {
+    "t": "When the rain came, he waited in the rain.",
+    "bg": "busstop",
+    "time": "night",
+    "weather": "rain",
+    "chars": [
+     [
+      "biscuit",
+      0.5,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:biscuit",
+    "sfx": [
+     "rain",
+     "thunder"
+    ]
+   },
+   {
+    "t": "When the snow came, he waited in the snow.",
+    "bg": "busstop",
+    "time": "day",
+    "weather": "snow",
+    "chars": [
+     [
+      "biscuit",
+      0.5,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "sfx": [
+     "wind"
+    ]
+   },
+   {
+    "t": "People started calling him *the dog who waited*. But only one person did something about it.",
+    "bg": "busstop",
+    "time": "day",
+    "weather": "snow",
+    "chars": [
+     [
+      "biscuit",
+      0.62,
+      "sad",
+      "sit",
+      -1
+     ],
+     [
+      "mia",
+      0.38,
+      "sad",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "warm",
+    "sfx": [
+     "wind"
+    ]
+   },
+   {
+    "t": "A nine-year-old girl named *Mia* started bringing him food every day on her way home from school.",
+    "bg": "busstop",
+    "time": "day",
+    "chars": [
+     [
+      "mia",
+      0.4,
+      "warm",
+      "kneel",
+      1
+     ],
+     [
+      "biscuit",
+      0.6,
+      "warm",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "med:mia"
+   },
+   {
+    "t": "And one afternoon, she noticed the name on his collar. *Walter*.",
+    "bg": "busstop",
+    "time": "day",
+    "chars": [
+     [
+      "mia",
+      0.4,
+      "surprised",
+      "kneel",
+      1
+     ],
+     [
+      "biscuit",
+      0.6,
+      "warm",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "close:mia",
+    "sfx": [
+     "bell"
+    ]
+   },
+   {
+    "t": "Mia searched for days, until she found an old man in room 214 of the city hospital.",
+    "bg": "hospital",
+    "time": "day",
+    "chars": [
+     [
+      "walter",
+      0.62,
+      "sad",
+      "bed",
+      -1
+     ],
+     [
+      "mia",
+      0.3,
+      "warm",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "tense",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "Walter had stopped eating. The doctors said he had simply given up. He believed he had nothing left to go home to.",
+    "bg": "hospital",
+    "time": "day",
+    "chars": [
+     [
+      "walter",
+      0.55,
+      "cry",
+      "bed",
+      -1
+     ]
+    ],
+    "cam": "close:walter",
+    "mood": "sad"
+   },
+   {
+    "t": "Then Mia held up her phone. A photo. A little dog... sitting in the snow... at *his* bus stop.",
+    "bg": "hospital",
+    "time": "day",
+    "chars": [
+     [
+      "walter",
+      0.62,
+      "surprised",
+      "bed",
+      -1
+     ],
+     [
+      "mia",
+      0.32,
+      "warm",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "med:walter",
+    "sfx": [
+     "bell"
+    ]
+   },
+   {
+    "t": "The old man started crying. *He's still waiting for me?* he whispered.",
+    "bg": "hospital",
+    "time": "day",
+    "chars": [
+     [
+      "walter",
+      0.55,
+      "cry",
+      "bed",
+      -1
+     ]
+    ],
+    "cam": "close:walter",
+    "mood": "hope"
+   },
+   {
+    "t": "From that day, Walter ate every meal. He walked a little further every morning. He had a reason to fight.",
+    "bg": "hospital",
+    "time": "day",
+    "chars": [
+     [
+      "walter",
+      0.5,
+      "hope",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "med:walter"
+   },
+   {
+    "t": "Forty-one days after he disappeared, the five o'clock bus stopped... and the doors opened.",
+    "bg": "busstop",
+    "time": "sunset",
+    "chars": [
+     [
+      "biscuit",
+      0.6,
+      "surprised",
+      "sit",
+      -1
+     ]
+    ],
+    "cam": "close:biscuit",
+    "mood": "tense",
+    "sfx": [
+     "heartbeat",
+     "whoosh"
+    ]
+   },
+   {
+    "t": "Biscuit ran so fast he almost knocked Walter over.",
+    "bg": "busstop",
+    "time": "sunset",
+    "chars": [
+     [
+      "walter",
+      0.38,
+      "joy",
+      "idle",
+      1
+     ],
+     [
+      "biscuit",
+      0.55,
+      "joy",
+      "jump",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "joy",
+    "sfx": [
+     "bark"
+    ]
+   },
+   {
+    "t": "And standing next to them, smiling, was Mia, the girl who refused to let a good dog wait alone.",
+    "bg": "busstop",
+    "time": "sunset",
+    "chars": [
+     [
+      "walter",
+      0.3,
+      "joy",
+      "idle",
+      1
+     ],
+     [
+      "biscuit",
+      0.48,
+      "joy",
+      "jump",
+      1
+     ],
+     [
+      "mia",
+      0.7,
+      "joy",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide"
+   },
+   {
+    "t": "Today, Biscuit doesn't wait at the bus stop anymore. Now, he walks two people home.",
+    "bg": "street",
+    "time": "sunset",
+    "chars": [
+     [
+      "walter",
+      0.35,
+      "joy",
+      "walk",
+      1
+     ],
+     [
+      "biscuit",
+      0.52,
+      "joy",
+      "walk",
+      1
+     ],
+     [
+      "mia",
+      0.68,
+      "joy",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "sfx": [
+     "birds"
+    ]
+   },
+   {
+    "t": "Would *you* have waited forty-one days? Follow for more stories that touch the heart.",
+    "bg": "street",
+    "time": "sunset",
+    "chars": [
+     [
+      "walter",
+      0.35,
+      "joy",
+      "walk",
+      1
+     ],
+     [
+      "biscuit",
+      0.52,
+      "joy",
+      "walk",
+      1
+     ],
+     [
+      "mia",
+      0.68,
+      "joy",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "wide"
+   }
+  ]
+ },
+ {
+  "id": "02_the_sandwich",
+  "title": "The Boy Who Gave Away His Lunch",
+  "voice": "am_michael",
+  "hook": "THEY LAUGHED AT HIM...",
+  "chars": {
+   "leo": {
+    "type": "human",
+    "age": "child",
+    "skin": "#f1c7a3",
+    "hair": "#8a5a2b",
+    "style": "curly",
+    "shirt": "#f2c230",
+    "pants": "#3a5a8c",
+    "extras": [
+     "patch"
+    ]
+   },
+   "sam": {
+    "type": "human",
+    "age": "adult",
+    "skin": "#8d5a3b",
+    "hair": "#2a2a2a",
+    "style": "short",
+    "shirt": "#5a5f63",
+    "pants": "#3d3a33",
+    "extras": [
+     "beard",
+     "beanie"
+    ],
+    "beanie": "#7a2f2f"
+   },
+   "kid1": {
+    "type": "human",
+    "age": "child",
+    "skin": "#e8b896",
+    "hair": "#d8b24a",
+    "style": "spiky",
+    "shirt": "#2f7fd1",
+    "pants": "#2d2d2d",
+    "extras": []
+   },
+   "kid2": {
+    "type": "human",
+    "age": "child",
+    "skin": "#b5774f",
+    "hair": "#1a1a1a",
+    "style": "ponytail",
+    "shirt": "#9b59b6",
+    "pants": "#333355",
+    "extras": []
+   },
+   "sam_chef": {
+    "type": "human",
+    "age": "adult",
+    "skin": "#8d5a3b",
+    "hair": "#2a2a2a",
+    "style": "short",
+    "shirt": "#f5f5f5",
+    "pants": "#2b2b2b",
+    "extras": [
+     "beard_trim",
+     "chef"
+    ]
+   }
+  },
+  "shots": [
+   {
+    "t": "Every day at lunch, Leo walked to the school fence... and gave his only sandwich to a stranger.",
+    "bg": "school",
+    "time": "day",
+    "chars": [
+     [
+      "leo",
+      0.45,
+      "warm",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "med:leo",
+    "mood": "warm",
+    "sfx": [
+     "birds"
+    ]
+   },
+   {
+    "t": "Leo was eight years old. He wore the same yellow hoodie every single day, with a *patch* on the elbow.",
+    "bg": "school",
+    "time": "day",
+    "chars": [
+     [
+      "leo",
+      0.5,
+      "neutral",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:leo"
+   },
+   {
+    "t": "His mom worked two jobs. Sometimes, that sandwich was the only food he had all day.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "leo",
+      0.5,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "med:leo",
+    "mood": "sad"
+   },
+   {
+    "t": "The stranger was a homeless man named *Sam*, who slept on a bench across from the school.",
+    "bg": "park",
+    "time": "day",
+    "chars": [
+     [
+      "sam",
+      0.5,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "med:sam",
+    "sfx": [
+     "wind"
+    ]
+   },
+   {
+    "t": "Leo didn't say much. He just pushed his sandwich through the fence and said, *you need it more than me.*",
+    "bg": "school",
+    "time": "day",
+    "chars": [
+     [
+      "leo",
+      0.38,
+      "warm",
+      "idle",
+      1
+     ],
+     [
+      "sam",
+      0.66,
+      "surprised",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "warm"
+   },
+   {
+    "t": "But the other kids noticed. And kids can be *cruel*.",
+    "bg": "school",
+    "time": "day",
+    "chars": [
+     [
+      "kid1",
+      0.3,
+      "angry",
+      "idle",
+      1
+     ],
+     [
+      "kid2",
+      0.7,
+      "angry",
+      "idle",
+      -1
+     ],
+     [
+      "leo",
+      0.5,
+      "scared",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "tense",
+    "sfx": [
+     "crowd"
+    ]
+   },
+   {
+    "t": "They called him *Trash Boy*. They said he smelled like the street. They laughed every time he walked past.",
+    "bg": "school",
+    "time": "day",
+    "chars": [
+     [
+      "kid1",
+      0.25,
+      "laugh",
+      "idle",
+      1
+     ],
+     [
+      "leo",
+      0.5,
+      "sad",
+      "idle",
+      1
+     ],
+     [
+      "kid2",
+      0.75,
+      "laugh",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "close:leo",
+    "sfx": [
+     "crowd"
+    ]
+   },
+   {
+    "t": "Leo cried in the bathroom more than once. But the next day, he went back to the fence anyway.",
+    "bg": "school",
+    "time": "day",
+    "chars": [
+     [
+      "leo",
+      0.5,
+      "cry",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:leo",
+    "mood": "sad"
+   },
+   {
+    "t": "For two hundred days, he never missed a single lunch.",
+    "bg": "school",
+    "time": "sunset",
+    "chars": [
+     [
+      "leo",
+      0.38,
+      "warm",
+      "idle",
+      1
+     ],
+     [
+      "sam",
+      0.66,
+      "warm",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide"
+   },
+   {
+    "t": "Then one Monday, Leo walked to the fence... and Sam was *gone*.",
+    "bg": "park",
+    "time": "day",
+    "weather": "rain",
+    "chars": [
+     [
+      "leo",
+      0.5,
+      "surprised",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:leo",
+    "mood": "tense",
+    "sfx": [
+     "rain",
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "His bench was empty. Leo waited for weeks, but Sam never came back.",
+    "bg": "park",
+    "time": "day",
+    "weather": "rain",
+    "chars": [
+     [
+      "leo",
+      0.5,
+      "sad",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "sfx": [
+     "rain"
+    ]
+   },
+   {
+    "t": "Two years later, the school announced a surprise guest for the end-of-year assembly.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "kid1",
+      0.25,
+      "neutral",
+      "idle",
+      1
+     ],
+     [
+      "leo",
+      0.5,
+      "neutral",
+      "idle",
+      1
+     ],
+     [
+      "kid2",
+      0.75,
+      "neutral",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "tense",
+    "sfx": [
+     "crowd"
+    ]
+   },
+   {
+    "t": "A man in a white chef's jacket walked onto the stage.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "sam_chef",
+      0.5,
+      "neutral",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "med:sam_chef",
+    "sfx": [
+     "applause"
+    ]
+   },
+   {
+    "t": "He looked out at the crowd, and his voice started shaking.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "sam_chef",
+      0.5,
+      "sad",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:sam_chef",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "*Two years ago, I had lost everything. My job. My home. My hope.*",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "sam_chef",
+      0.5,
+      "cry",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:sam_chef",
+    "mood": "sad"
+   },
+   {
+    "t": "*And every day, a little boy in a yellow hoodie gave me his lunch. He kept me alive.*",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "sam_chef",
+      0.5,
+      "cry",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "med:sam_chef"
+   },
+   {
+    "t": "The whole room went silent. Every head slowly turned... to Leo.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "kid1",
+      0.25,
+      "surprised",
+      "idle",
+      1
+     ],
+     [
+      "leo",
+      0.5,
+      "surprised",
+      "idle",
+      1
+     ],
+     [
+      "kid2",
+      0.75,
+      "surprised",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "close:leo",
+    "mood": "tense",
+    "sfx": [
+     "whoosh"
+    ]
+   },
+   {
+    "t": "It was *Sam*. Clean shaven, healthy, and smiling through his tears.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "sam_chef",
+      0.5,
+      "joy",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:sam_chef",
+    "mood": "hope",
+    "sfx": [
+     "bell"
+    ]
+   },
+   {
+    "t": "He said Leo's kindness gave him the strength to get help, and start cooking again.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "sam_chef",
+      0.5,
+      "warm",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "med:sam_chef"
+   },
+   {
+    "t": "Then he announced that his restaurant would pay for Leo's entire education. All the way through college.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "sam_chef",
+      0.62,
+      "joy",
+      "idle",
+      -1
+     ],
+     [
+      "leo",
+      0.36,
+      "cry",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "joy",
+    "sfx": [
+     "applause"
+    ]
+   },
+   {
+    "t": "The kids who once called him Trash Boy stood up... and *clapped* the loudest.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "kid1",
+      0.25,
+      "joy",
+      "idle",
+      1
+     ],
+     [
+      "leo",
+      0.5,
+      "joy",
+      "idle",
+      1
+     ],
+     [
+      "kid2",
+      0.75,
+      "joy",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "sfx": [
+     "applause"
+    ]
+   },
+   {
+    "t": "And the name of Sam's restaurant? It's called *The Yellow Hoodie*.",
+    "bg": "street",
+    "time": "night",
+    "chars": [
+     [
+      "sam_chef",
+      0.4,
+      "joy",
+      "idle",
+      1
+     ],
+     [
+      "leo",
+      0.6,
+      "joy",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "sign": "THE YELLOW HOODIE"
+   },
+   {
+    "t": "Never underestimate a small act of kindness. Follow for more stories like this.",
+    "bg": "street",
+    "time": "night",
+    "chars": [
+     [
+      "sam_chef",
+      0.4,
+      "joy",
+      "idle",
+      1
+     ],
+     [
+      "leo",
+      0.6,
+      "joy",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "med:leo",
+    "sign": "THE YELLOW HOODIE"
+   }
+  ],
+  "speed": 1.0
+ },
+ {
+  "id": "03_dinner_for_two",
+  "title": "Dinner For Two",
+  "voice": "af_heart",
+  "hook": "DINNER FOR TWO. EVERY SUNDAY.",
+  "chars": {
+   "rose": {
+    "type": "human",
+    "age": "elder",
+    "skin": "#f0c9a8",
+    "hair": "#e6e6e6",
+    "style": "bun",
+    "shirt": "#7a5c99",
+    "pants": "#4a3b5c",
+    "extras": [
+     "glasses",
+     "shawl"
+    ],
+    "shawl": "#c9a0a0"
+   },
+   "max": {
+    "type": "human",
+    "age": "teen",
+    "skin": "#d9a37a",
+    "hair": "#3b2414",
+    "style": "short_messy",
+    "shirt": "#2e8b57",
+    "pants": "#2b2b38",
+    "extras": [
+     "cap_back"
+    ],
+    "cap": "#e74c3c"
+   }
+  },
+  "shots": [
+   {
+    "t": "For three years, an old woman ordered dinner for two every Sunday night... but she always ate *alone*.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "rose",
+      0.4,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "med:rose",
+    "mood": "sad",
+    "table": true
+   },
+   {
+    "t": "Her name was *Rose*. She was eighty-one, and she lived on the sixth floor of an old apartment building.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "rose",
+      0.4,
+      "neutral",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:rose",
+    "table": true
+   },
+   {
+    "t": "Her neighbors walked past her every day without saying a word. Some of them didn't even know her name.",
+    "bg": "hallway",
+    "time": "day",
+    "chars": [
+     [
+      "rose",
+      0.5,
+      "sad",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "sfx": [
+     "door"
+    ]
+   },
+   {
+    "t": "The delivery boy was a seventeen-year-old named *Max*. Every Sunday, he carried two meals up six flights of stairs.",
+    "bg": "hallway",
+    "time": "night",
+    "chars": [
+     [
+      "max",
+      0.5,
+      "neutral",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "med:max",
+    "mood": "warm"
+   },
+   {
+    "t": "And every Sunday, he saw the same thing. A table set for two. An empty chair. A plate nobody touched.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "rose",
+      0.38,
+      "warm",
+      "sit",
+      1
+     ],
+     [
+      "max",
+      0.72,
+      "neutral",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "table": true
+   },
+   {
+    "t": "One night, he finally asked. *Who's the second meal for?*",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "max",
+      0.72,
+      "surprised",
+      "idle",
+      -1
+     ],
+     [
+      "rose",
+      0.38,
+      "warm",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:max",
+    "table": true
+   },
+   {
+    "t": "Rose just smiled and said, *for someone who needs it.*",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "rose",
+      0.38,
+      "warm",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:rose",
+    "table": true,
+    "sfx": [
+     "bell"
+    ]
+   },
+   {
+    "t": "Max thought she was just lonely. Maybe a little confused. He didn't ask again.",
+    "bg": "hallway",
+    "time": "night",
+    "chars": [
+     [
+      "max",
+      0.5,
+      "neutral",
+      "walk",
+      -1
+     ]
+    ],
+    "cam": "med:max"
+   },
+   {
+    "t": "What nobody knew was that Max had his own secret.",
+    "bg": "stairs",
+    "time": "night",
+    "chars": [
+     [
+      "max",
+      0.5,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "tense",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "His father had left. His mother worked nights. Most evenings, Max ate cold fries alone in a stairwell, between deliveries.",
+    "bg": "stairs",
+    "time": "night",
+    "chars": [
+     [
+      "max",
+      0.5,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:max",
+    "mood": "sad"
+   },
+   {
+    "t": "Nobody had cooked him a real meal in years.",
+    "bg": "stairs",
+    "time": "night",
+    "chars": [
+     [
+      "max",
+      0.5,
+      "cry",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:max"
+   },
+   {
+    "t": "Then one Sunday, Max knocked on Rose's door... and nobody answered.",
+    "bg": "hallway",
+    "time": "night",
+    "chars": [
+     [
+      "max",
+      0.5,
+      "scared",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:max",
+    "mood": "tense",
+    "sfx": [
+     "door",
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "He knocked again. Louder. Silence.",
+    "bg": "hallway",
+    "time": "night",
+    "chars": [
+     [
+      "max",
+      0.5,
+      "scared",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "med:max",
+    "sfx": [
+     "door"
+    ]
+   },
+   {
+    "t": "The door was unlocked. Inside, the table was set for two... and Rose was lying on the floor.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "max",
+      0.68,
+      "scared",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "table": true,
+    "sfx": [
+     "whoosh",
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "Max called for help and held her hand until the ambulance came. He stayed at the hospital all night.",
+    "bg": "hospital",
+    "time": "night",
+    "chars": [
+     [
+      "rose",
+      0.6,
+      "sad",
+      "bed",
+      -1
+     ],
+     [
+      "max",
+      0.32,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "sad",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "When Rose finally opened her eyes, she squeezed his hand and whispered something he would never forget.",
+    "bg": "hospital",
+    "time": "day",
+    "chars": [
+     [
+      "rose",
+      0.6,
+      "warm",
+      "bed",
+      -1
+     ]
+    ],
+    "cam": "close:rose",
+    "mood": "hope"
+   },
+   {
+    "t": "*Three years ago, I saw a boy eating alone in my stairwell. Cold food. Every night.*",
+    "bg": "hospital",
+    "time": "day",
+    "chars": [
+     [
+      "rose",
+      0.6,
+      "warm",
+      "bed",
+      -1
+     ]
+    ],
+    "cam": "close:rose"
+   },
+   {
+    "t": "*I was too shy to invite you in. So I ordered for two... and hoped one day you would stay.*",
+    "bg": "hospital",
+    "time": "day",
+    "chars": [
+     [
+      "rose",
+      0.6,
+      "cry",
+      "bed",
+      -1
+     ],
+     [
+      "max",
+      0.32,
+      "surprised",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:max",
+    "sfx": [
+     "bell"
+    ]
+   },
+   {
+    "t": "The second plate was never for a stranger. It was always... for *him*.",
+    "bg": "hospital",
+    "time": "day",
+    "chars": [
+     [
+      "max",
+      0.4,
+      "cry",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:max"
+   },
+   {
+    "t": "Max cried like a little boy. For three years, someone had been taking care of him, and he never even knew.",
+    "bg": "hospital",
+    "time": "day",
+    "chars": [
+     [
+      "rose",
+      0.6,
+      "warm",
+      "bed",
+      -1
+     ],
+     [
+      "max",
+      0.32,
+      "cry",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "wide"
+   },
+   {
+    "t": "Now, every Sunday night, the table is still set for two.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "rose",
+      0.35,
+      "joy",
+      "sit",
+      1
+     ],
+     [
+      "max",
+      0.65,
+      "joy",
+      "sit",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "joy",
+    "table": true
+   },
+   {
+    "t": "But the second chair is never empty anymore.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "rose",
+      0.35,
+      "joy",
+      "sit",
+      1
+     ],
+     [
+      "max",
+      0.65,
+      "joy",
+      "sit",
+      -1
+     ]
+    ],
+    "cam": "med:max",
+    "table": true
+   },
+   {
+    "t": "Sometimes family isn't who you're born with. It's who sets a plate for you. Follow for more.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "rose",
+      0.35,
+      "joy",
+      "sit",
+      1
+     ],
+     [
+      "max",
+      0.65,
+      "joy",
+      "sit",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "table": true
+   }
+  ]
+ },
+ {
+  "id": "04_the_boy_behind_me",
+  "title": "The Boy Who Followed Me Home",
+  "voice": "am_michael",
+  "hook": "HE FOLLOWED ME HOME. EVERY DAY.",
+  "chars": {
+   "noah": {
+    "type": "human",
+    "age": "child",
+    "skin": "#f3d0b0",
+    "hair": "#c9772f",
+    "style": "short_messy",
+    "shirt": "#4aa3df",
+    "pants": "#36454f",
+    "extras": [
+     "glasses",
+     "backpack"
+    ],
+    "bag": "#2e7d32"
+   },
+   "brick": {
+    "type": "human",
+    "age": "teen",
+    "skin": "#7a4a2e",
+    "hair": "#111111",
+    "style": "buzz",
+    "shirt": "#262626",
+    "pants": "#1f2a3a",
+    "extras": [
+     "scar",
+     "hood_jacket"
+    ],
+    "big": 1.18
+   },
+   "bully1": {
+    "type": "human",
+    "age": "teen",
+    "skin": "#e8b896",
+    "hair": "#b8862f",
+    "style": "spiky",
+    "shirt": "#b03a2e",
+    "pants": "#2d2d2d",
+    "extras": []
+   },
+   "bully2": {
+    "type": "human",
+    "age": "teen",
+    "skin": "#d9a37a",
+    "hair": "#3b2414",
+    "style": "short",
+    "shirt": "#7d8c2e",
+    "pants": "#333333",
+    "extras": [
+     "cap_back"
+    ],
+    "cap": "#222222"
+   },
+   "mom": {
+    "type": "human",
+    "age": "adult",
+    "skin": "#f3d0b0",
+    "hair": "#c9772f",
+    "style": "long",
+    "shirt": "#d98aa5",
+    "pants": "#3e3e5e",
+    "extras": []
+   },
+   "noah_adult": {
+    "type": "human",
+    "age": "adult",
+    "skin": "#f3d0b0",
+    "hair": "#c9772f",
+    "style": "short_messy",
+    "shirt": "#4aa3df",
+    "pants": "#36454f",
+    "extras": [
+     "glasses"
+    ]
+   }
+  },
+  "shots": [
+   {
+    "t": "Every day after school, the scariest kid in town followed me home. And I never knew why.",
+    "bg": "street",
+    "time": "sunset",
+    "chars": [
+     [
+      "noah",
+      0.35,
+      "scared",
+      "walk",
+      1
+     ],
+     [
+      "brick",
+      0.75,
+      "neutral",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "tense",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "My name is *Noah*. I was nine years old, the smallest boy in my class, with thick glasses and a voice that shook when I talked.",
+    "bg": "school",
+    "time": "day",
+    "chars": [
+     [
+      "noah",
+      0.5,
+      "neutral",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:noah",
+    "mood": "sad"
+   },
+   {
+    "t": "Every afternoon, two older boys waited for me by the gate.",
+    "bg": "school",
+    "time": "day",
+    "chars": [
+     [
+      "bully1",
+      0.3,
+      "angry",
+      "idle",
+      1
+     ],
+     [
+      "bully2",
+      0.7,
+      "angry",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "tense"
+   },
+   {
+    "t": "They took my lunch money. They threw my backpack in puddles. Once, they broke my glasses and laughed while I searched the ground.",
+    "bg": "street",
+    "time": "day",
+    "weather": "rain",
+    "chars": [
+     [
+      "bully1",
+      0.25,
+      "laugh",
+      "idle",
+      1
+     ],
+     [
+      "noah",
+      0.5,
+      "cry",
+      "kneel",
+      1
+     ],
+     [
+      "bully2",
+      0.75,
+      "laugh",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "sfx": [
+     "rain",
+     "crowd"
+    ]
+   },
+   {
+    "t": "I never told my mom. She already had enough to worry about.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "noah",
+      0.5,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:noah",
+    "mood": "sad"
+   },
+   {
+    "t": "Then, one day, someone new started walking behind me.",
+    "bg": "street",
+    "time": "sunset",
+    "chars": [
+     [
+      "noah",
+      0.35,
+      "scared",
+      "walk",
+      1
+     ],
+     [
+      "brick",
+      0.72,
+      "neutral",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "tense",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "Everyone called him *Brick*. He was fifteen, twice my size, with a scar across his eyebrow.",
+    "bg": "street",
+    "time": "sunset",
+    "chars": [
+     [
+      "brick",
+      0.5,
+      "angry",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "close:brick"
+   },
+   {
+    "t": "People said he'd been kicked out of two schools. Parents crossed the street when they saw him.",
+    "bg": "street",
+    "time": "day",
+    "chars": [
+     [
+      "brick",
+      0.5,
+      "neutral",
+      "walk",
+      -1
+     ]
+    ],
+    "cam": "med:brick",
+    "sfx": [
+     "traffic"
+    ]
+   },
+   {
+    "t": "And now he was following *me*. Every single day. Always ten steps behind.",
+    "bg": "street",
+    "time": "sunset",
+    "chars": [
+     [
+      "noah",
+      0.3,
+      "scared",
+      "walk",
+      1
+     ],
+     [
+      "brick",
+      0.7,
+      "neutral",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "close:noah",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "I was terrified. I started running home. I couldn't sleep. I was sure that one day, he would hurt me.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "noah",
+      0.5,
+      "scared",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:noah"
+   },
+   {
+    "t": "Then came the day I'll never forget.",
+    "bg": "street",
+    "time": "sunset",
+    "chars": [
+     [
+      "noah",
+      0.5,
+      "scared",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "sfx": [
+     "whoosh"
+    ]
+   },
+   {
+    "t": "The two boys cornered me in an alley. One grabbed my backpack. The other pushed me to the ground.",
+    "bg": "alley",
+    "time": "sunset",
+    "chars": [
+     [
+      "bully1",
+      0.28,
+      "angry",
+      "idle",
+      1
+     ],
+     [
+      "noah",
+      0.5,
+      "scared",
+      "kneel",
+      1
+     ],
+     [
+      "bully2",
+      0.72,
+      "angry",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "tense",
+    "sfx": [
+     "thunder",
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "I closed my eyes and waited for it to happen.",
+    "bg": "alley",
+    "time": "sunset",
+    "chars": [
+     [
+      "noah",
+      0.5,
+      "scared",
+      "kneel",
+      1
+     ]
+    ],
+    "cam": "close:noah",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "And then I heard a deep voice behind them. *Walk away. Now.*",
+    "bg": "alley",
+    "time": "sunset",
+    "chars": [
+     [
+      "brick",
+      0.5,
+      "angry",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "close:brick",
+    "sfx": [
+     "whoosh"
+    ]
+   },
+   {
+    "t": "It was Brick. The bullies took one look at him... and ran.",
+    "bg": "alley",
+    "time": "sunset",
+    "chars": [
+     [
+      "brick",
+      0.62,
+      "angry",
+      "idle",
+      -1
+     ],
+     [
+      "noah",
+      0.32,
+      "surprised",
+      "kneel",
+      1
+     ]
+    ],
+    "cam": "wide"
+   },
+   {
+    "t": "Brick picked up my glasses, cleaned them on his shirt, and handed them back to me.",
+    "bg": "alley",
+    "time": "sunset",
+    "chars": [
+     [
+      "brick",
+      0.6,
+      "warm",
+      "kneel",
+      -1
+     ],
+     [
+      "noah",
+      0.35,
+      "surprised",
+      "kneel",
+      1
+     ]
+    ],
+    "cam": "med:brick",
+    "mood": "warm"
+   },
+   {
+    "t": "*I've been walking behind you for a month,* he said quietly. *Those two stopped bothering you on the street, didn't they?*",
+    "bg": "alley",
+    "time": "sunset",
+    "chars": [
+     [
+      "brick",
+      0.5,
+      "warm",
+      "kneel",
+      -1
+     ]
+    ],
+    "cam": "close:brick"
+   },
+   {
+    "t": "I didn't understand. *Why would you do that for me?*",
+    "bg": "alley",
+    "time": "sunset",
+    "chars": [
+     [
+      "noah",
+      0.5,
+      "surprised",
+      "kneel",
+      1
+     ]
+    ],
+    "cam": "close:noah"
+   },
+   {
+    "t": "He looked down for a long time. *I had a little brother. He wore glasses too.*",
+    "bg": "alley",
+    "time": "sunset",
+    "chars": [
+     [
+      "brick",
+      0.5,
+      "sad",
+      "kneel",
+      -1
+     ]
+    ],
+    "cam": "close:brick",
+    "mood": "sad",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "*Nobody walked behind him.*",
+    "bg": "alley",
+    "time": "sunset",
+    "chars": [
+     [
+      "brick",
+      0.5,
+      "cry",
+      "kneel",
+      -1
+     ]
+    ],
+    "cam": "close:brick"
+   },
+   {
+    "t": "That was the first time I saw the scariest kid in town cry.",
+    "bg": "alley",
+    "time": "sunset",
+    "chars": [
+     [
+      "brick",
+      0.6,
+      "cry",
+      "kneel",
+      -1
+     ],
+     [
+      "noah",
+      0.35,
+      "sad",
+      "kneel",
+      1
+     ]
+    ],
+    "cam": "wide"
+   },
+   {
+    "t": "From that day on, Brick didn't walk behind me anymore. He walked *next* to me.",
+    "bg": "street",
+    "time": "sunset",
+    "chars": [
+     [
+      "noah",
+      0.4,
+      "joy",
+      "walk",
+      1
+     ],
+     [
+      "brick",
+      0.6,
+      "warm",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "hope",
+    "sfx": [
+     "birds"
+    ]
+   },
+   {
+    "t": "Today, I'm a teacher. And every year, I tell my students the same thing.",
+    "bg": "school",
+    "time": "day",
+    "chars": [
+     [
+      "noah_adult",
+      0.5,
+      "warm",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "med:noah_adult",
+    "mood": "joy"
+   },
+   {
+    "t": "The scariest person in the room might be the one protecting you. Follow for more true-to-the-heart stories.",
+    "bg": "school",
+    "time": "day",
+    "chars": [
+     [
+      "noah_adult",
+      0.5,
+      "joy",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:noah_adult"
+   }
+  ]
+ },
+ {
+  "id": "05_the_janitor",
+  "title": "The Janitor Who Pretended Not To Know Me",
+  "voice": "am_michael",
+  "hook": "MY DAD PRETENDED NOT TO KNOW ME",
+  "chars": {
+   "ethan": {
+    "type": "human",
+    "age": "teen",
+    "skin": "#e9bf9b",
+    "hair": "#4a2f1b",
+    "style": "short",
+    "shirt": "#3b5ba5",
+    "pants": "#2b2b38",
+    "extras": [
+     "backpack"
+    ],
+    "bag": "#c0392b"
+   },
+   "dad": {
+    "type": "human",
+    "age": "adult",
+    "skin": "#e2b08c",
+    "hair": "#5a4030",
+    "style": "short",
+    "shirt": "#7d8590",
+    "pants": "#4e555e",
+    "extras": [
+     "cap",
+     "beard_trim"
+    ],
+    "cap": "#3d4650"
+   },
+   "kid1": {
+    "type": "human",
+    "age": "teen",
+    "skin": "#e8b896",
+    "hair": "#d8b24a",
+    "style": "spiky",
+    "shirt": "#2f7fd1",
+    "pants": "#2d2d2d",
+    "extras": []
+   },
+   "kid2": {
+    "type": "human",
+    "age": "teen",
+    "skin": "#b5774f",
+    "hair": "#1a1a1a",
+    "style": "ponytail",
+    "shirt": "#9b59b6",
+    "pants": "#333355",
+    "extras": []
+   },
+   "ethan_grad": {
+    "type": "human",
+    "age": "teen",
+    "skin": "#e9bf9b",
+    "hair": "#4a2f1b",
+    "style": "short",
+    "shirt": "#1d1d1d",
+    "pants": "#1d1d1d",
+    "extras": [
+     "cap"
+    ],
+    "cap": "#1d1d1d"
+   }
+  },
+  "shots": [
+   {
+    "t": "For four years, the school janitor walked past me in the hallway... and pretended he didn't know me.",
+    "bg": "hallway",
+    "time": "day",
+    "chars": [
+     [
+      "dad",
+      0.6,
+      "sad",
+      "walk",
+      -1
+     ],
+     [
+      "ethan",
+      0.3,
+      "neutral",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "sad"
+   },
+   {
+    "t": "He was my *dad*.",
+    "bg": "hallway",
+    "time": "day",
+    "chars": [
+     [
+      "dad",
+      0.5,
+      "sad",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "close:dad",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "My name is *Ethan*. When I started high school, I begged him for one thing.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "ethan",
+      0.38,
+      "sad",
+      "sit",
+      1
+     ],
+     [
+      "dad",
+      0.66,
+      "neutral",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide"
+   },
+   {
+    "t": "*Please, Dad. Don't talk to me at school. Don't let anyone know you're my father.*",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "ethan",
+      0.4,
+      "angry",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:ethan",
+    "mood": "tense"
+   },
+   {
+    "t": "I was ashamed. Other kids' parents were doctors and lawyers. Mine cleaned the toilets.",
+    "bg": "school",
+    "time": "day",
+    "chars": [
+     [
+      "kid1",
+      0.25,
+      "laugh",
+      "idle",
+      1
+     ],
+     [
+      "ethan",
+      0.5,
+      "sad",
+      "idle",
+      1
+     ],
+     [
+      "kid2",
+      0.75,
+      "laugh",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "sfx": [
+     "crowd"
+    ]
+   },
+   {
+    "t": "He just looked at me for a long moment. Then he smiled and said, *okay, buddy. Whatever you need.*",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "dad",
+      0.5,
+      "warm",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "close:dad",
+    "mood": "sad"
+   },
+   {
+    "t": "And he kept that promise. Every single day.",
+    "bg": "hallway",
+    "time": "day",
+    "chars": [
+     [
+      "dad",
+      0.5,
+      "neutral",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "med:dad"
+   },
+   {
+    "t": "When kids dropped trash in front of him and laughed, he never looked at me.",
+    "bg": "hallway",
+    "time": "day",
+    "chars": [
+     [
+      "kid1",
+      0.3,
+      "laugh",
+      "idle",
+      1
+     ],
+     [
+      "dad",
+      0.62,
+      "sad",
+      "kneel",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "sfx": [
+     "crowd"
+    ]
+   },
+   {
+    "t": "When I won the science fair, he watched from the back of the room, holding a mop, clapping quietly.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "dad",
+      0.5,
+      "joy",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "med:dad",
+    "mood": "warm",
+    "sfx": [
+     "applause"
+    ]
+   },
+   {
+    "t": "I told myself it was fine. That he didn't mind.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "ethan",
+      0.5,
+      "neutral",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "med:ethan"
+   },
+   {
+    "t": "Then, one night, I came home early... and found him at the kitchen table.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "dad",
+      0.4,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "tense",
+    "table": true,
+    "sfx": [
+     "door"
+    ]
+   },
+   {
+    "t": "He was surrounded by bills. Three of them were from my school.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "dad",
+      0.4,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:dad",
+    "table": true,
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "That's when I learned the truth.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "ethan",
+      0.68,
+      "surprised",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "close:ethan",
+    "sfx": [
+     "whoosh"
+    ]
+   },
+   {
+    "t": "My dad wasn't just the janitor. He took that job so the school would cut my tuition in half.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "dad",
+      0.4,
+      "sad",
+      "sit",
+      1
+     ],
+     [
+      "ethan",
+      0.7,
+      "surprised",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "table": true,
+    "mood": "sad"
+   },
+   {
+    "t": "He used to be an engineer. He gave up his career... so I could go to the best school in the city.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "dad",
+      0.4,
+      "cry",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:dad",
+    "table": true
+   },
+   {
+    "t": "And for four years, I had treated him like a stranger.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "ethan",
+      0.5,
+      "cry",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:ethan"
+   },
+   {
+    "t": "Two months later, it was graduation day. I was chosen to give the final speech.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "ethan_grad",
+      0.5,
+      "neutral",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "med:ethan_grad",
+    "mood": "tense",
+    "sfx": [
+     "crowd"
+    ]
+   },
+   {
+    "t": "I looked at my notes. Then I folded them and put them in my pocket.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "ethan_grad",
+      0.5,
+      "sad",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:ethan_grad",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "*Four years ago, I asked a man to pretend he didn't know me. He never broke that promise. Not once.*",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "ethan_grad",
+      0.5,
+      "cry",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:ethan_grad",
+    "mood": "sad"
+   },
+   {
+    "t": "*He's standing at the back of this room right now. Holding a mop.*",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "ethan_grad",
+      0.5,
+      "cry",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "med:ethan_grad"
+   },
+   {
+    "t": "*Dad... I'm sorry. I'm so proud to be your son.*",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "ethan_grad",
+      0.5,
+      "cry",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:ethan_grad",
+    "mood": "hope",
+    "sfx": [
+     "bell"
+    ]
+   },
+   {
+    "t": "Six hundred people turned around. And for the first time in four years, my dad didn't have to pretend.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "dad",
+      0.5,
+      "cry",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:dad",
+    "sfx": [
+     "applause"
+    ]
+   },
+   {
+    "t": "The whole room stood up and applauded the janitor... while I ran down from the stage and hugged him.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "ethan_grad",
+      0.4,
+      "joy",
+      "idle",
+      1
+     ],
+     [
+      "dad",
+      0.6,
+      "joy",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "joy",
+    "sfx": [
+     "applause"
+    ]
+   },
+   {
+    "t": "Today, his photo hangs in the school hallway. Under it, a sign says: *the hardest-working man in this building.*",
+    "bg": "hallway",
+    "time": "day",
+    "chars": [
+     [
+      "dad",
+      0.5,
+      "joy",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "med:dad"
+   },
+   {
+    "t": "Hug your parents today. You never know what they gave up for you. Follow for more.",
+    "bg": "street",
+    "time": "sunset",
+    "chars": [
+     [
+      "dad",
+      0.42,
+      "joy",
+      "walk",
+      1
+     ],
+     [
+      "ethan",
+      0.6,
+      "joy",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "wide"
+   }
+  ]
+ },
+ {
+  "id": "06_the_wrong_number",
+  "title": "The Wrong Number",
+  "voice": "af_heart",
+  "hook": "SHE CALLED A DEAD MAN'S PHONE... SOMEONE ANSWERED",
+  "speed": 1.0,
+  "cast": {
+   "narrator": {
+    "af_heart": 0.75,
+    "af_bella": 0.25
+   },
+   "lily": {
+    "af_sky": 0.7,
+    "af_nova": 0.3
+   },
+   "daniel": {
+    "am_michael": 0.6,
+    "am_fenrir": 0.4
+   },
+   "grandpa": {
+    "am_onyx": 0.7,
+    "bm_george": 0.3
+   },
+   "mom": {
+    "af_sarah": 0.8,
+    "af_heart": 0.2
+   }
+  },
+  "char_speed": {
+   "lily": 1.04,
+   "grandpa": 0.9
+  },
+  "names": [
+   "lily",
+   "daniel",
+   "joe"
+  ],
+  "chars": {
+   "lily": {
+    "type": "human",
+    "age": "child",
+    "skin": "#f1c7a3",
+    "hair": "#6b3a1e",
+    "style": "pigtails",
+    "shirt": "#f39ac0",
+    "pants": "#4a5d8a",
+    "extras": []
+   },
+   "lily_phone": {
+    "type": "human",
+    "age": "child",
+    "skin": "#f1c7a3",
+    "hair": "#6b3a1e",
+    "style": "pigtails",
+    "shirt": "#f39ac0",
+    "pants": "#4a5d8a",
+    "extras": [
+     "phone"
+    ]
+   },
+   "grandpa": {
+    "type": "human",
+    "age": "elder",
+    "skin": "#efc4a0",
+    "hair": "#e2e2e2",
+    "style": "bald_sides",
+    "shirt": "#a33b3b",
+    "pants": "#4a4033",
+    "extras": [
+     "glasses",
+     "beard"
+    ]
+   },
+   "daniel": {
+    "type": "human",
+    "age": "adult",
+    "skin": "#c9926b",
+    "hair": "#2a1d14",
+    "style": "short_messy",
+    "shirt": "#2f4858",
+    "pants": "#30343b",
+    "extras": [
+     "beard_trim"
+    ]
+   },
+   "daniel_phone": {
+    "type": "human",
+    "age": "adult",
+    "skin": "#c9926b",
+    "hair": "#2a1d14",
+    "style": "short_messy",
+    "shirt": "#2f4858",
+    "pants": "#30343b",
+    "extras": [
+     "beard_trim",
+     "phone"
+    ]
+   },
+   "mom": {
+    "type": "human",
+    "age": "adult",
+    "skin": "#f1c7a3",
+    "hair": "#6b3a1e",
+    "style": "long",
+    "shirt": "#6c9a8b",
+    "pants": "#3e3e5e",
+    "extras": []
+   }
+  },
+  "shots": [
+   {
+    "t": "Every night for one year, an eight-year-old girl called a dead man's phone number... and one night, *someone answered*.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "lily_phone",
+      0.5,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:lily_phone",
+    "mood": "tense",
+    "tone": "whisper",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "Her name was *Lily*. And the number belonged to her grandpa, Joe.",
+    "bg": "park",
+    "time": "sunset",
+    "chars": [
+     [
+      "grandpa",
+      0.4,
+      "joy",
+      "sit",
+      1
+     ],
+     [
+      "lily",
+      0.62,
+      "joy",
+      "sit",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "warm"
+   },
+   {
+    "t": "Every Sunday, he bought her strawberry ice cream and told her the same thing.",
+    "bg": "park",
+    "time": "sunset",
+    "chars": [
+     [
+      "grandpa",
+      0.4,
+      "warm",
+      "sit",
+      1
+     ],
+     [
+      "lily",
+      0.62,
+      "happy",
+      "sit",
+      -1
+     ]
+    ],
+    "cam": "med:grandpa"
+   },
+   {
+    "t": "{grandpa|Whenever you need me, kiddo... just call. I'll always pick up.}",
+    "bg": "park",
+    "time": "sunset",
+    "chars": [
+     [
+      "grandpa",
+      0.5,
+      "warm",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:grandpa",
+    "dtone": "warm"
+   },
+   {
+    "t": "Last winter, Grandpa Joe got sick. And in February... he was gone.",
+    "bg": "hospital",
+    "time": "night",
+    "chars": [
+     [
+      "lily",
+      0.4,
+      "cry",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:lily",
+    "mood": "sad",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "But Lily didn't stop calling.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "lily_phone",
+      0.5,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "med:lily_phone"
+   },
+   {
+    "t": "Every night, after her mom fell asleep, she left him a message.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "lily_phone",
+      0.5,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "tone": "whisper"
+   },
+   {
+    "t": "{lily|Hi Grandpa. I got a gold star today. I miss you. Goodnight.}",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "lily_phone",
+      0.5,
+      "warm",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:lily_phone",
+    "dtone": "whisper"
+   },
+   {
+    "t": "What Lily didn't know... was that the phone company had given Grandpa's number to someone new.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "daniel_phone",
+      0.5,
+      "surprised",
+      "sit",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "tense",
+    "sfx": [
+     "whoosh"
+    ]
+   },
+   {
+    "t": "A thirty-four-year-old man named *Daniel*. And he heard every single message.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "daniel_phone",
+      0.5,
+      "sad",
+      "sit",
+      -1
+     ]
+    ],
+    "cam": "close:daniel_phone"
+   },
+   {
+    "t": "Daniel lived alone. He had lost his own father, and never got to say goodbye.",
+    "bg": "stairs",
+    "time": "night",
+    "chars": [
+     [
+      "daniel",
+      0.5,
+      "sad",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "med:daniel",
+    "mood": "sad"
+   },
+   {
+    "t": "He couldn't bring himself to delete her messages. Some nights, he played them twice.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "daniel_phone",
+      0.5,
+      "cry",
+      "sit",
+      -1
+     ]
+    ],
+    "cam": "close:daniel_phone"
+   },
+   {
+    "t": "Then, one night, Lily's voice sounded different.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "lily_phone",
+      0.5,
+      "cry",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:lily_phone",
+    "mood": "tense",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "{lily|Grandpa, tomorrow is my school play. Everyone's family is coming. I saved you a seat in the front row... please come.}",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "lily_phone",
+      0.5,
+      "cry",
+      "sit",
+      1
+     ]
+    ],
+    "cam": "close:lily_phone",
+    "dtone": "cry"
+   },
+   {
+    "t": "Daniel stared at his phone for an hour. Then... he called back.",
+    "bg": "room",
+    "time": "night",
+    "chars": [
+     [
+      "daniel_phone",
+      0.5,
+      "scared",
+      "idle",
+      -1
+     ]
+    ],
+    "cam": "med:daniel_phone",
+    "sfx": [
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "But he didn't call Lily. He called her *mom*.",
+    "bg": "hallway",
+    "time": "night",
+    "chars": [
+     [
+      "mom",
+      0.5,
+      "surprised",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:mom",
+    "sfx": [
+     "whoosh"
+    ]
+   },
+   {
+    "t": "He told her everything. About the messages. About the gold stars. About the empty seat.",
+    "bg": "hallway",
+    "time": "night",
+    "chars": [
+     [
+      "mom",
+      0.5,
+      "cry",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "med:mom",
+    "mood": "sad"
+   },
+   {
+    "t": "{mom|She never told me... she never told me she was still calling him.}",
+    "bg": "hallway",
+    "time": "night",
+    "chars": [
+     [
+      "mom",
+      0.5,
+      "cry",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:mom",
+    "dtone": "cry"
+   },
+   {
+    "t": "The next evening, the school play began. And in the front row... the seat was still empty.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "lily",
+      0.5,
+      "sad",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:lily",
+    "mood": "tense",
+    "sfx": [
+     "crowd"
+    ]
+   },
+   {
+    "t": "Lily looked at the door one last time. And then, it opened.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "lily",
+      0.5,
+      "surprised",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:lily",
+    "sfx": [
+     "whoosh",
+     "heartbeat"
+    ]
+   },
+   {
+    "t": "Her mom walked in, holding the hand of a man Lily had never seen before.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "mom",
+      0.4,
+      "warm",
+      "walk",
+      1
+     ],
+     [
+      "daniel",
+      0.6,
+      "warm",
+      "walk",
+      1
+     ]
+    ],
+    "cam": "wide",
+    "mood": "hope"
+   },
+   {
+    "t": "After the show, he knelt down in front of her.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "daniel",
+      0.62,
+      "warm",
+      "kneel",
+      -1
+     ],
+     [
+      "lily",
+      0.36,
+      "surprised",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "wide"
+   },
+   {
+    "t": "{daniel|Hi, Lily. I'm not your grandpa. But I've been listening to you for a whole year. And I think he'd be so proud of you.}",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "daniel",
+      0.5,
+      "cry",
+      "kneel",
+      -1
+     ]
+    ],
+    "cam": "close:daniel",
+    "dtone": "warm"
+   },
+   {
+    "t": "Lily threw her arms around him. Then she whispered something that made him cry.",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "lily",
+      0.42,
+      "cry",
+      "idle",
+      1
+     ],
+     [
+      "daniel",
+      0.6,
+      "cry",
+      "kneel",
+      -1
+     ]
+    ],
+    "cam": "wide",
+    "sfx": [
+     "bell"
+    ]
+   },
+   {
+    "t": "{lily|Grandpa said he'd always pick up. I guess he sent you.}",
+    "bg": "stage",
+    "time": "day",
+    "chars": [
+     [
+      "lily",
+      0.5,
+      "joy",
+      "idle",
+      1
+     ]
+    ],
+    "cam": "close:lily",
+    "mood": "joy",
+    "dtone": "warm"
+   },
+   {
+    "t": "Today, Daniel still has that number. And every Sunday, it rings. Sometimes the wrong number reaches exactly the right person. Follow for more.",
+    "bg": "park",
+    "time": "sunset",
+    "chars": [
+     [
+      "daniel",
+      0.38,
+      "joy",
+      "sit",
+      1
+     ],
+     [
+      "lily",
+      0.6,
+      "joy",
+      "sit",
+      -1
+     ]
+    ],
+    "cam": "wide"
+   }
+  ]
+ }
+]

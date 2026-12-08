@@ -1,0 +1,54 @@
+"""Stage finished videos for upload.
+
+Compresses each video, writes manifest.json (title/description/tags) and force-pushes a
+single fresh commit to the public `heartflix-uploads` branch, which the Composio uploader
+(/mnt/files/heartflix_uploader.py) reads. Usage: python3 engine/stage.py id1 id2 ...
+"""
+import json, os, subprocess, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REPO = os.environ.get("HF_UPLOAD_REPO", "/home/user/movs-keepalive")
+URL = "https://github.com/shacharonhr-cmyk/movs-keepalive"
+FOOT = ("\n\nOriginal fictional story. Animated with code; narration is AI-generated."
+        "\n\n#shorts #emotional #storytime #wholesome #heartwarming")
+
+
+def sh(*a, **k):
+    return subprocess.run(a, check=True, **k)
+
+
+def main(ids):
+    meta = json.load(open(os.path.join(ROOT, "stories", "metadata.json")))
+    if not os.path.isdir(os.path.join(REPO, ".git")):
+        sh("git", "clone", "--depth", "1", URL, REPO)
+    g = ["git", "-C", REPO]
+    sh(*g, "checkout", "-q", "--orphan", "stage-tmp")
+    sh(*g, "rm", "-rqf", "--cached", ".")
+    for f in os.listdir(REPO):
+        if f != ".git":
+            subprocess.run(["rm", "-rf", os.path.join(REPO, f)])
+    man = []
+    for sid in ids:
+        src = os.path.join(ROOT, "output", sid, sid + ".mp4")
+        qc = json.load(open(os.path.join(ROOT, "output", sid, "qc.json")))
+        if not qc.get("all_passed"):
+            print("skip (QC failed):", sid)
+            continue
+        dst = os.path.join(REPO, sid + ".mp4")
+        sh("ffmpeg", "-loglevel", "error", "-y", "-i", src, "-c:v", "libx264", "-crf", "27", "-preset", "fast",
+           "-c:a", "copy", "-movflags", "+faststart", dst)
+        m = meta[sid]
+        desc = m["description"].split("\n\n(Original")[0].split("\n\nOriginal")[0]
+        tags = [h.lstrip("#") for h in m.get("hashtags", [])][:10]
+        man.append({"file": sid + ".mp4", "title": m["title"][:100], "description": desc + FOOT, "tags": tags})
+    json.dump(man, open(os.path.join(REPO, "manifest.json"), "w"), indent=1, ensure_ascii=False)
+    sh(*g, "add", "-A")
+    sh(*g, "-c", "user.name=heartflix", "-c", "user.email=noreply@heartflix.local", "commit", "-qm", "stage uploads")
+    sh(*g, "push", "-f", "origin", "stage-tmp:heartflix-uploads")
+    sh(*g, "checkout", "-q", "--detach")
+    sh(*g, "branch", "-D", "stage-tmp")
+    print("staged", [m["file"] for m in man])
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
