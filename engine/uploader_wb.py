@@ -31,8 +31,8 @@ def upload_next(n=1):
         return {"result": "no manifest"}
     man = json.loads(r.stdout)
     titles = _channel_titles()
-    if titles is None:
-        return {"result": "error", "err": "cannot read channel (quota or auth)"}
+    if titles is None:  # channel listing sometimes forbidden; fall back to the local upload log
+        titles = set()
     todo = [m for m in man if m["file"] not in st["done"] and m["title"][:100].strip() not in titles][:n]
     if not todo:
         return {"result": "queue empty"}
@@ -61,7 +61,7 @@ def upload_next(n=1):
             break
         d = res.get("data", res)
         v = d.get("video", d)
-        st["done"][m["file"]] = {"id": v.get("id"), "at": datetime.datetime.utcnow().isoformat()}
+        st["done"][m["file"]] = {"id": v.get("id"), "at": datetime.datetime.now(datetime.timezone.utc).isoformat()}
         json.dump(st, open(STATE, "w"))
         out.append({"file": m["file"], "id": v.get("id")})
     left = len([m for m in man if m["file"] not in st["done"]])
