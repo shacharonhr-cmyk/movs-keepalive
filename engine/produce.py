@@ -176,25 +176,56 @@ def char_focus(story, ch, t_local, close):
     return x, hy + (rig.GROUND - hy) * 0.32, hr
 
 
+BEAT = 2.3  # seconds between in-shot angle changes
+
+
+def beat_cams(shot):
+    """Alternate framings for one shot, so the picture changes every few seconds."""
+    base = shot.get("cam", "wide")
+    ids = [c[0] for c in shot.get("chars", [])]
+    alts = [base]
+    if base == "wide":
+        alts += ["close:" + ids[0]] if ids else []
+        alts += ["med:" + ids[-1]] if len(ids) > 1 else (["xclose:" + ids[0]] if ids else [])
+    else:
+        kind, cid = base.split(":")
+        others = [i for i in ids if i != cid]
+        if kind == "close":
+            alts += ["xclose:" + cid, ("close:" + others[0]) if others else "med:" + cid]
+        else:
+            alts += ["close:" + cid, "wide" if others else "xclose:" + cid]
+    return alts
+
+
 def camera(story, shot, idx, t_local, dur):
-    cam = shot.get("cam", "wide")
-    p = ease(t_local / max(dur, 0.1))
-    drift_dir = 1 if idx % 2 == 0 else -1
+    n = max(1, int((dur - 0.9) / BEAT) + 1) if dur > BEAT + 0.9 else 1
+    b = min(int(t_local / BEAT), n - 1)
+    alts = beat_cams(shot)
+    cam = alts[b % len(alts)] if b else alts[0]
+    t0 = b * BEAT
+    seg = dur - t0 if b == n - 1 else BEAT
+    p = ease(min(1.0, (t_local - t0) / max(seg, 0.1)))
+    drift_dir = 1 if (idx + b) % 2 == 0 else -1
     if cam == "wide":
         cx, cy, z = 540, 1150, 1.0
-        z *= 0.985 + 0.06 * p
+        z *= 0.985 + 0.08 * p
     else:
         kind, cid = cam.split(":")
         ch = next(c for c in shot["chars"] if c[0] == cid)
-        fx, fy, hr = char_focus(story, ch, t_local, kind == "close")
-        if kind == "close":
+        fx, fy, hr = char_focus(story, ch, t_local, kind in ("close", "xclose"))
+        if kind in ("close", "xclose"):
             z = max(1.7, min(3.4, 175 / hr))
+            if kind == "xclose":
+                z = min(4.4, z * 1.35)
             cx, cy = fx, fy + 150 / z
         else:
             z = 1.6
             cx, cy = fx, fy - 40
-        z *= 0.96 + 0.07 * p
-    cx += drift_dir * (p - 0.5) * 50 / z
+        z *= 0.95 + 0.1 * p
+    # zoom punch right after each cut
+    if b:
+        z *= 1 + 0.06 * math.exp(-(t_local - t0) * 7)
+    cx += drift_dir * (p - 0.5) * 60 / z
     if shot.get("mood") == "tense" or "heartbeat" in shot.get("sfx", []):
         cx += math.sin(t_local * 7.1) * 2.5 / z
         cy += math.sin(t_local * 5.3) * 2.5 / z
