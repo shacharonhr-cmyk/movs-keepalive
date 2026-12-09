@@ -1,0 +1,271 @@
+{
+ "id": "10_he_never_left_a_tip",
+ "title": "He Never Left Her A Tip... Until Her Last Day 💌 #shorts",
+ "voice": "af_heart",
+ "hook": "HE NEVER TIPPED... UNTIL HER LAST DAY",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "emma": {
+   "af_sarah": 0.7,
+   "af_heart": 0.3
+  },
+  "walt": {
+   "bm_george": 0.6,
+   "am_onyx": 0.4
+  }
+ },
+ "char_speed": {
+  "walt": 0.92
+ },
+ "chars": {
+  "emma": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#f1c7a3",
+   "hair": "#8a4b2a",
+   "style": "ponytail",
+   "shirt": "#e8e2d6",
+   "pants": "#2f2f3a",
+   "extras": []
+  },
+  "walt": {
+   "type": "human",
+   "age": "elder",
+   "skin": "#e6b896",
+   "hair": "#e8e8e8",
+   "style": "short",
+   "shirt": "#5a6b4a",
+   "pants": "#3d3a33",
+   "extras": [
+    "glasses",
+    "cane"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "For one whole year, the grumpy old man never left the waitress a single cent... until the night she *quit*.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "walt",
+     0.35,
+     "angry",
+     "sit",
+     1
+    ],
+    [
+     "emma",
+     0.65,
+     "sad",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "table": true,
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "*Emma* was a single mom. She worked double shifts, and still couldn't pay the rent.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "emma",
+     0.5,
+     "sad",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:emma",
+   "mood": "sad"
+  },
+  {
+   "t": "And every night at eight, Walter came in. Same table. Same soup. No smile. No tip.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "walt",
+     0.35,
+     "neutral",
+     "sit",
+     1
+    ],
+    [
+     "emma",
+     0.65,
+     "neutral",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "table": true
+  },
+  {
+   "t": "{walt|Soup. And don't forget the bread this time.}",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "walt",
+     0.5,
+     "angry",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:walt",
+   "dtone": "neutral"
+  },
+  {
+   "t": "Then Emma got the eviction letter. She told her boss: tonight would be her last shift.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "emma",
+     0.5,
+     "cry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:emma",
+   "sfx": [
+    "door"
+   ]
+  },
+  {
+   "t": "That night, Walter left before she could say goodbye. But under his bowl... was an envelope.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "emma",
+     0.5,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:emma",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "Inside, there was a check for a full year of rent. And a note.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "emma",
+     0.5,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "med:emma"
+  },
+  {
+   "t": "{walt|Your father saved my life in the war. I promised him I would watch over you. I'm sorry I was never good with words.}",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "walt",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:walt",
+   "dtone": "sad"
+  },
+  {
+   "t": "Emma ran out into the street, crying, and found him at the bus stop.",
+   "bg": "busstop",
+   "time": "night",
+   "chars": [
+    [
+     "emma",
+     0.35,
+     "cry",
+     "walk",
+     1
+    ],
+    [
+     "walt",
+     0.65,
+     "surprised",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "hope",
+   "sfx": [
+    "traffic"
+   ]
+  },
+  {
+   "t": "{emma|Will you come for dinner on Sunday? My daughter wants to meet you.}",
+   "bg": "busstop",
+   "time": "night",
+   "chars": [
+    [
+     "emma",
+     0.5,
+     "cry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:emma",
+   "dtone": "warm"
+  },
+  {
+   "t": "Today, Walter has Sunday dinner with them every week. And he always leaves a tip. Follow for more.",
+   "bg": "room",
+   "time": "sunset",
+   "chars": [
+    [
+     "emma",
+     0.35,
+     "joy",
+     "sit",
+     1
+    ],
+    [
+     "walt",
+     0.65,
+     "laugh",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "table": true,
+   "mood": "joy"
+  }
+ ]
+}

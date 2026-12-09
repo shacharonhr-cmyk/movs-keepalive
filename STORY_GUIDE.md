@@ -24,7 +24,7 @@ entry in `stories/metadata.json`. Then run `bash daily.sh <ids...>`.
   (curly short short_messy buzz long ponytail pigtails bun spiky bald_sides), shirt, pants,
   extras [glasses cap cap_back beanie chef beard beard_trim cane backpack patch scar
   hood_jacket shawl phone]}. A dog: {type "dog", ...}. To give a character a prop in some
-  shots only, make a second char id (e.g. `lily_phone`) with the same look.
+  shots only, make a second char id (e.g. `lily_phone`) with the same look. Dog: {"type":"dog","fur":"#c98a4b","fur2":"#f2dcc0","ears":"#8a5a2e","collar":"#c0392b"}.
 - `shots` (9-13): {t, bg street|busstop|park|school|alley|room|hospital|hallway|stairs|stage,
   time day|sunset|night, weather? rain|snow, chars [[id, x 0-1, emo, act, facing ±1]],
   cam wide|med:<id>|close:<id>, mood? sad|warm|tense|hope|joy, tone? whisper|cry|..., 

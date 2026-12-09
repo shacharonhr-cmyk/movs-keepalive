@@ -1,0 +1,281 @@
+{
+ "id": "12_the_lost_wallet",
+ "title": "He Found $900 And Gave It All Back... Then She Came To His School 💵 #shorts",
+ "voice": "af_heart",
+ "hook": "HE FOUND $900... AND GAVE IT ALL BACK",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "jamal": {
+   "am_liam": 0.6,
+   "am_puck": 0.4
+  },
+  "rosa": {
+   "af_nicole": 0.5,
+   "af_sarah": 0.5
+  }
+ },
+ "chars": {
+  "jamal": {
+   "type": "human",
+   "age": "teen",
+   "skin": "#6f4329",
+   "hair": "#120c08",
+   "style": "buzz",
+   "shirt": "#3d7ad6",
+   "pants": "#2b2b33",
+   "extras": [
+    "backpack"
+   ]
+  },
+  "rosa": {
+   "type": "human",
+   "age": "elder",
+   "skin": "#d9a882",
+   "hair": "#bdbdbd",
+   "style": "bun",
+   "shirt": "#8e5ca8",
+   "pants": "#3c3a4a",
+   "extras": [
+    "shawl",
+    "glasses"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "A poor teenager found a wallet with *nine hundred dollars*... and what he did next changed his life.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "jamal",
+     0.5,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:jamal",
+   "mood": "tense",
+   "sfx": [
+    "traffic",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "*Jamal* was sixteen. His mom worked two jobs. Their fridge was almost empty.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "jamal",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "med:jamal",
+   "mood": "sad"
+  },
+  {
+   "t": "Nine hundred dollars could pay their bills for two months.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "jamal",
+     0.5,
+     "sad",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:jamal"
+  },
+  {
+   "t": "But inside the wallet, there was a note: *For my grandson's surgery.*",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "jamal",
+     0.5,
+     "sad",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:jamal",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "He walked two miles in the cold to the address on the card.",
+   "bg": "street",
+   "time": "sunset",
+   "chars": [
+    [
+     "jamal",
+     0.5,
+     "neutral",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "t": "An old woman opened the door, and when she saw the wallet, she burst into tears.",
+   "bg": "hallway",
+   "time": "sunset",
+   "chars": [
+    [
+     "rosa",
+     0.4,
+     "cry",
+     "idle",
+     1
+    ],
+    [
+     "jamal",
+     0.62,
+     "warm",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "sfx": [
+    "door"
+   ]
+  },
+  {
+   "t": "{rosa|I looked everywhere. You don't know what you just did.}",
+   "bg": "hallway",
+   "time": "sunset",
+   "chars": [
+    [
+     "rosa",
+     0.5,
+     "cry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:rosa",
+   "dtone": "cry"
+  },
+  {
+   "t": "Jamal refused any reward, and went home. He thought that was the end.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "jamal",
+     0.5,
+     "warm",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "med:jamal"
+  },
+  {
+   "t": "A week later, the principal called him on stage, in front of the whole school.",
+   "bg": "stage",
+   "time": "day",
+   "chars": [
+    [
+     "jamal",
+     0.5,
+     "scared",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:jamal",
+   "mood": "tense",
+   "sfx": [
+    "crowd"
+   ]
+  },
+  {
+   "t": "And standing there... was the old woman. She was on the board of the city's biggest university.",
+   "bg": "stage",
+   "time": "day",
+   "chars": [
+    [
+     "rosa",
+     0.4,
+     "warm",
+     "idle",
+     1
+    ],
+    [
+     "jamal",
+     0.62,
+     "surprised",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "hope",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "t": "{rosa|An honest heart deserves a future. Your college is paid for, Jamal. All four years.}",
+   "bg": "stage",
+   "time": "day",
+   "chars": [
+    [
+     "rosa",
+     0.5,
+     "joy",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:rosa",
+   "dtone": "warm",
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "t": "Jamal starts university next fall. The first in his family. Follow for more.",
+   "bg": "school",
+   "time": "sunset",
+   "chars": [
+    [
+     "jamal",
+     0.5,
+     "joy",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy",
+   "sfx": [
+    "applause"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "id": "11_the_snowman_in_his_yard",
+ "title": "Every Morning, A Snowman Appeared In The Widower's Yard ⛄ #shorts",
+ "voice": "af_heart",
+ "hook": "EVERY MORNING, A SNOWMAN APPEARED IN HIS YARD",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "henry": {
+   "am_onyx": 0.6,
+   "am_michael": 0.4
+  },
+  "zoe": {
+   "af_sky": 0.8,
+   "af_nova": 0.2
+  }
+ },
+ "char_speed": {
+  "henry": 0.9,
+  "zoe": 1.05
+ },
+ "chars": {
+  "henry": {
+   "type": "human",
+   "age": "elder",
+   "skin": "#eabf9c",
+   "hair": "#cfcfcf",
+   "style": "short",
+   "shirt": "#6b4f3a",
+   "pants": "#383838",
+   "extras": [
+    "beard",
+    "beanie"
+   ]
+  },
+  "zoe": {
+   "type": "human",
+   "age": "child",
+   "skin": "#8d5b3e",
+   "hair": "#1a120c",
+   "style": "curly",
+   "shirt": "#e25b5b",
+   "pants": "#40507a",
+   "extras": [
+    "beanie"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "Every morning, a snowman appeared in the old man's yard... wearing his late wife's *red scarf*.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "henry",
+     0.5,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:henry",
+   "weather": "snow",
+   "mood": "tense",
+   "tone": "whisper",
+   "sfx": [
+    "wind",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "*Henry* lost his wife, Martha, in November. Since then, he hadn't left the house.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "henry",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:henry",
+   "mood": "sad"
+  },
+  {
+   "t": "Every winter, Martha built a snowman by the window, just to make him laugh.",
+   "bg": "street",
+   "time": "sunset",
+   "chars": [
+    [
+     "henry",
+     0.5,
+     "sad",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "weather": "snow"
+  },
+  {
+   "t": "This year, there was no one left to build it. Or so he thought.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "henry",
+     0.5,
+     "cry",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:henry"
+  },
+  {
+   "t": "Then one morning, there it was. A snowman. With a red scarf, just like hers.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "henry",
+     0.5,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "weather": "snow",
+   "mood": "tense",
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "t": "The next morning, another one. And another. For eleven days.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "henry",
+     0.5,
+     "hope",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "med:henry",
+   "weather": "snow"
+  },
+  {
+   "t": "On the twelfth night, Henry stayed up... and caught a tiny girl in a big hat.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "zoe",
+     0.38,
+     "scared",
+     "idle",
+     1
+    ],
+    [
+     "henry",
+     0.66,
+     "surprised",
+     "walk",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "weather": "snow",
+   "sfx": [
+    "door",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "{zoe|I'm Zoe. Miss Martha taught me how to build them. She said if she ever left, I should keep you smiling.}",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "zoe",
+     0.5,
+     "sad",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:zoe",
+   "weather": "snow",
+   "dtone": "whisper"
+  },
+  {
+   "t": "Henry fell to his knees in the snow... and laughed for the first time in months.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "henry",
+     0.6,
+     "laugh",
+     "kneel",
+     -1
+    ],
+    [
+     "zoe",
+     0.38,
+     "joy",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "weather": "snow",
+   "mood": "hope"
+  },
+  {
+   "t": "{henry|Then we'd better build the next one together.}",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "henry",
+     0.5,
+     "cry",
+     "kneel",
+     -1
+    ]
+   ],
+   "cam": "close:henry",
+   "weather": "snow",
+   "dtone": "warm"
+  },
+  {
+   "t": "Now, every winter, there are two snowmen in Henry's yard. One big. One small. Follow for more.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "henry",
+     0.4,
+     "joy",
+     "idle",
+     1
+    ],
+    [
+     "zoe",
+     0.62,
+     "joy",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "weather": "snow",
+   "mood": "joy",
+   "sfx": [
+    "bell"
+   ]
+  }
+ ]
+}

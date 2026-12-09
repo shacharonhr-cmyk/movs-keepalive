@@ -1,0 +1,264 @@
+{
+ "id": "09_the_quiet_girls_notebook",
+ "title": "He Read The Quiet Girl's Notebook Out Loud... Then Went Silent 📓 #shorts",
+ "voice": "af_heart",
+ "hook": "HE READ HER SECRET NOTEBOOK TO THE CLASS",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "jake": {
+   "am_puck": 0.6,
+   "am_liam": 0.4
+  },
+  "mia": {
+   "af_sky": 0.7,
+   "af_nova": 0.3
+  }
+ },
+ "char_speed": {
+  "mia": 1.0
+ },
+ "chars": {
+  "mia": {
+   "type": "human",
+   "age": "teen",
+   "skin": "#f3d0b5",
+   "hair": "#c98a3d",
+   "style": "long",
+   "shirt": "#a98bd6",
+   "pants": "#3b4a6b",
+   "extras": [
+    "glasses"
+   ]
+  },
+  "jake": {
+   "type": "human",
+   "age": "teen",
+   "skin": "#d9a27c",
+   "hair": "#1f1a16",
+   "style": "spiky",
+   "shirt": "#d64545",
+   "pants": "#2f3542",
+   "extras": [
+    "hood_jacket"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "The class bully grabbed the quiet girl's secret notebook, and read it out loud... but what was *inside* made him cry.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "jake",
+     0.5,
+     "laugh",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:jake",
+   "mood": "tense",
+   "sfx": [
+    "crowd"
+   ]
+  },
+  {
+   "t": "Her name was *Mia*. In two years, she had barely said a word.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "mia",
+     0.5,
+     "sad",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "med:mia",
+   "mood": "sad"
+  },
+  {
+   "t": "Every day, she wrote in a small blue notebook, and never let anyone see it.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "mia",
+     0.5,
+     "neutral",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:mia"
+  },
+  {
+   "t": "Until *Jake* snatched it, jumped on a desk, and started reading.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "jake",
+     0.6,
+     "laugh",
+     "idle",
+     -1
+    ],
+    [
+     "mia",
+     0.35,
+     "scared",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "tense",
+   "sfx": [
+    "whoosh",
+    "crowd"
+   ]
+  },
+  {
+   "t": "{jake|Page one. Sarah... always shares her pencils. Tom... makes everyone laugh.}",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "jake",
+     0.5,
+     "surprised",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:jake",
+   "dtone": "neutral"
+  },
+  {
+   "t": "Every page was about a classmate. Something kind. Something true.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "jake",
+     0.5,
+     "surprised",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "med:jake",
+   "mood": "sad"
+  },
+  {
+   "t": "Then Jake turned the page... and saw his own name.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "jake",
+     0.5,
+     "scared",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:jake",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "{jake|Jake... walks his little brother home every day. Even in the rain.}",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "jake",
+     0.5,
+     "cry",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:jake",
+   "dtone": "cry"
+  },
+  {
+   "t": "Nobody had ever noticed. Except her. The room went completely silent.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "mia",
+     0.4,
+     "sad",
+     "idle",
+     1
+    ],
+    [
+     "jake",
+     0.62,
+     "cry",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide"
+  },
+  {
+   "t": "{mia|I'm moving away tomorrow. I wanted you all to know... you're good people.}",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "mia",
+     0.5,
+     "cry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:mia",
+   "dtone": "whisper"
+  },
+  {
+   "t": "The next morning, Mia found a new notebook on her desk. Signed by every single student. Follow for more.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "mia",
+     0.4,
+     "joy",
+     "idle",
+     1
+    ],
+    [
+     "jake",
+     0.62,
+     "happy",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "hope",
+   "sfx": [
+    "applause"
+   ]
+  }
+ ]
+}

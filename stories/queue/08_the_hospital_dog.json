@@ -1,0 +1,289 @@
+{
+ "id": "08_the_hospital_dog",
+ "title": "This Dog Waited Outside A Hospital For 60 Days 🐶 #shorts",
+ "voice": "af_heart",
+ "hook": "HE WAITED AT THE HOSPITAL DOOR FOR 60 DAYS",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "ana": {
+   "af_nicole": 0.6,
+   "af_sarah": 0.4
+  },
+  "frank": {
+   "am_onyx": 0.7,
+   "bm_george": 0.3
+  }
+ },
+ "char_speed": {
+  "frank": 0.9
+ },
+ "chars": {
+  "rex": {
+   "type": "dog",
+   "fur": "#b07a45",
+   "fur2": "#f0dcc4",
+   "ears": "#6e4a28",
+   "collar": "#2e6fd8"
+  },
+  "ana": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#f0c8a8",
+   "hair": "#2b1a10",
+   "style": "bun",
+   "shirt": "#7fc4c9",
+   "pants": "#7fc4c9",
+   "extras": []
+  },
+  "frank": {
+   "type": "human",
+   "age": "elder",
+   "skin": "#e9bc98",
+   "hair": "#dcdcdc",
+   "style": "bald_sides",
+   "shirt": "#9aa7b8",
+   "pants": "#4a4a55",
+   "extras": [
+    "glasses"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "Every single day, for sixty days, a dog sat outside the hospital doors... and *nobody* knew why.",
+   "bg": "hospital",
+   "time": "day",
+   "chars": [
+    [
+     "rex",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:rex",
+   "mood": "tense",
+   "tone": "whisper",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "Rain, wind, cold nights. He never moved. He just watched the doors.",
+   "bg": "hospital",
+   "time": "night",
+   "chars": [
+    [
+     "rex",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "weather": "rain",
+   "mood": "sad",
+   "sfx": [
+    "rain"
+   ]
+  },
+  {
+   "t": "A young nurse named *Ana* started bringing him food every morning.",
+   "bg": "hospital",
+   "time": "day",
+   "chars": [
+    [
+     "ana",
+     0.4,
+     "warm",
+     "kneel",
+     1
+    ],
+    [
+     "rex",
+     0.62,
+     "neutral",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide"
+  },
+  {
+   "t": "{ana|Who are you waiting for, buddy?}",
+   "bg": "hospital",
+   "time": "day",
+   "chars": [
+    [
+     "ana",
+     0.5,
+     "warm",
+     "kneel",
+     1
+    ]
+   ],
+   "cam": "close:ana",
+   "dtone": "warm"
+  },
+  {
+   "t": "Then she saw his collar. It said: *Rex. If lost, call Frank.*",
+   "bg": "hospital",
+   "time": "day",
+   "chars": [
+    [
+     "rex",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:rex",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "Ana knew that name. Frank was the old man in room twelve. In a coma, since a car crash two months ago.",
+   "bg": "hospital",
+   "time": "night",
+   "chars": [
+    [
+     "frank",
+     0.5,
+     "neutral",
+     "bed",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "sad"
+  },
+  {
+   "t": "That night, she broke every rule... and snuck Rex into room twelve.",
+   "bg": "hallway",
+   "time": "night",
+   "chars": [
+    [
+     "ana",
+     0.4,
+     "scared",
+     "walk",
+     1
+    ],
+    [
+     "rex",
+     0.62,
+     "neutral",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "sfx": [
+    "door"
+   ]
+  },
+  {
+   "t": "Rex jumped onto the bed, and licked Frank's hand. And Frank's fingers... *moved*.",
+   "bg": "hospital",
+   "time": "night",
+   "chars": [
+    [
+     "frank",
+     0.5,
+     "surprised",
+     "bed",
+     1
+    ]
+   ],
+   "cam": "close:frank",
+   "mood": "hope",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "{frank|Rex... you waited for me?}",
+   "bg": "hospital",
+   "time": "night",
+   "chars": [
+    [
+     "frank",
+     0.5,
+     "cry",
+     "bed",
+     1
+    ]
+   ],
+   "cam": "close:frank",
+   "dtone": "cry"
+  },
+  {
+   "t": "Frank woke up the next morning. The doctors still can't explain it.",
+   "bg": "hospital",
+   "time": "day",
+   "chars": [
+    [
+     "frank",
+     0.4,
+     "joy",
+     "bed",
+     1
+    ],
+    [
+     "rex",
+     0.65,
+     "joy",
+     "jump",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy",
+   "sfx": [
+    "bark"
+   ]
+  },
+  {
+   "t": "Today, Rex visits the hospital every week, as a therapy dog. Follow for more.",
+   "bg": "park",
+   "time": "sunset",
+   "chars": [
+    [
+     "frank",
+     0.35,
+     "joy",
+     "walk",
+     1
+    ],
+    [
+     "rex",
+     0.55,
+     "joy",
+     "walk",
+     1
+    ],
+    [
+     "ana",
+     0.75,
+     "happy",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide"
+  }
+ ]
+}
