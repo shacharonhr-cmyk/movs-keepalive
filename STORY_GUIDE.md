@@ -15,6 +15,16 @@ entry in `stories/metadata.json`. Then run `bash daily.sh <ids...>`.
 - Title: curiosity + emotion, under 70 characters, ends with " #shorts". No #fyp / #foryou.
 - Description: 1-2 sentences teasing the story, then a comment question ("Would you...? 👇").
 
+## Channel data (2026-12-09, first 9 uploads)
+- Best: "The Scariest Kid In Town Followed Me Home Every Day" 1009 views; "A Boy Sold Lemonade In
+  The Rain... Then A Fire Truck Stopped" 961 views in 8 hours (56 s = short format grows fastest);
+  "They Called Him 'Trash Boy'..." 805; "She Called Her Dead Grandpa... Then Someone Answered" 673.
+- Worst: "She Ordered Dinner For Two..." 48; "The Janitor Who Pretended Not To Know Me" 64.
+- So: kids/teens + bullying, a stranger with a secret, a mystery the viewer must solve
+  ("Followed Me", "Someone Answered", "Then X Stopped") beat quiet stories about lonely elders.
+- Titles that work: a concrete mystery or conflict + a cliffhanger ("... Then ___"). Avoid titles
+  that already tell the sad ending. Likes are low on some: end on a strong emotional payoff line.
+
 ## JSON schema (copy `stories/queue/07_lemonade_in_the_rain.json` as the template)
 - `id`, `title`, `voice` ("af_heart"), `hook`, `speed` (1.0), `target` [48, 60]
 - `cast`: voice blends. `narrator` is required. Kokoro voices: af_heart af_bella af_sky af_nova
