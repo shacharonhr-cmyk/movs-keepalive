@@ -25,6 +25,19 @@ entry in `stories/metadata.json`. Then run `bash daily.sh <ids...>`.
 - Titles that work: a concrete mystery or conflict + a cliffhanger ("... Then ___"). Avoid titles
   that already tell the sad ending. Likes are low on some: end on a strong emotional payoff line.
 
+## Daily format mix (test, measure, double down)
+Goal: 1000 subscribers + maximum views by Jan 1. Each day write 5 stories in this mix:
+1. **Karma / justice twist** (x2): someone is judged or humiliated (rich customer, mean teacher,
+   bully, snob) and the twist reveals who the humble person really is. Satisfying payoff.
+2. **Kid/teen mystery** (x1): a strange behaviour the viewer wants explained ("followed me home",
+   "never ate lunch", "called a dead man's phone"), answered in the last 10 s.
+3. **Two-part series** (x1, alternate days): Part 1 ends on a cliffhanger with
+   "Follow so you don't miss Part 2." Title starts "Part 1:". The next day's batch includes Part 2
+   (title "Part 2: ..."), which starts with a 1-line recap. Series drive subscriptions.
+4. **Wildcard** (x1): any proven theme from the channel data, or a new idea (animal hero, ...).
+- Loop ending: when possible, the last line should lead back into the first line, so replays feel natural.
+- Each day, check today's stats (see daily task) and replace the weakest format with more of the best.
+
 ## JSON schema (copy `stories/queue/07_lemonade_in_the_rain.json` as the template)
 - `id`, `title`, `voice` ("af_heart"), `hook`, `speed` (1.0), `target` [48, 60]
 - `cast`: voice blends. `narrator` is required. Kokoro voices: af_heart af_bella af_sky af_nova
