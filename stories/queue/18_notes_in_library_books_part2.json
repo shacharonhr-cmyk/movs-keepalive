@@ -1,0 +1,237 @@
+{
+ "id": "18_notes_in_library_books_part2",
+ "title": "Part 2: The Notes In The Library Books... Who Was J? 📚 #shorts",
+ "voice": "af_heart",
+ "hook": "PART 2: WHO WAS WRITING THE NOTES?",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "ava": {
+   "af_nova": 0.6,
+   "af_sky": 0.4
+  },
+  "joe": {
+   "bm_george": 0.6,
+   "am_onyx": 0.4
+  }
+ },
+ "chars": {
+  "ava": {
+   "type": "human",
+   "age": "teen",
+   "skin": "#f1cfb4",
+   "hair": "#2b1b12",
+   "style": "long",
+   "shirt": "#7b6cd9",
+   "pants": "#3a3a52",
+   "extras": [
+    "backpack"
+   ]
+  },
+  "joe": {
+   "type": "human",
+   "age": "elder",
+   "skin": "#e0b08c",
+   "hair": "#d8d8d8",
+   "style": "bald_sides",
+   "shirt": "#3f5a3f",
+   "pants": "#2f2f2f",
+   "extras": [
+    "beard"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "Ava walked into the closed hospital at night... toward the only window with a light on.",
+   "bg": "hospital",
+   "time": "night",
+   "chars": [
+    [
+     "ava",
+     0.5,
+     "scared",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "close:ava",
+   "mood": "tense",
+   "weather": "rain",
+   "sfx": [
+    "rain",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "Top floor. A door was open. Inside, an old man sat with a stack of yellow papers.",
+   "bg": "hallway",
+   "time": "night",
+   "chars": [
+    [
+     "joe",
+     0.5,
+     "neutral",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "tense",
+   "sfx": [
+    "door"
+   ]
+  },
+  {
+   "t": "{ava|Are you... J?}",
+   "bg": "hallway",
+   "time": "night",
+   "chars": [
+    [
+     "ava",
+     0.5,
+     "scared",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:ava",
+   "dtone": "whisper"
+  },
+  {
+   "t": "{joe|Joe. The night guard. They closed this place twenty years ago... but I never left.}",
+   "bg": "hallway",
+   "time": "night",
+   "chars": [
+    [
+     "joe",
+     0.5,
+     "sad",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "close:joe",
+   "dtone": "sad"
+  },
+  {
+   "t": "Twenty years ago, his daughter *Julia* was a patient here. She loved one book. The book about the stars.",
+   "bg": "hallway",
+   "time": "night",
+   "chars": [
+    [
+     "joe",
+     0.5,
+     "cry",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "close:joe",
+   "mood": "sad"
+  },
+  {
+   "t": "Every week, she hid notes in it for other sick kids. So nobody would feel alone.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "joe",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "med:joe",
+   "mood": "sad"
+  },
+  {
+   "t": "Julia never came home. So Joe kept writing her notes... hoping one day, someone would answer.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "joe",
+     0.5,
+     "cry",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:joe"
+  },
+  {
+   "t": "{joe|You're the first one in twenty years who wrote back.}",
+   "bg": "hallway",
+   "time": "night",
+   "chars": [
+    [
+     "joe",
+     0.5,
+     "cry",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "close:joe",
+   "dtone": "sad"
+  },
+  {
+   "t": "Ava didn't say anything. She just sat down next to him... and opened the book.",
+   "bg": "hallway",
+   "time": "night",
+   "chars": [
+    [
+     "ava",
+     0.4,
+     "warm",
+     "sit",
+     1
+    ],
+    [
+     "joe",
+     0.62,
+     "sad",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "hope"
+  },
+  {
+   "t": "Now every Sunday, they hide new notes together. For the next kid who feels alone. Follow for more.",
+   "bg": "school",
+   "time": "sunset",
+   "chars": [
+    [
+     "ava",
+     0.4,
+     "joy",
+     "idle",
+     1
+    ],
+    [
+     "joe",
+     0.62,
+     "happy",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy"
+  }
+ ],
+ "char_speed": {
+  "joe": 0.92
+ }
+}

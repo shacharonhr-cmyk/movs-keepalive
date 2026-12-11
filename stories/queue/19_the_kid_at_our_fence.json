@@ -1,0 +1,249 @@
+{
+ "id": "19_the_kid_at_our_fence",
+ "title": "A Creepy Kid Stood At Our Fence Every Night... Then Dad Went Outside 😨 #shorts",
+ "voice": "af_heart",
+ "hook": "WHY WAS HE WATCHING US EVERY NIGHT?",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "dad": {
+   "am_michael": 0.7,
+   "am_echo": 0.3
+  },
+  "kid": {
+   "am_puck": 0.6,
+   "af_sky": 0.4
+  },
+  "me": {
+   "af_sky": 0.7,
+   "af_nova": 0.3
+  }
+ },
+ "chars": {
+  "kid": {
+   "type": "human",
+   "age": "child",
+   "skin": "#c99470",
+   "hair": "#1e140c",
+   "style": "short_messy",
+   "shirt": "#6b6b6b",
+   "pants": "#2c2c34",
+   "extras": [
+    "hood_jacket"
+   ]
+  },
+  "dad": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#efc3a0",
+   "hair": "#5b3b22",
+   "style": "short",
+   "shirt": "#9b2c2c",
+   "pants": "#2b3445",
+   "extras": []
+  },
+  "me": {
+   "type": "human",
+   "age": "child",
+   "skin": "#f3d0b3",
+   "hair": "#c78b3b",
+   "style": "ponytail",
+   "shirt": "#f2a3c0",
+   "pants": "#3c4a66",
+   "extras": []
+  }
+ },
+ "shots": [
+  {
+   "t": "Every night at dinner, a kid stood at our fence... and just *stared* at our window.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "kid",
+     0.5,
+     "neutral",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:kid",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "He never moved. He never said a word. He was there every night at exactly seven.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "kid",
+     0.5,
+     "neutral",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "tense"
+  },
+  {
+   "t": "{me|Dad... he's there again. I'm scared.}",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "me",
+     0.5,
+     "scared",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:me",
+   "dtone": "whisper"
+  },
+  {
+   "t": "So one night, Dad put down his fork... and walked outside.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "dad",
+     0.5,
+     "angry",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "med:dad",
+   "sfx": [
+    "door",
+    "whoosh"
+   ]
+  },
+  {
+   "t": "{dad|Hey! Why are you watching my family?}",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "dad",
+     0.5,
+     "angry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:dad",
+   "dtone": "neutral"
+  },
+  {
+   "t": "The kid didn't run. He looked at the ground and whispered...",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "kid",
+     0.5,
+     "sad",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:kid",
+   "mood": "sad"
+  },
+  {
+   "t": "{kid|I'm sorry. I just like to watch how families eat together. My mom works nights.}",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "kid",
+     0.5,
+     "cry",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:kid",
+   "dtone": "sad"
+  },
+  {
+   "t": "He was eight. He ate cereal alone every night. Our window was the closest thing he had to a family dinner.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "kid",
+     0.4,
+     "cry",
+     "idle",
+     -1
+    ],
+    [
+     "dad",
+     0.62,
+     "sad",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "sad"
+  },
+  {
+   "t": "Dad was quiet for a moment. Then he opened the gate.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "dad",
+     0.5,
+     "warm",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:dad",
+   "mood": "hope"
+  },
+  {
+   "t": "Now there's a fourth chair at our table. And it's never empty at seven. Follow for more.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "kid",
+     0.5,
+     "joy",
+     "sit",
+     1
+    ],
+    [
+     "me",
+     0.75,
+     "happy",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "table": true,
+   "mood": "joy"
+  }
+ ],
+ "char_speed": {
+  "kid": 1.04
+ }
+}

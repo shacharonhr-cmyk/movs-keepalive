@@ -306,8 +306,8 @@ def draw_overlays(c, story, t, chunks, total, show_captions=True):
     c.drawPath(heart, skia.Paint(AntiAlias=True, Color=KEYCOL))
     # hook
     if t < 3.6:
-        a = ease(t / 0.35) * (1 - ease((t - 3.2) / 0.4))
-        sc = 0.85 + 0.15 * ease(t / 0.35)
+        a = 1 - ease((t - 3.2) / 0.4)  # full strength on frame 0 = feed preview
+        sc = 1.0 + 0.04 * (1 - ease(t / 0.3))
         hf = font_black(int(96 * sc))
         words = [(x, 0) for x in story["hook"].split()]
         lines = wrap_words(words, hf, 960)

@@ -1,3 +1,4 @@
+import os
 """Stage finished videos for upload.
 
 Compresses each video, writes manifest.json (title/description/tags) and force-pushes a
@@ -51,4 +52,9 @@ def main(ids):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    ids = sys.argv[1:]
+    keep = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "output", "upload", "keep.txt")
+    if os.path.exists(keep):  # ids still waiting for upload are always staged first, in order
+        prev = [l.strip() for l in open(keep) if l.strip()]
+        ids = prev + [i for i in ids if i not in prev]
+    main(ids)

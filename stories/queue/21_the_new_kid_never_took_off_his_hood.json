@@ -1,0 +1,274 @@
+{
+ "id": "21_the_new_kid_never_took_off_his_hood",
+ "title": "The New Kid Never Took Off His Hood... Until The Bullies Pulled It Off 😢 #shorts",
+ "voice": "af_heart",
+ "hook": "WHAT WAS HE HIDING UNDER THE HOOD?",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "eli": {
+   "am_puck": 0.6,
+   "af_sky": 0.4
+  },
+  "bully": {
+   "am_liam": 0.6,
+   "am_echo": 0.4
+  },
+  "teacher": {
+   "af_sarah": 0.7,
+   "af_heart": 0.3
+  }
+ },
+ "chars": {
+  "eli": {
+   "type": "human",
+   "age": "child",
+   "skin": "#efc6a6",
+   "hair": "#efc6a6",
+   "style": "short",
+   "shirt": "#2f6db5",
+   "pants": "#2c3446",
+   "extras": [
+    "hood_jacket"
+   ]
+  },
+  "bully": {
+   "type": "human",
+   "age": "teen",
+   "skin": "#d9a37c",
+   "hair": "#3a2416",
+   "style": "spiky",
+   "shirt": "#b23a3a",
+   "pants": "#2a2a30",
+   "extras": []
+  },
+  "teacher": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#c48a62",
+   "hair": "#1c120c",
+   "style": "bun",
+   "shirt": "#7a5ca8",
+   "pants": "#33334a",
+   "extras": [
+    "glasses"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "The new kid never took off his hood. Not in class. Not at lunch. Not even when it was hot.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "eli",
+     0.5,
+     "sad",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:eli",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "His name was *Eli*. He was ten. And every day, the older kids made fun of him for it.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "eli",
+     0.4,
+     "scared",
+     "idle",
+     1
+    ],
+    [
+     "bully",
+     0.65,
+     "laugh",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "sfx": [
+    "crowd"
+   ]
+  },
+  {
+   "t": "{bully|What's under there, freak? Show us!}",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "bully",
+     0.5,
+     "laugh",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:bully",
+   "dtone": "neutral"
+  },
+  {
+   "t": "One day, in front of the whole class... the bully grabbed his hood and pulled it off.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "bully",
+     0.5,
+     "angry",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "med:bully",
+   "mood": "tense",
+   "sfx": [
+    "whoosh",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "The room went silent. Eli had *no hair*. Not a single strand.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "eli",
+     0.5,
+     "cry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:eli",
+   "mood": "sad"
+  },
+  {
+   "t": "{eli|I have cancer. I just... wanted to be normal here.}",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "eli",
+     0.5,
+     "cry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:eli",
+   "dtone": "sad"
+  },
+  {
+   "t": "The bully's face turned white. He didn't say a word. He just walked away.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "bully",
+     0.5,
+     "sad",
+     "walk",
+     -1
+    ]
+   ],
+   "cam": "close:bully"
+  },
+  {
+   "t": "The next morning, Eli walked into class... and froze.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "eli",
+     0.5,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:eli",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "Every boy in the class had shaved his head. And the first one, in the front row, was the bully.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "bully",
+     0.5,
+     "warm",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:bully",
+   "mood": "hope"
+  },
+  {
+   "t": "{bully|Now you're not the only one. Sit with us.}",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "bully",
+     0.5,
+     "warm",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:bully",
+   "dtone": "warm"
+  },
+  {
+   "t": "Eli never wore his hood again. Follow for more.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "eli",
+     0.4,
+     "joy",
+     "idle",
+     1
+    ],
+    [
+     "bully",
+     0.62,
+     "happy",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy",
+   "sfx": [
+    "applause"
+   ]
+  }
+ ],
+ "char_speed": {
+  "eli": 1.04
+ }
+}

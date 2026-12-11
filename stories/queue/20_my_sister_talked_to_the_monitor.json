@@ -1,0 +1,266 @@
+{
+ "id": "20_my_sister_talked_to_the_monitor",
+ "title": "My Little Sister Talked To A Stranger Every Night... Through The Baby Monitor 😳 #shorts",
+ "voice": "af_heart",
+ "hook": "WHO WAS TALKING TO MY SISTER AT NIGHT?",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "lily": {
+   "af_sky": 0.6,
+   "af_nicole": 0.4
+  },
+  "voice": {
+   "bm_george": 0.6,
+   "am_onyx": 0.4
+  },
+  "mom": {
+   "af_sarah": 0.7,
+   "af_heart": 0.3
+  }
+ },
+ "chars": {
+  "lily": {
+   "type": "human",
+   "age": "child",
+   "skin": "#f4d2b8",
+   "hair": "#e1b04a",
+   "style": "curly",
+   "shirt": "#f5b7d1",
+   "pants": "#7a8cc0",
+   "extras": []
+  },
+  "mom": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#f4d2b8",
+   "hair": "#8a5a2b",
+   "style": "long",
+   "shirt": "#5f8f7f",
+   "pants": "#333344",
+   "extras": []
+  },
+  "old": {
+   "type": "human",
+   "age": "elder",
+   "skin": "#e8c2a0",
+   "hair": "#cfcfcf",
+   "style": "bald_sides",
+   "shirt": "#6a5a8a",
+   "pants": "#3a3a3a",
+   "extras": [
+    "glasses"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "Every night, my five-year-old sister whispered *goodnight*... and someone through the baby monitor whispered back.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "lily",
+     0.5,
+     "happy",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:lily",
+   "mood": "tense",
+   "tone": "whisper",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "My mom heard it first. A man's voice. Old. Soft. Reading my sister a bedtime story.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "mom",
+     0.5,
+     "scared",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:mom",
+   "mood": "tense"
+  },
+  {
+   "t": "{voice|And the little bear fell asleep under the stars. Goodnight, Lily.}",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "lily",
+     0.5,
+     "warm",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "med:lily",
+   "dtone": "whisper"
+  },
+  {
+   "t": "{mom|Lily... who is that? Who are you talking to?}",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "mom",
+     0.5,
+     "scared",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:mom",
+   "dtone": "whisper"
+  },
+  {
+   "t": "{lily|That's Mr. Story. He reads to me every night. He says nobody listens to him anymore.}",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "lily",
+     0.5,
+     "happy",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:lily",
+   "dtone": "warm"
+  },
+  {
+   "t": "Mom called the police. They traced the signal... to the house right next door.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "mom",
+     0.5,
+     "angry",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "sfx": [
+    "traffic",
+    "whoosh"
+   ]
+  },
+  {
+   "t": "Inside was an old man, eighty-nine, alone. His old radio was picking up our monitor by accident.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "old",
+     0.5,
+     "scared",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:old",
+   "mood": "sad"
+  },
+  {
+   "t": "He thought he was talking to his granddaughter's voice in his memory. She lived across the world and never called.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "old",
+     0.5,
+     "cry",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:old",
+   "mood": "sad"
+  },
+  {
+   "t": "Mom stood there for a long time. Then she said something nobody expected.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "mom",
+     0.4,
+     "sad",
+     "idle",
+     1
+    ],
+    [
+     "old",
+     0.62,
+     "cry",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide"
+  },
+  {
+   "t": "{mom|Lily's bedtime is eight. Would you read to her in person?}",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "mom",
+     0.5,
+     "warm",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:mom",
+   "dtone": "warm",
+   "mood": "hope"
+  },
+  {
+   "t": "Now every night at eight, Mr. Story walks over... and Lily falls asleep before the last page. Follow for more.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "old",
+     0.4,
+     "joy",
+     "sit",
+     1
+    ],
+    [
+     "lily",
+     0.62,
+     "happy",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy"
+  }
+ ],
+ "char_speed": {
+  "lily": 1.05,
+  "voice": 0.9
+ }
+}

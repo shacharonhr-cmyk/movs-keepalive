@@ -1,0 +1,246 @@
+{
+ "id": "22_shoes_at_the_bus_stop",
+ "title": "She Left A Pair Of Shoes At The Bus Stop Every Morning... 👟 #shorts",
+ "voice": "af_heart",
+ "hook": "WHY DID SHE LEAVE SHOES AT THE BUS STOP?",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "zoe": {
+   "af_sky": 0.6,
+   "af_nova": 0.4
+  },
+  "boy": {
+   "am_puck": 0.6,
+   "af_sky": 0.4
+  },
+  "mom": {
+   "af_sarah": 0.7,
+   "af_heart": 0.3
+  }
+ },
+ "chars": {
+  "zoe": {
+   "type": "human",
+   "age": "child",
+   "skin": "#8d5a3b",
+   "hair": "#140c08",
+   "style": "ponytail",
+   "shirt": "#f0c419",
+   "pants": "#3a4a7a",
+   "extras": [
+    "backpack"
+   ]
+  },
+  "boy": {
+   "type": "human",
+   "age": "child",
+   "skin": "#d6a27c",
+   "hair": "#2a1a10",
+   "style": "short_messy",
+   "shirt": "#8a8a8a",
+   "pants": "#4a3a2a",
+   "extras": []
+  },
+  "mom": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#8d5a3b",
+   "hair": "#140c08",
+   "style": "bun",
+   "shirt": "#2e7d6b",
+   "pants": "#333344",
+   "extras": []
+  }
+ },
+ "shots": [
+  {
+   "t": "Every morning, a nine-year-old girl left a pair of shoes at the bus stop... and every morning, they were gone.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "zoe",
+     0.5,
+     "neutral",
+     "kneel",
+     1
+    ]
+   ],
+   "cam": "close:zoe",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "Her name was *Zoe*. Her mom noticed her shoes kept disappearing. Three pairs in one month.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "mom",
+     0.5,
+     "angry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:mom"
+  },
+  {
+   "t": "{mom|Zoe, where are your shoes? Are kids taking them from you?}",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "mom",
+     0.5,
+     "angry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:mom",
+   "dtone": "neutral"
+  },
+  {
+   "t": "Zoe just shook her head. So the next morning, Mom followed her.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "mom",
+     0.5,
+     "neutral",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "sfx": [
+    "traffic"
+   ]
+  },
+  {
+   "t": "Zoe put the shoes on the bench... and hid behind a tree.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "zoe",
+     0.5,
+     "neutral",
+     "kneel",
+     1
+    ]
+   ],
+   "cam": "med:zoe",
+   "mood": "tense"
+  },
+  {
+   "t": "Then a boy walked up. *Barefoot*. In the cold. He put the shoes on and smiled.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "boy",
+     0.5,
+     "joy",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:boy",
+   "mood": "sad"
+  },
+  {
+   "t": "{zoe|He walks three miles to school. His feet were bleeding. He'd never take them if he knew it was me.}",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "zoe",
+     0.5,
+     "sad",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:zoe",
+   "dtone": "whisper"
+  },
+  {
+   "t": "The shoes kept disappearing because he gave them to his little brothers.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "boy",
+     0.5,
+     "happy",
+     "walk",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "sad"
+  },
+  {
+   "t": "Mom didn't say a word. She took Zoe's hand... and drove straight to the shoe store.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "mom",
+     0.4,
+     "cry",
+     "idle",
+     1
+    ],
+    [
+     "zoe",
+     0.62,
+     "surprised",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "hope"
+  },
+  {
+   "t": "The next morning, there were *four* pairs at the bus stop. One for every boy in that family. Follow for more.",
+   "bg": "street",
+   "time": "sunset",
+   "chars": [
+    [
+     "zoe",
+     0.4,
+     "joy",
+     "idle",
+     1
+    ],
+    [
+     "boy",
+     0.62,
+     "joy",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy"
+  }
+ ],
+ "char_speed": {
+  "zoe": 1.04
+ }
+}
