@@ -6,14 +6,19 @@
 import subprocess, os, json, datetime
 
 BASE = "https://raw.githubusercontent.com/shacharonhr-cmyk/movs-keepalive/heartflix-uploads/"
-STATE = "/mnt/files/heartflix_uploaded.json"
+STATE = "/mnt/files/.composio/output/heartflix_uploaded.json"  # cloud-backed, survives sandbox changes
+OLD_STATE = "/mnt/files/heartflix_uploaded.json"
 
 
 def _state():
-    try:
-        return json.load(open(STATE))
-    except Exception:
-        return {"done": {}}
+    st = {"done": {}}
+    for p in (OLD_STATE, STATE):
+        try:
+            st["done"].update(json.load(open(p))["done"])
+        except Exception:
+            pass
+    os.makedirs(os.path.dirname(STATE), exist_ok=True)
+    return st
 
 
 def _channel_titles():
