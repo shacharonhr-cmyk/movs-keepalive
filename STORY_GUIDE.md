@@ -57,3 +57,10 @@ Goal: 1000 subscribers + maximum views by Jan 1. Each day write 5 stories in thi
 - act: idle walk sit kneel bed (dog: sit walk jump idle)
 - In `t`, `*word*` highlights a key word in the captions; `{who|line}` is spoken by `who`
   (a key of `cast`). Put dialogue in its own shot.
+
+## Data 2026-12-11 (12 videos, 4152 views)
+- WINNERS (20+ views/h): "Scariest Kid In Town Followed Me Home" (1241), "Boy Sold Lemonade In The Rain... Fire Truck Stopped" (1081, 56s). Then Trash Boy/Chef (811), Dead Grandpa phone (675).
+- Pattern of winners: a CHILD + a scary/mysterious premise in the title + a big public reveal (fire truck, chef on stage). Kids > adults > dogs.
+- LOSERS: lonely adults (Dinner for Two 47, Janitor 63), dog stories (227, 3).
+- 08/09/10/11 got 0-4 views: all uploaded in a burst on 12-09. Now uploads are spaced (1 per slot, 14:23/17:23/20:23/23:23 UTC). If spaced uploads still get 0, the cause is the content, not timing.
+- Next stories: at least 3 of 5 must star a kid/teen with a scary-or-mystery hook. Max 1 dog story per 3 days.
