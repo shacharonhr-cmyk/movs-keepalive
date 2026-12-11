@@ -23,6 +23,10 @@ def main(ids):
     if not os.path.isdir(os.path.join(REPO, ".git")):
         sh("git", "clone", "--depth", "1", URL, REPO)
     g = ["git", "-C", REPO]
+    have = set()
+    if subprocess.run(g + ["fetch", "-q", "--depth", "1", "origin", "heartflix-uploads"]).returncode == 0:
+        sh(*g, "update-ref", "refs/hf-prev", "FETCH_HEAD")
+        have = set(subprocess.run(g + ["ls-tree", "--name-only", "refs/hf-prev"], capture_output=True, text=True).stdout.split())
     sh(*g, "checkout", "-q", "--orphan", "stage-tmp")
     sh(*g, "rm", "-rqf", "--cached", ".")
     for f in os.listdir(REPO):
@@ -31,12 +35,18 @@ def main(ids):
     man = []
     for sid in ids:
         src = os.path.join(ROOT, "output", sid, sid + ".mp4")
-        qc = json.load(open(os.path.join(ROOT, "output", sid, "qc.json")))
-        if not qc.get("all_passed"):
+        dst = os.path.join(REPO, sid + ".mp4")
+        if not os.path.exists(src):
+            if sid + ".mp4" not in have:
+                print("skip (no video):", sid)
+                continue
+            with open(dst, "wb") as f:  # fresh container: reuse the already staged copy
+                sh(*g, "show", "refs/hf-prev:" + sid + ".mp4", stdout=f)
+        elif not json.load(open(os.path.join(ROOT, "output", sid, "qc.json"))).get("all_passed"):
             print("skip (QC failed):", sid)
             continue
-        dst = os.path.join(REPO, sid + ".mp4")
-        sh("ffmpeg", "-loglevel", "error", "-y", "-i", src, "-c:v", "libx264", "-crf", "27", "-preset", "fast",
+        else:
+          sh("ffmpeg", "-loglevel", "error", "-y", "-i", src, "-c:v", "libx264", "-crf", "27", "-preset", "fast",
            "-c:a", "copy", "-movflags", "+faststart", dst)
         m = meta[sid]
         desc = m["description"].split("\n\n(Original")[0].split("\n\nOriginal")[0]
@@ -56,7 +66,6 @@ if __name__ == "__main__":
     keep = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "output", "upload", "keep.txt")
     if os.path.exists(keep):  # ids still waiting for upload are always staged first, in order
         prev = [l.strip() for l in open(keep) if l.strip()]
-        prev = [i for i in prev if os.path.exists(os.path.join(os.path.dirname(keep), "..", i))]
         ids = prev + [i for i in ids if i not in prev]
     open(keep, "w").write("\n".join(ids) + "\n")
     main(ids)
