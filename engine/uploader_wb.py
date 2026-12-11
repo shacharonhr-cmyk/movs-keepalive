@@ -64,5 +64,5 @@ def upload_next(n=1):
         st["done"][m["file"]] = {"id": v.get("id"), "at": datetime.datetime.now(datetime.timezone.utc).isoformat()}
         json.dump(st, open(STATE, "w"))
         out.append({"file": m["file"], "id": v.get("id")})
-    left = len([m for m in man if m["file"] not in st["done"]])
-    return {"uploaded": out, "left_in_queue": left}
+    pending = [m["file"][:-4] for m in man if m["file"] not in st["done"]]
+    return {"uploaded": out, "left_in_queue": len(pending), "pending": pending}

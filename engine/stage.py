@@ -56,5 +56,7 @@ if __name__ == "__main__":
     keep = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "output", "upload", "keep.txt")
     if os.path.exists(keep):  # ids still waiting for upload are always staged first, in order
         prev = [l.strip() for l in open(keep) if l.strip()]
+        prev = [i for i in prev if os.path.exists(os.path.join(os.path.dirname(keep), "..", i))]
         ids = prev + [i for i in ids if i not in prev]
+    open(keep, "w").write("\n".join(ids) + "\n")
     main(ids)
