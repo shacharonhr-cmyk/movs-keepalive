@@ -1,0 +1,227 @@
+{
+ "id": "26_she_sold_her_bike",
+ "title": "A Little Girl Sold Her Bike For $40... Nobody Knew Why 🚲 #shorts",
+ "voice": "af_heart",
+ "hook": "WHY DID SHE SELL HER ONLY BIKE?",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "ruby": {
+   "af_sky": 0.6,
+   "af_nicole": 0.4
+  },
+  "dad": {
+   "am_michael": 0.7,
+   "am_echo": 0.3
+  }
+ },
+ "chars": {
+  "ruby": {
+   "type": "human",
+   "age": "child",
+   "skin": "#a8724f",
+   "hair": "#1c1410",
+   "style": "ponytail",
+   "shirt": "#e05a5a",
+   "pants": "#3c4a66",
+   "extras": []
+  },
+  "dad": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#a8724f",
+   "hair": "#1c1410",
+   "style": "short",
+   "shirt": "#8a8a8a",
+   "pants": "#2a2f3a",
+   "extras": []
+  }
+ },
+ "shots": [
+  {
+   "t": "A nine-year-old girl sold her only bike for forty dollars... and her dad found out *why* in the worst way.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "ruby",
+     0.5,
+     "sad",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:ruby",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "Her name was *Ruby*. That pink bike was her favorite thing in the world.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "ruby",
+     0.5,
+     "happy",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide"
+  },
+  {
+   "t": "Her dad lost his job six months ago. Every interview ended the same. *No*.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "dad",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:dad",
+   "mood": "sad"
+  },
+  {
+   "t": "He only had one old shirt. Torn at the collar. Ruby noticed.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "dad",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "xclose:dad",
+   "mood": "sad"
+  },
+  {
+   "t": "On the morning of his biggest interview, there was a box on his bed. A brand new suit.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "dad",
+     0.5,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:dad",
+   "mood": "tense",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "t": "{dad|Ruby... where did you get the money for this?}",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "dad",
+     0.5,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:dad",
+   "dtone": "whisper"
+  },
+  {
+   "t": "{ruby|I don't need a bike, Daddy. I need you to smile again.}",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "ruby",
+     0.5,
+     "warm",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:ruby",
+   "dtone": "warm"
+  },
+  {
+   "t": "He walked into that interview wearing his daughter's bike. And he got the job.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "dad",
+     0.5,
+     "joy",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "med:dad",
+   "mood": "hope",
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "t": "With his first paycheck, he found the man who bought the bike... and bought it back for double.",
+   "bg": "street",
+   "time": "sunset",
+   "chars": [
+    [
+     "dad",
+     0.5,
+     "happy",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy"
+  },
+  {
+   "t": "Ruby still rides it every day. With a new sticker: *Daddy's lucky bike*. Follow for more.",
+   "bg": "street",
+   "time": "sunset",
+   "chars": [
+    [
+     "ruby",
+     0.4,
+     "joy",
+     "walk",
+     1
+    ],
+    [
+     "dad",
+     0.62,
+     "joy",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy"
+  }
+ ],
+ "char_speed": {
+  "ruby": 1.04
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "id": "25_knocking_at_3am",
+ "title": "Someone Knocked On Our Door Every Night At 3AM... Then We Opened It 😨 #shorts",
+ "voice": "af_heart",
+ "hook": "WHO WAS KNOCKING AT 3AM?",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "me": {
+   "af_nova": 0.6,
+   "af_sky": 0.4
+  },
+  "old": {
+   "bm_george": 0.6,
+   "am_onyx": 0.4
+  }
+ },
+ "chars": {
+  "me": {
+   "type": "human",
+   "age": "teen",
+   "skin": "#f3d0b3",
+   "hair": "#2b1b12",
+   "style": "long",
+   "shirt": "#3d6b8f",
+   "pants": "#333344",
+   "extras": []
+  },
+  "old": {
+   "type": "human",
+   "age": "elder",
+   "skin": "#e0b08c",
+   "hair": "#d0d0d0",
+   "style": "bald_sides",
+   "shirt": "#7a6a4a",
+   "pants": "#3a3a3a",
+   "extras": [
+    "beard"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "For seven nights, someone knocked on our door at exactly *3AM*. Three slow knocks. Then nothing.",
+   "bg": "hallway",
+   "time": "night",
+   "chars": [
+    [
+     "me",
+     0.5,
+     "scared",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:me",
+   "mood": "tense",
+   "sfx": [
+    "door",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "Every time we looked outside, the street was empty.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "me",
+     0.5,
+     "scared",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "weather": "rain",
+   "sfx": [
+    "rain"
+   ]
+  },
+  {
+   "t": "So on the eighth night, I didn't sleep. I waited by the door.",
+   "bg": "hallway",
+   "time": "night",
+   "chars": [
+    [
+     "me",
+     0.5,
+     "neutral",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "med:me",
+   "mood": "tense"
+  },
+  {
+   "t": "Three o'clock. *Knock. Knock. Knock.* I opened the door.",
+   "bg": "hallway",
+   "time": "night",
+   "chars": [
+    [
+     "me",
+     0.5,
+     "scared",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "xclose:me",
+   "sfx": [
+    "door",
+    "whoosh"
+   ]
+  },
+  {
+   "t": "An old man stood there in his pajamas. Shaking. Barefoot in the rain.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "old",
+     0.5,
+     "sad",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:old",
+   "weather": "rain",
+   "mood": "sad",
+   "sfx": [
+    "rain"
+   ]
+  },
+  {
+   "t": "{old|I'm sorry... this is my house. My wife is waiting for me inside.}",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "old",
+     0.5,
+     "sad",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:old",
+   "dtone": "sad"
+  },
+  {
+   "t": "He built this house fifty years ago. He had dementia. His wife died here ten years ago.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "old",
+     0.5,
+     "cry",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:old",
+   "mood": "sad"
+  },
+  {
+   "t": "Every night, he escaped from the care home down the street... to come home to her.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "old",
+     0.4,
+     "cry",
+     "idle",
+     -1
+    ],
+    [
+     "me",
+     0.62,
+     "sad",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "weather": "rain"
+  },
+  {
+   "t": "I didn't call the police. I made him tea, and let him sit in his old chair.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "old",
+     0.5,
+     "warm",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:old",
+   "mood": "hope"
+  },
+  {
+   "t": "{old|She always loved this window. Thank you for keeping it warm.}",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "old",
+     0.5,
+     "happy",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:old",
+   "dtone": "warm"
+  },
+  {
+   "t": "Now every Sunday, I bring him home for tea. He still thinks it's his house. It is. Follow for more.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "old",
+     0.4,
+     "joy",
+     "sit",
+     1
+    ],
+    [
+     "me",
+     0.62,
+     "happy",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy"
+  }
+ ],
+ "char_speed": {
+  "old": 0.9
+ }
+}

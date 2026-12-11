@@ -1,0 +1,230 @@
+{
+ "id": "28_teacher_failed_him_on_purpose",
+ "title": "His Teacher Failed Him On Purpose... 10 Years Later He Found Out Why 😳 #shorts",
+ "voice": "af_heart",
+ "hook": "SHE FAILED HIM ON PURPOSE",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "bm_george": 0.5,
+   "am_michael": 0.5
+  },
+  "sam": {
+   "am_michael": 0.6,
+   "am_liam": 0.4
+  },
+  "teacher": {
+   "af_sarah": 0.6,
+   "af_nicole": 0.4
+  }
+ },
+ "chars": {
+  "sam": {
+   "type": "human",
+   "age": "teen",
+   "skin": "#c48a62",
+   "hair": "#1e140c",
+   "style": "short",
+   "shirt": "#3c5a7a",
+   "pants": "#2a2f3a",
+   "extras": [
+    "backpack"
+   ]
+  },
+  "teacher": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#f2cfb4",
+   "hair": "#8a5a2b",
+   "style": "bun",
+   "shirt": "#7a5ca8",
+   "pants": "#33334a",
+   "extras": [
+    "glasses"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "His teacher failed him on purpose. He hated her for ten years... until he found out *why*.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "sam",
+     0.5,
+     "angry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:sam",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "*Sam* was the smartest kid in class. Straight A's. Then she gave him an F. On a perfect test.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "sam",
+     0.5,
+     "surprised",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "med:sam"
+  },
+  {
+   "t": "{sam|This is perfect! Why did you fail me?}",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "sam",
+     0.5,
+     "angry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:sam",
+   "dtone": "neutral"
+  },
+  {
+   "t": "{teacher|Because you're staying after school with me. Every day. All year.}",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "teacher",
+     0.5,
+     "neutral",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:teacher",
+   "dtone": "neutral"
+  },
+  {
+   "t": "Every day at three, while his friends left... Sam sat in her classroom until six.",
+   "bg": "school",
+   "time": "sunset",
+   "chars": [
+    [
+     "sam",
+     0.5,
+     "angry",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "sad"
+  },
+  {
+   "t": "Ten years later, Sam was a doctor. He came back to his old town... and heard about his friends.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "sam",
+     0.5,
+     "neutral",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide"
+  },
+  {
+   "t": "The kids who left at three every day? That year, they joined a gang. Most of them were in prison.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "sam",
+     0.5,
+     "sad",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:sam",
+   "mood": "sad",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "He found his old teacher. Retired. And finally asked.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "teacher",
+     0.4,
+     "surprised",
+     "sit",
+     1
+    ],
+    [
+     "sam",
+     0.62,
+     "sad",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide"
+  },
+  {
+   "t": "{teacher|They were waiting for you every day after school, Sam. I couldn't let them have you.}",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "teacher",
+     0.5,
+     "cry",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:teacher",
+   "dtone": "sad"
+  },
+  {
+   "t": "Sam hugged her for a long time. Then he framed that F... and hung it in his office. Follow for more.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "sam",
+     0.4,
+     "cry",
+     "idle",
+     1
+    ],
+    [
+     "teacher",
+     0.62,
+     "warm",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "hope"
+  }
+ ]
+}

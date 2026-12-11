@@ -1,0 +1,226 @@
+{
+ "id": "24_scammer_called_the_wrong_grandma",
+ "title": "A Scammer Called Grandma For Her Bank Info... She Was A Retired Detective 😂 #shorts",
+ "voice": "af_heart",
+ "hook": "HE CALLED THE WRONG GRANDMA",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "am_michael": 0.6,
+   "am_fenrir": 0.4
+  },
+  "gran": {
+   "af_nicole": 0.5,
+   "af_sarah": 0.5
+  },
+  "scam": {
+   "am_echo": 0.6,
+   "am_adam": 0.4
+  }
+ },
+ "chars": {
+  "gran": {
+   "type": "human",
+   "age": "elder",
+   "skin": "#c99470",
+   "hair": "#dcdcdc",
+   "style": "bun",
+   "shirt": "#2e5c8a",
+   "pants": "#333344",
+   "extras": [
+    "glasses",
+    "phone"
+   ]
+  },
+  "scam": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#e9c2a0",
+   "hair": "#3a2a1a",
+   "style": "short_messy",
+   "shirt": "#5b5b5b",
+   "pants": "#2a2a30",
+   "extras": [
+    "phone"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "A scammer called a sweet old grandma to steal her savings... he picked the *wrong* grandma.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "gran",
+     0.5,
+     "neutral",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:gran",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "{scam|Ma'am, this is your bank. Your account is in danger. I need your card number right now.}",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "scam",
+     0.5,
+     "neutral",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "close:scam",
+   "dtone": "neutral"
+  },
+  {
+   "t": "{gran|Oh my. Of course, dear. Just a moment, let me find my glasses.}",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "gran",
+     0.5,
+     "surprised",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:gran",
+   "dtone": "warm"
+  },
+  {
+   "t": "She didn't look for her glasses. She opened a notebook... and started writing.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "gran",
+     0.5,
+     "neutral",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "xclose:gran",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "t": "For forty minutes, she kept him talking. She asked about his day. His city. His mother.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "gran",
+     0.5,
+     "warm",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "med:gran"
+  },
+  {
+   "t": "He thought she was just lonely. He had no idea she was a detective for thirty-one years.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "scam",
+     0.5,
+     "laugh",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "close:scam"
+  },
+  {
+   "t": "{gran|Young man, can you hear that knock on your door?}",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "gran",
+     0.5,
+     "neutral",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:gran",
+   "dtone": "neutral",
+   "sfx": [
+    "door"
+   ]
+  },
+  {
+   "t": "He went silent. The police were standing outside his apartment.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "scam",
+     0.5,
+     "scared",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:scam",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "{gran|Forty minutes is all it takes to trace a call, dear. Say hi to your mother for me.}",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "gran",
+     0.5,
+     "laugh",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:gran",
+   "dtone": "warm"
+  },
+  {
+   "t": "He had stolen from sixty grandmas. Number sixty-one stopped him. Follow for more.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "gran",
+     0.5,
+     "joy",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy"
+  }
+ ],
+ "char_speed": {
+  "gran": 0.95
+ }
+}

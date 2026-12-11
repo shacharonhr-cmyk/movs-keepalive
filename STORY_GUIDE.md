@@ -64,3 +64,12 @@ Goal: 1000 subscribers + maximum views by Jan 1. Each day write 5 stories in thi
 - LOSERS: lonely adults (Dinner for Two 47, Janitor 63), dog stories (227, 3).
 - 08/09/10/11 got 0-4 views: all uploaded in a burst on 12-09. Now uploads are spaced (1 per slot, 14:23/17:23/20:23/23:23 UTC). If spaced uploads still get 0, the cause is the content, not timing.
 - Next stories: at least 3 of 5 must star a kid/teen with a scary-or-mystery hook. Max 1 dog story per 3 days.
+
+## VARIETY RULES (owner: "not all videos the same") — mandatory
+Rotate formats; in any batch no two stories share the same format, main setting (bg) or protagonist type:
+1. Kid/teen mystery (scary hook -> kind reveal)  2. Karma/justice twist  3. Funny-wholesome (grandma gamer, detective grandma)
+4. 3AM / creepy-sounding hook with a heartbreaking reveal  5. Underdog/sports  6. "Years later he found out why" (time jump)
+7. Two-part series  8. Family sacrifice (sold her bike)  9. Animal (max 1 per 3 days)
+- Rotate narrator voice per story: female {"af_heart":0.75,"af_bella":0.25}, male {"am_michael":0.6,"am_fenrir":0.4}, deep {"bm_george":0.5,"am_michael":0.5}.
+- Vary time/weather (day, sunset, night, rain) and endings (joy, bittersweet, funny).
+- Upload rate: 10/day (every 2h + daily). Daily batch size: N=10 if pending<=5, 6 if 6-12, 0 if >12.

@@ -1,0 +1,257 @@
+{
+ "id": "23_grandma_joined_the_tournament",
+ "title": "Grandma Accidentally Joined A Gaming Tournament... The Teens Laughed 🎮😂 #shorts",
+ "voice": "af_heart",
+ "hook": "GRANDMA VS 100 GAMERS",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "gran": {
+   "af_nicole": 0.5,
+   "af_sarah": 0.5
+  },
+  "teen": {
+   "am_liam": 0.6,
+   "am_echo": 0.4
+  },
+  "max": {
+   "am_puck": 0.6,
+   "af_sky": 0.4
+  }
+ },
+ "chars": {
+  "gran": {
+   "type": "human",
+   "age": "elder",
+   "skin": "#f2cfb4",
+   "hair": "#e6e6e6",
+   "style": "bun",
+   "shirt": "#c04a7a",
+   "pants": "#4a3a5a",
+   "extras": [
+    "glasses"
+   ]
+  },
+  "teen": {
+   "type": "human",
+   "age": "teen",
+   "skin": "#d9a37c",
+   "hair": "#2a1a10",
+   "style": "spiky",
+   "shirt": "#2a2a2a",
+   "pants": "#1f2a44",
+   "extras": [
+    "hood_jacket"
+   ]
+  },
+  "max": {
+   "type": "human",
+   "age": "child",
+   "skin": "#f2cfb4",
+   "hair": "#a0632d",
+   "style": "curly",
+   "shirt": "#3fa36b",
+   "pants": "#2c3446",
+   "extras": []
+  }
+ },
+ "shots": [
+  {
+   "t": "A seventy-eight-year-old grandma walked into a gaming tournament by *accident*... and the whole room laughed.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "gran",
+     0.5,
+     "surprised",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "close:gran",
+   "mood": "tense",
+   "sfx": [
+    "crowd",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "She was looking for the bingo hall. Her grandson *Max* was supposed to be with her.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "gran",
+     0.5,
+     "neutral",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "wide"
+  },
+  {
+   "t": "{teen|Grandma, this isn't bingo. You're gonna get destroyed in like five seconds.}",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "teen",
+     0.5,
+     "laugh",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:teen",
+   "dtone": "neutral"
+  },
+  {
+   "t": "{gran|Five seconds? Well. Let's see, sweetheart.}",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "gran",
+     0.5,
+     "warm",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:gran",
+   "dtone": "warm"
+  },
+  {
+   "t": "She sat down. Put on the headphones. Cracked her knuckles.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "gran",
+     0.5,
+     "neutral",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "xclose:gran",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "t": "Five seconds later, the teenager was out. Then the next one. And the next one.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "teen",
+     0.5,
+     "surprised",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "close:teen",
+   "sfx": [
+    "crowd"
+   ]
+  },
+  {
+   "t": "By the final round, a hundred kids were screaming her name.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "gran",
+     0.4,
+     "joy",
+     "sit",
+     1
+    ],
+    [
+     "teen",
+     0.65,
+     "surprised",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy",
+   "sfx": [
+    "applause"
+   ]
+  },
+  {
+   "t": "Then Max ran in, out of breath... and smiled like he knew a secret.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "max",
+     0.5,
+     "joy",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:max"
+  },
+  {
+   "t": "{max|I told you guys. She plays with me every single night since Grandpa passed.}",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "max",
+     0.5,
+     "happy",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:max",
+   "dtone": "warm"
+  },
+  {
+   "t": "Grandma won first place. And she used the prize money... to buy Max a new computer. Follow for more.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "gran",
+     0.4,
+     "joy",
+     "idle",
+     1
+    ],
+    [
+     "max",
+     0.62,
+     "joy",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy",
+   "sfx": [
+    "applause"
+   ]
+  }
+ ],
+ "char_speed": {
+  "gran": 0.95,
+  "max": 1.04
+ }
+}

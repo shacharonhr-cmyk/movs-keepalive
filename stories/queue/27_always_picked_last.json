@@ -1,0 +1,251 @@
+{
+ "id": "27_always_picked_last",
+ "title": "He Was Always Picked Last... Until The Final Game ⚽ #shorts",
+ "voice": "af_heart",
+ "hook": "EVERYONE LAUGHED WHEN HE GOT THE BALL",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "am_michael": 0.6,
+   "am_fenrir": 0.4
+  },
+  "leo": {
+   "am_puck": 0.6,
+   "af_sky": 0.4
+  },
+  "coach": {
+   "am_adam": 0.6,
+   "am_michael": 0.4
+  },
+  "star": {
+   "am_liam": 0.6,
+   "am_echo": 0.4
+  }
+ },
+ "chars": {
+  "leo": {
+   "type": "human",
+   "age": "child",
+   "skin": "#f0c4a0",
+   "hair": "#5a3a20",
+   "style": "short_messy",
+   "shirt": "#f2f2f2",
+   "pants": "#2a4a8a",
+   "extras": [
+    "glasses"
+   ]
+  },
+  "coach": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#8d5a3b",
+   "hair": "#140c08",
+   "style": "short",
+   "shirt": "#2a6a3a",
+   "pants": "#2a2a2a",
+   "extras": []
+  },
+  "star": {
+   "type": "human",
+   "age": "teen",
+   "skin": "#e9b997",
+   "hair": "#d9b25a",
+   "style": "spiky",
+   "shirt": "#c0392b",
+   "pants": "#2a2a2a",
+   "extras": []
+  }
+ },
+ "shots": [
+  {
+   "t": "He was the smallest kid on the team. Always picked last. And in the final game, they had *no choice*.",
+   "bg": "park",
+   "time": "day",
+   "chars": [
+    [
+     "leo",
+     0.5,
+     "scared",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:leo",
+   "mood": "tense",
+   "sfx": [
+    "crowd",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "His name was *Leo*. Ten years old. Thick glasses. He sat on the bench all season.",
+   "bg": "park",
+   "time": "day",
+   "chars": [
+    [
+     "leo",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "med:leo",
+   "mood": "sad"
+  },
+  {
+   "t": "{star|Coach, don't put him in. We'll lose for sure.}",
+   "bg": "park",
+   "time": "day",
+   "chars": [
+    [
+     "star",
+     0.5,
+     "angry",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:star",
+   "dtone": "neutral"
+  },
+  {
+   "t": "Then the star player twisted his ankle. One minute left. Score tied.",
+   "bg": "park",
+   "time": "day",
+   "chars": [
+    [
+     "star",
+     0.5,
+     "cry",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "close:star",
+   "sfx": [
+    "crowd",
+    "whoosh"
+   ]
+  },
+  {
+   "t": "{coach|Leo. You're in.}",
+   "bg": "park",
+   "time": "day",
+   "chars": [
+    [
+     "coach",
+     0.5,
+     "neutral",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:coach",
+   "dtone": "neutral"
+  },
+  {
+   "t": "The whole crowd groaned. Leo ran onto the field... and got the ball.",
+   "bg": "park",
+   "time": "day",
+   "chars": [
+    [
+     "leo",
+     0.5,
+     "neutral",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "tense",
+   "sfx": [
+    "crowd"
+   ]
+  },
+  {
+   "t": "One kid. Two kids. Three. He went past all of them. And he *scored*.",
+   "bg": "park",
+   "time": "day",
+   "chars": [
+    [
+     "leo",
+     0.5,
+     "joy",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "xclose:leo",
+   "sfx": [
+    "whoosh",
+    "applause"
+   ]
+  },
+  {
+   "t": "Nobody knew he practiced every night in the dark. Alone. Against an old wall.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "leo",
+     0.5,
+     "neutral",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "sad"
+  },
+  {
+   "t": "{leo|Nobody picked me. So I picked myself.}",
+   "bg": "park",
+   "time": "day",
+   "chars": [
+    [
+     "leo",
+     0.5,
+     "happy",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:leo",
+   "dtone": "warm"
+  },
+  {
+   "t": "The next season, he wasn't picked last. He was *captain*. Follow for more.",
+   "bg": "park",
+   "time": "sunset",
+   "chars": [
+    [
+     "leo",
+     0.4,
+     "joy",
+     "idle",
+     1
+    ],
+    [
+     "star",
+     0.62,
+     "happy",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy",
+   "sfx": [
+    "applause"
+   ]
+  }
+ ],
+ "char_speed": {
+  "leo": 1.04
+ }
+}
