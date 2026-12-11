@@ -444,6 +444,7 @@ def qc(story, mp4, words, wd):
     try:
         from spellchecker import SpellChecker
         sp = SpellChecker()
+        sp.word_frequency.load_words(["scammer", "scammers", "gamer", "gamers", "3am", "bingo", "dementia", "chemo"])
         sp.word_frequency.load_words(["hoodie", "hoodies", "stairwell"])  # valid words missing from the bundled dictionary
         names = {n.lower() for n in story["chars"]} | {w.lower() for w in story.get("names", [])}
         toks = {re.sub(r"[^A-Za-z']", "", part).lower().strip("'") for w in words for part in w["w"].split("-")}
