@@ -1,0 +1,236 @@
+{
+ "id": "15_the_boy_with_two_lunches",
+ "title": "Every Day He Brought Two Lunches... Nobody Knew Who The Second Was For 🥪 #shorts",
+ "voice": "af_heart",
+ "hook": "WHY DID HE BRING TWO LUNCHES?",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "sam": {
+   "am_puck": 0.6,
+   "af_sky": 0.4
+  },
+  "tyler": {
+   "am_liam": 0.6,
+   "am_echo": 0.4
+  }
+ },
+ "chars": {
+  "sam": {
+   "type": "human",
+   "age": "child",
+   "skin": "#e9b997",
+   "hair": "#5a3a20",
+   "style": "curly",
+   "shirt": "#4fa3d9",
+   "pants": "#3f4f6a",
+   "extras": [
+    "backpack"
+   ]
+  },
+  "tyler": {
+   "type": "human",
+   "age": "child",
+   "skin": "#d8a07a",
+   "hair": "#2a1c12",
+   "style": "spiky",
+   "shirt": "#5b5b5b",
+   "pants": "#2a2a30",
+   "extras": [
+    "hood_jacket"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "Every single day, an eight-year-old boy brought *two lunches* to school... and the second one always disappeared.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "sam",
+     0.5,
+     "neutral",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:sam",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "His name was *Sam*. The kids called him greedy. The teachers thought he was just hungry.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "sam",
+     0.5,
+     "sad",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "med:sam",
+   "mood": "sad",
+   "sfx": [
+    "crowd"
+   ]
+  },
+  {
+   "t": "But every lunch break, Sam walked behind the gym. Alone. With the second bag.",
+   "bg": "alley",
+   "time": "day",
+   "chars": [
+    [
+     "sam",
+     0.5,
+     "neutral",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide"
+  },
+  {
+   "t": "And the boy waiting for him there... was *Tyler*. The meanest kid in school.",
+   "bg": "alley",
+   "time": "day",
+   "chars": [
+    [
+     "tyler",
+     0.5,
+     "angry",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "close:tyler",
+   "mood": "tense",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "t": "The same Tyler who pushed Sam into the mud. The same Tyler who called him names every day.",
+   "bg": "alley",
+   "time": "day",
+   "chars": [
+    [
+     "tyler",
+     0.5,
+     "angry",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "med:tyler"
+  },
+  {
+   "t": "{tyler|Why do you keep doing this? I'm horrible to you.}",
+   "bg": "alley",
+   "time": "day",
+   "chars": [
+    [
+     "tyler",
+     0.5,
+     "sad",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "close:tyler",
+   "dtone": "sad"
+  },
+  {
+   "t": "{sam|Because I saw you sleeping in your mom's car. Nobody should be hungry.}",
+   "bg": "alley",
+   "time": "day",
+   "chars": [
+    [
+     "sam",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:sam",
+   "dtone": "whisper"
+  },
+  {
+   "t": "Tyler's family had lost their home. He hadn't told anyone. He was too ashamed.",
+   "bg": "alley",
+   "time": "day",
+   "chars": [
+    [
+     "tyler",
+     0.5,
+     "cry",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "close:tyler",
+   "mood": "sad"
+  },
+  {
+   "t": "For the first time in his life, the toughest kid in school cried... in front of someone.",
+   "bg": "alley",
+   "time": "day",
+   "chars": [
+    [
+     "tyler",
+     0.4,
+     "cry",
+     "sit",
+     1
+    ],
+    [
+     "sam",
+     0.62,
+     "warm",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide"
+  },
+  {
+   "t": "Today, Tyler walks Sam home every day. And nobody ever pushes Sam again. Follow for more.",
+   "bg": "street",
+   "time": "sunset",
+   "chars": [
+    [
+     "sam",
+     0.4,
+     "joy",
+     "walk",
+     1
+    ],
+    [
+     "tyler",
+     0.6,
+     "happy",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy"
+  }
+ ],
+ "char_speed": {
+  "sam": 1.04
+ }
+}

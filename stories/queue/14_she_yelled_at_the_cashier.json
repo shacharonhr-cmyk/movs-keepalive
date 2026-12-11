@@ -1,0 +1,264 @@
+{
+ "id": "14_she_yelled_at_the_cashier",
+ "title": "She Yelled At The Deaf Cashier... The Next Day She Had A Job Interview 😬 #shorts",
+ "voice": "af_heart",
+ "hook": "SHE YELLED AT HER... THEN CAME THE INTERVIEW",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "karen": {
+   "af_nicole": 0.6,
+   "af_sarah": 0.4
+  },
+  "man": {
+   "am_michael": 0.7,
+   "am_echo": 0.3
+  },
+  "cashier": {
+   "af_sky": 0.6,
+   "af_nova": 0.4
+  }
+ },
+ "chars": {
+  "karen": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#f2cdb0",
+   "hair": "#e3c06b",
+   "style": "bun",
+   "shirt": "#c2185b",
+   "pants": "#2d2d2d",
+   "extras": []
+  },
+  "man": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#a8724f",
+   "hair": "#1c1410",
+   "style": "short",
+   "shirt": "#3c5a7a",
+   "pants": "#2a2f3a",
+   "extras": [
+    "glasses"
+   ]
+  },
+  "cashier": {
+   "type": "human",
+   "age": "teen",
+   "skin": "#efc7a6",
+   "hair": "#7a3d1c",
+   "style": "ponytail",
+   "shirt": "#2e8b57",
+   "pants": "#2f2f3a",
+   "extras": []
+  }
+ },
+ "shots": [
+  {
+   "t": "A woman screamed at a young cashier for being slow... she had no idea who was standing behind her.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "karen",
+     0.5,
+     "angry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:karen",
+   "mood": "tense",
+   "sfx": [
+    "crowd",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "The cashier, *Mia*, was nineteen. She was deaf, and she read lips to understand customers.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "cashier",
+     0.5,
+     "scared",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:cashier",
+   "mood": "sad"
+  },
+  {
+   "t": "{karen|Are you stupid? I said bag it! Can't you hear me?}",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "karen",
+     0.5,
+     "angry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:karen",
+   "dtone": "neutral"
+  },
+  {
+   "t": "Mia's hands were shaking. Everyone in line looked away. Everyone except one man.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "cashier",
+     0.35,
+     "cry",
+     "idle",
+     1
+    ],
+    [
+     "man",
+     0.65,
+     "angry",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide"
+  },
+  {
+   "t": "{man|She can't hear you. But we all can. And you should be ashamed.}",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "man",
+     0.5,
+     "angry",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:man",
+   "dtone": "neutral"
+  },
+  {
+   "t": "The woman rolled her eyes, grabbed her bags, and walked out.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "karen",
+     0.5,
+     "angry",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "med:karen",
+   "sfx": [
+    "door",
+    "traffic"
+   ]
+  },
+  {
+   "t": "The next morning, she walked into the biggest job interview of her life.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "karen",
+     0.5,
+     "happy",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "hope"
+  },
+  {
+   "t": "She sat down, smiled, and looked up at the boss... and her smile *disappeared*.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "karen",
+     0.5,
+     "scared",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:karen",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat",
+    "whoosh"
+   ]
+  },
+  {
+   "t": "It was the man from the line. And he remembered her face.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "man",
+     0.5,
+     "neutral",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "close:man"
+  },
+  {
+   "t": "{man|We hire people who are kind when no one important is watching. Have a nice day.}",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "man",
+     0.5,
+     "neutral",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "close:man",
+   "dtone": "neutral"
+  },
+  {
+   "t": "And Mia? He offered her a job at his company the same day. Follow for more.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "cashier",
+     0.4,
+     "joy",
+     "idle",
+     1
+    ],
+    [
+     "man",
+     0.62,
+     "happy",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy"
+  }
+ ]
+}

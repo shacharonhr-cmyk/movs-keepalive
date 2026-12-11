@@ -1,0 +1,259 @@
+{
+ "id": "17_nobody_adopted_the_old_dog",
+ "title": "Nobody Adopted Him For 3 Years... Until A Blind Boy Came 🐕 #shorts",
+ "voice": "af_heart",
+ "hook": "NOBODY WANTED HIM... EXCEPT ONE BOY",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "noah": {
+   "am_puck": 0.6,
+   "af_sky": 0.4
+  },
+  "mom": {
+   "af_sarah": 0.7,
+   "af_heart": 0.3
+  }
+ },
+ "chars": {
+  "buddy": {
+   "type": "dog",
+   "fur": "#8c8c8c",
+   "fur2": "#e8e8e8",
+   "ears": "#555555",
+   "collar": "#d35400"
+  },
+  "noah": {
+   "type": "human",
+   "age": "child",
+   "skin": "#f0c4a0",
+   "hair": "#d9a441",
+   "style": "short",
+   "shirt": "#e6a23c",
+   "pants": "#3c4a66",
+   "extras": [
+    "glasses"
+   ]
+  },
+  "mom": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#f0c4a0",
+   "hair": "#a86b3a",
+   "style": "long",
+   "shirt": "#6c8ebf",
+   "pants": "#3a3a4a",
+   "extras": []
+  }
+ },
+ "shots": [
+  {
+   "t": "For three years, every family walked past his cage... until a little boy who *couldn't see* chose him.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "buddy",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:buddy",
+   "mood": "tense",
+   "sfx": [
+    "bark",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "His name was *Buddy*. He was old, grey, and missing half an ear. Nobody wanted him.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "buddy",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "sad"
+  },
+  {
+   "t": "Every weekend, families came. They picked the puppies. Buddy just watched them leave.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "buddy",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "med:buddy",
+   "sfx": [
+    "bark"
+   ]
+  },
+  {
+   "t": "Then one Saturday, a mom walked in with her seven-year-old son, *Noah*. Noah was blind.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "mom",
+     0.4,
+     "warm",
+     "walk",
+     1
+    ],
+    [
+     "noah",
+     0.6,
+     "neutral",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "hope"
+  },
+  {
+   "t": "{mom|Which one do you want, sweetheart? Just listen.}",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "mom",
+     0.5,
+     "warm",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:mom",
+   "dtone": "warm"
+  },
+  {
+   "t": "All the puppies were barking. But Noah walked past them... and stopped at the quiet cage.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "noah",
+     0.5,
+     "neutral",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "close:noah",
+   "sfx": [
+    "bark"
+   ]
+  },
+  {
+   "t": "Buddy pressed his nose against Noah's hand... and didn't let go.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "noah",
+     0.4,
+     "surprised",
+     "kneel",
+     1
+    ],
+    [
+     "buddy",
+     0.62,
+     "warm",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "{noah|This one. He's the only one who isn't trying to show off. He's just... staying with me.}",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "noah",
+     0.5,
+     "joy",
+     "kneel",
+     1
+    ]
+   ],
+   "cam": "close:noah",
+   "dtone": "warm"
+  },
+  {
+   "t": "The old dog nobody wanted learned to guide Noah everywhere. To school. Across streets. Home.",
+   "bg": "street",
+   "time": "sunset",
+   "chars": [
+    [
+     "noah",
+     0.4,
+     "happy",
+     "walk",
+     1
+    ],
+    [
+     "buddy",
+     0.6,
+     "joy",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy"
+  },
+  {
+   "t": "Sometimes the ones nobody chooses... are waiting for the one who really needs them. Follow for more.",
+   "bg": "park",
+   "time": "sunset",
+   "chars": [
+    [
+     "noah",
+     0.4,
+     "joy",
+     "sit",
+     1
+    ],
+    [
+     "buddy",
+     0.6,
+     "joy",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide"
+  }
+ ],
+ "char_speed": {
+  "noah": 1.04
+ }
+}

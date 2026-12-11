@@ -1,0 +1,267 @@
+{
+ "id": "13_he_mocked_the_old_man",
+ "title": "He Mocked The Old Man In The Restaurant... Then Learned Who He Was 😳 #shorts",
+ "voice": "af_heart",
+ "hook": "HE MOCKED THE OLD MAN... BIG MISTAKE",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "rich": {
+   "am_eric": 0.7,
+   "am_michael": 0.3
+  },
+  "oldman": {
+   "bm_george": 0.6,
+   "am_onyx": 0.4
+  },
+  "waiter": {
+   "am_liam": 0.7,
+   "am_puck": 0.3
+  }
+ },
+ "chars": {
+  "rich": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#f0c9a6",
+   "hair": "#d9b25a",
+   "style": "short",
+   "shirt": "#1f2a44",
+   "pants": "#1f2a44",
+   "extras": [
+    "glasses"
+   ]
+  },
+  "oldman": {
+   "type": "human",
+   "age": "elder",
+   "skin": "#e0b08c",
+   "hair": "#d8d8d8",
+   "style": "bald_sides",
+   "shirt": "#8a7a5c",
+   "pants": "#4a4238",
+   "extras": [
+    "beard"
+   ]
+  },
+  "waiter": {
+   "type": "human",
+   "age": "teen",
+   "skin": "#c48a62",
+   "hair": "#2a1a10",
+   "style": "short_messy",
+   "shirt": "#f2f2f2",
+   "pants": "#222222",
+   "extras": []
+  }
+ },
+ "shots": [
+  {
+   "t": "A rich man laughed at an old man in a fancy restaurant... and ten minutes later, his face went *white*.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "rich",
+     0.5,
+     "laugh",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:rich",
+   "table": true,
+   "mood": "tense",
+   "sfx": [
+    "crowd",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "The old man wore a torn jacket. He sat alone, and ordered only a cup of tea.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "oldman",
+     0.5,
+     "neutral",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "med:oldman",
+   "table": true
+  },
+  {
+   "t": "{rich|Waiter! Why is he here? Move him. He's ruining my dinner.}",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "rich",
+     0.5,
+     "angry",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:rich",
+   "dtone": "neutral",
+   "table": true
+  },
+  {
+   "t": "The young waiter, *Leo*, didn't move him. Instead, he brought the old man a free slice of cake.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "waiter",
+     0.4,
+     "warm",
+     "idle",
+     1
+    ],
+    [
+     "oldman",
+     0.65,
+     "surprised",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "table": true,
+   "mood": "hope"
+  },
+  {
+   "t": "{waiter|It's on me, sir. Everyone deserves something sweet.}",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "waiter",
+     0.5,
+     "warm",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:waiter",
+   "dtone": "warm"
+  },
+  {
+   "t": "The rich man stood up and yelled for the manager.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "rich",
+     0.5,
+     "angry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:rich",
+   "mood": "tense",
+   "sfx": [
+    "crowd"
+   ]
+  },
+  {
+   "t": "The manager ran out of the kitchen... and froze. Then he bowed to the *old man*.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "oldman",
+     0.5,
+     "neutral",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:oldman",
+   "sfx": [
+    "whoosh",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "The old man in the torn jacket... owned the restaurant. And eleven others.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "oldman",
+     0.4,
+     "warm",
+     "idle",
+     1
+    ],
+    [
+     "rich",
+     0.66,
+     "scared",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "table": true
+  },
+  {
+   "t": "{oldman|I wear this jacket to see who people really are. Sir, your dinner is over.}",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "oldman",
+     0.5,
+     "neutral",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:oldman",
+   "dtone": "neutral"
+  },
+  {
+   "t": "And Leo? The next morning, he became the youngest manager in the company's history. Follow for more.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "waiter",
+     0.45,
+     "joy",
+     "idle",
+     1
+    ],
+    [
+     "oldman",
+     0.65,
+     "happy",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy",
+   "sfx": [
+    "applause"
+   ]
+  }
+ ],
+ "char_speed": {
+  "oldman": 0.92
+ }
+}

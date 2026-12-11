@@ -1,0 +1,212 @@
+{
+ "id": "16_notes_in_library_books_part1",
+ "title": "Part 1: She Found Secret Notes Inside Library Books... 📚 #shorts",
+ "voice": "af_heart",
+ "hook": "SOMEONE HID NOTES IN LIBRARY BOOKS",
+ "speed": 1.0,
+ "target": [
+  48,
+  60
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "ava": {
+   "af_nova": 0.6,
+   "af_sky": 0.4
+  }
+ },
+ "chars": {
+  "ava": {
+   "type": "human",
+   "age": "teen",
+   "skin": "#f1cfb4",
+   "hair": "#2b1b12",
+   "style": "long",
+   "shirt": "#7b6cd9",
+   "pants": "#3a3a52",
+   "extras": [
+    "backpack"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "A sixteen-year-old girl found a secret note hidden inside a library book... and it changed everything.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "ava",
+     0.5,
+     "surprised",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:ava",
+   "mood": "tense",
+   "tone": "whisper",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "Her name was *Ava*. She borrowed an old book about the stars. A small yellow paper fell out.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "ava",
+     0.5,
+     "neutral",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "med:ava"
+  },
+  {
+   "t": "It said: *If you're reading this, you're not alone. Write back. Shelf twelve.*",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "ava",
+     0.5,
+     "surprised",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:ava",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "t": "Ava thought it was a joke. But she wrote back anyway... and put her note on shelf twelve.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "ava",
+     0.5,
+     "neutral",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide"
+  },
+  {
+   "t": "Three days later, there was an answer. In the same handwriting.",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "ava",
+     0.5,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:ava",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "{ava|It says... I've waited twenty years for someone to answer.}",
+   "bg": "hallway",
+   "time": "day",
+   "chars": [
+    [
+     "ava",
+     0.5,
+     "scared",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:ava",
+   "dtone": "whisper"
+  },
+  {
+   "t": "The notes kept coming. Kind. Sad. And every one was signed with the same letter: *J*.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "ava",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "med:ava",
+   "mood": "sad"
+  },
+  {
+   "t": "Then Ava found the last note. It had an address. The old hospital at the edge of town.",
+   "bg": "room",
+   "time": "night",
+   "chars": [
+    [
+     "ava",
+     0.5,
+     "scared",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:ava",
+   "mood": "tense"
+  },
+  {
+   "t": "That hospital closed twenty years ago. Nobody goes there.",
+   "bg": "hospital",
+   "time": "night",
+   "chars": [
+    [
+     "ava",
+     0.5,
+     "scared",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "weather": "rain",
+   "sfx": [
+    "rain",
+    "thunder"
+   ]
+  },
+  {
+   "t": "But when Ava got there... one window on the top floor was *lit*. Follow so you don't miss Part 2.",
+   "bg": "hospital",
+   "time": "night",
+   "chars": [
+    [
+     "ava",
+     0.5,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:ava",
+   "weather": "rain",
+   "sfx": [
+    "thunder",
+    "heartbeat"
+   ]
+  }
+ ]
+}

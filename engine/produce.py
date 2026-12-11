@@ -18,13 +18,20 @@ ACTIVE = skia.Color(255, 214, 64)
 
 
 def set_status(sid, **kw):
+    import fcntl
     os.makedirs(os.path.dirname(STATUS), exist_ok=True)
-    st = json.load(open(STATUS)) if os.path.exists(STATUS) else {}
-    st.setdefault(sid, {}).update(kw)
-    st[sid]["updated"] = time.strftime("%Y-%m-%d %H:%M:%S")
-    tmp = STATUS + ".tmp"
-    json.dump(st, open(tmp, "w"), indent=1)
-    os.replace(tmp, STATUS)
+    with open(STATUS + ".lock", "w") as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        try:
+            st = json.load(open(STATUS)) if os.path.exists(STATUS) else {}
+        except Exception:
+            st = {}
+        st.setdefault(sid, {}).update(kw)
+        st[sid]["updated"] = time.strftime("%Y-%m-%d %H:%M:%S")
+        tmp = f"{STATUS}.{os.getpid()}.tmp"
+        with open(tmp, "w") as f:
+            json.dump(st, f, indent=1)
+        os.replace(tmp, STATUS)
 
 
 def ease(x):
