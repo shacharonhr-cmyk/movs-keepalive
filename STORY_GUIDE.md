@@ -73,3 +73,13 @@ Rotate formats; in any batch no two stories share the same format, main setting 
 - Rotate narrator voice per story: female {"af_heart":0.75,"af_bella":0.25}, male {"am_michael":0.6,"am_fenrir":0.4}, deep {"bm_george":0.5,"am_michael":0.5}.
 - Vary time/weather (day, sunset, night, rain) and endings (joy, bittersweet, funny).
 - Upload rate: 10/day (every 2h + daily). Daily batch size: N=10 if pending<=5, 6 if 6-12, 0 if >12.
+
+## HOOK RULES (for millions of views) — mandatory
+- First sentence (the first 2 seconds) = the whole conflict + a question the viewer NEEDS answered. Never start with a name or setting.
+  Good: "A kid stood at our fence every night and stared at our window." / "Someone knocked on our door every night at 3AM."
+- Title = curiosity gap + specific number/detail + emoji: "...Every Night At 3AM", "...For 3 Years", "$900". Never reveal the twist in the title.
+- An unexpected element every 5-7 seconds (new character, reveal, reversal). No two calm shots in a row.
+- The twist must REFRAME the scary/bad thing as kind (the creepy kid was hungry; the F saved him). That flip is what gets shares.
+- Last line loops back to the first image (fence, 3AM, shoes) so the replay feels seamless; replays push Shorts.
+- Ending emotion must be strong: tears, laughter or "justice". No flat endings.
+- Use "If you're reading this...", "Nobody knew why...", "...then she found out why" patterns sparingly, max 1 per batch each.
