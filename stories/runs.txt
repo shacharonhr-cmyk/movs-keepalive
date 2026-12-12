@@ -3,3 +3,4 @@
 2026-12-11 PASS 5/5
 2026-12-11b PASS 5/5 (extra batch 18-22)
 2026-12-11c PASS 5/6 (23-28, 24 rerun)
+2026-12-12 PASS 0/0 (queue 15 > 12; deleted 4, requeued 3)

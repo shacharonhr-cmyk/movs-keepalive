@@ -83,3 +83,9 @@ Rotate formats; in any batch no two stories share the same format, main setting 
 - Last line loops back to the first image (fence, 3AM, shoes) so the replay feels seamless; replays push Shorts.
 - Ending emotion must be strong: tears, laughter or "justice". No flat endings.
 - Use "If you're reading this...", "Nobody knew why...", "...then she found out why" patterns sparingly, max 1 per batch each.
+
+## Data 2026-12-12 (spaced uploads WORK; 7619 views)
+- TOP by views/h: Deaf Cashier karma 82.9/h (1225 in 15h), Mocked Old Man karma 65.6/h, $900 Wallet honesty 52.6/h. All 50-59s, KARMA/JUSTICE or honesty-reward twists.
+- Burst-upload theory confirmed: same-quality videos spaced 2h+ get 1000+ views; burst ones got 0.
+- Bottom: Janitor (63, 110h), Dog bus stop (227). Deleted 08, 09, 10, 03 (11 already gone); 09/10/11 re-queued with new titles.
+- LESSON: next batches = 50% karma/justice (rude person humbled by the person they mocked), rest by variety rules.
