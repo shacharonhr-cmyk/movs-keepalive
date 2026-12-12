@@ -36,12 +36,12 @@ def main(ids):
     for sid in ids:
         src = os.path.join(ROOT, "output", sid, sid + ".mp4")
         dst = os.path.join(REPO, sid + ".mp4")
-        if not os.path.exists(src):
-            if sid + ".mp4" not in have:
-                print("skip (no video):", sid)
-                continue
-            with open(dst, "wb") as f:  # fresh container: reuse the already staged copy
+        if sid + ".mp4" in have:  # already compressed on the uploads branch: reuse (fast restage)
+            with open(dst, "wb") as f:
                 sh(*g, "show", "refs/hf-prev:" + sid + ".mp4", stdout=f)
+        elif not os.path.exists(src):
+            print("skip (no video):", sid)
+            continue
         elif not json.load(open(os.path.join(ROOT, "output", sid, "qc.json"))).get("all_passed"):
             print("skip (QC failed):", sid)
             continue
