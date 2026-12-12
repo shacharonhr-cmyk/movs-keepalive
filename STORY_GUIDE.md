@@ -89,3 +89,11 @@ Rotate formats; in any batch no two stories share the same format, main setting 
 - Burst-upload theory confirmed: same-quality videos spaced 2h+ get 1000+ views; burst ones got 0.
 - Bottom: Janitor (63, 110h), Dog bus stop (227). Deleted 08, 09, 10, 03 (11 already gone); 09/10/11 re-queued with new titles.
 - LESSON: next batches = 50% karma/justice (rude person humbled by the person they mocked), rest by variety rules.
+
+## WHY VIDEOS STALL AT ~1,000 VIEWS (2026-12-12) + experiment
+- ~1,000 views = YouTube's first test audience. A Short only gets pushed further when that test audience
+  (a) watches most of it / replays it, (b) doesn't swipe away in the first 2s, (c) likes, comments, shares.
+- Our numbers: likes ~2-3%, comments ~0. Comments are almost zero -> weak signal. Videos are 50-60s -> lower % watched.
+- EXPERIMENT A/B (29-32 first in queue): 30-36s karma stories, 8 shots, spoken comment question at the end
+  ("Would you have treated him? Comment below"). Compare views/h + comments vs the 50-60s karma winners (cashier 83/h).
+- If short wins: switch default target to [28,38]. If not: keep [48,60]. Always end with a spoken question.

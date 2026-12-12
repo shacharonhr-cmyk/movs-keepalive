@@ -1,0 +1,197 @@
+{
+ "id": "32_the_tip_she_refused",
+ "title": "She Refused A $500 Tip... The Man's Reason Made Her Cry 💵 #shorts",
+ "voice": "af_heart",
+ "hook": "WHY DID SHE REFUSE $500?",
+ "speed": 1.0,
+ "target": [
+  28,
+  38
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "wait": {
+   "af_sky": 0.6,
+   "af_nova": 0.4
+  },
+  "man": {
+   "am_adam": 0.6,
+   "am_michael": 0.4
+  }
+ },
+ "chars": {
+  "wait": {
+   "type": "human",
+   "age": "teen",
+   "skin": "#efc7a6",
+   "hair": "#7a3d1c",
+   "style": "ponytail",
+   "shirt": "#2e8b57",
+   "pants": "#2f2f3a",
+   "extras": []
+  },
+  "man": {
+   "type": "human",
+   "age": "elder",
+   "skin": "#c99470",
+   "hair": "#cfcfcf",
+   "style": "bald_sides",
+   "shirt": "#6a5a8a",
+   "pants": "#3a3a3a",
+   "extras": [
+    "glasses"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "A waitress refused a five hundred dollar tip... then the old man told her why he left it.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "wait",
+     0.5,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:wait",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "{wait|Sir, this is way too much. I can't take this.}",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "wait",
+     0.5,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:wait",
+   "dtone": "whisper"
+  },
+  {
+   "t": "He came every Tuesday. Same booth. Ordered for two. But always sat alone.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "man",
+     0.5,
+     "sad",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "med:man",
+   "table": true,
+   "mood": "sad"
+  },
+  {
+   "t": "She was the only one who never asked why. She just set two plates. Every week.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "wait",
+     0.4,
+     "warm",
+     "idle",
+     1
+    ],
+    [
+     "man",
+     0.62,
+     "sad",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "table": true
+  },
+  {
+   "t": "{man|My wife died a year ago. You let me have dinner with her every Tuesday.}",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "man",
+     0.5,
+     "cry",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:man",
+   "dtone": "sad"
+  },
+  {
+   "t": "{man|Today is our fiftieth anniversary. Please. Let me thank you.}",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "man",
+     0.5,
+     "warm",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:man",
+   "dtone": "warm"
+  },
+  {
+   "t": "She took the money. Then she sat down... in the second chair.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "wait",
+     0.5,
+     "cry",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "close:wait",
+   "mood": "hope"
+  },
+  {
+   "t": "Would you have taken it? Comment below, and follow for more.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "wait",
+     0.4,
+     "warm",
+     "sit",
+     1
+    ],
+    [
+     "man",
+     0.62,
+     "happy",
+     "sit",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy"
+  }
+ ]
+}

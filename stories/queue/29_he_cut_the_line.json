@@ -1,0 +1,204 @@
+{
+ "id": "29_he_cut_the_line",
+ "title": "He Cut In Front Of A Pregnant Woman... Then The Doctor Walked In 😳 #shorts",
+ "voice": "af_heart",
+ "hook": "HE CUT THE LINE... BIG MISTAKE",
+ "speed": 1.0,
+ "target": [
+  28,
+  38
+ ],
+ "cast": {
+  "narrator": {
+   "am_michael": 0.6,
+   "am_fenrir": 0.4
+  },
+  "man": {
+   "am_eric": 0.7,
+   "am_michael": 0.3
+  },
+  "doc": {
+   "af_sarah": 0.6,
+   "af_nicole": 0.4
+  }
+ },
+ "chars": {
+  "man": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#f0c9a6",
+   "hair": "#3a2a1a",
+   "style": "short",
+   "shirt": "#1f2a44",
+   "pants": "#1f2a44",
+   "extras": [
+    "glasses"
+   ]
+  },
+  "wom": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#c48a62",
+   "hair": "#1c120c",
+   "style": "long",
+   "shirt": "#e3a6c6",
+   "pants": "#3a3a52",
+   "extras": []
+  },
+  "doc": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#c48a62",
+   "hair": "#1c120c",
+   "style": "bun",
+   "shirt": "#f2f2f2",
+   "pants": "#7aa0c4",
+   "extras": []
+  }
+ },
+ "shots": [
+  {
+   "t": "A man pushed in front of a pregnant woman at the hospital... ten minutes later, he *begged* her for help.",
+   "bg": "hospital",
+   "time": "day",
+   "chars": [
+    [
+     "man",
+     0.5,
+     "angry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:man",
+   "mood": "tense",
+   "sfx": [
+    "crowd",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "{man|Move. I'm in a hurry. My time matters.}",
+   "bg": "hospital",
+   "time": "day",
+   "chars": [
+    [
+     "man",
+     0.5,
+     "angry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:man",
+   "dtone": "neutral"
+  },
+  {
+   "t": "She didn't argue. She just stepped back, and smiled.",
+   "bg": "hospital",
+   "time": "day",
+   "chars": [
+    [
+     "wom",
+     0.5,
+     "warm",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:wom"
+  },
+  {
+   "t": "He sat in the exam room, tapping his foot. Then the door opened.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "man",
+     0.5,
+     "neutral",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "med:man",
+   "sfx": [
+    "door",
+    "whoosh"
+   ]
+  },
+  {
+   "t": "In walked the doctor. The *pregnant woman* from the line.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "doc",
+     0.5,
+     "neutral",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:doc",
+   "mood": "tense",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "{doc|Don't worry. Unlike you, I treat everyone the same.}",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "doc",
+     0.5,
+     "warm",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:doc",
+   "dtone": "neutral"
+  },
+  {
+   "t": "He couldn't look at her for the whole appointment.",
+   "bg": "room",
+   "time": "day",
+   "chars": [
+    [
+     "man",
+     0.4,
+     "scared",
+     "sit",
+     1
+    ],
+    [
+     "doc",
+     0.65,
+     "neutral",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide"
+  },
+  {
+   "t": "Would you have treated him? Comment below, and follow for more.",
+   "bg": "hospital",
+   "time": "day",
+   "chars": [
+    [
+     "doc",
+     0.5,
+     "happy",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy"
+  }
+ ]
+}

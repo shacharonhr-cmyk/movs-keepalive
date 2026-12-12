@@ -1,0 +1,199 @@
+{
+ "id": "31_he_laughed_at_the_old_driver",
+ "title": "He Laughed At The Old Bus Driver... Then The Bus Broke Down In The Snow 🚌 #shorts",
+ "voice": "af_heart",
+ "hook": "HE LAUGHED AT THE OLD DRIVER",
+ "speed": 1.0,
+ "target": [
+  28,
+  38
+ ],
+ "cast": {
+  "narrator": {
+   "am_michael": 0.6,
+   "am_fenrir": 0.4
+  },
+  "teen": {
+   "am_liam": 0.6,
+   "am_echo": 0.4
+  },
+  "old": {
+   "bm_george": 0.6,
+   "am_onyx": 0.4
+  }
+ },
+ "chars": {
+  "teen": {
+   "type": "human",
+   "age": "teen",
+   "skin": "#d9a37c",
+   "hair": "#2a1a10",
+   "style": "spiky",
+   "shirt": "#2a2a2a",
+   "pants": "#1f2a44",
+   "extras": [
+    "hood_jacket"
+   ]
+  },
+  "old": {
+   "type": "human",
+   "age": "elder",
+   "skin": "#e0b08c",
+   "hair": "#d8d8d8",
+   "style": "bald_sides",
+   "shirt": "#3f5a3f",
+   "pants": "#2f2f2f",
+   "extras": [
+    "beard"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "A teenager laughed at the old bus driver every single day... until the night the bus *died* in a snowstorm.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "teen",
+     0.5,
+     "laugh",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:teen",
+   "mood": "tense",
+   "weather": "rain",
+   "sfx": [
+    "thunder",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "{teen|Hurry up, grandpa. Can you even see the road?}",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "teen",
+     0.5,
+     "laugh",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "close:teen",
+   "dtone": "neutral"
+  },
+  {
+   "t": "Then the engine stopped. No phone signal. Minus twenty outside.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "teen",
+     0.5,
+     "scared",
+     "sit",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "weather": "rain",
+   "sfx": [
+    "whoosh",
+    "rain"
+   ]
+  },
+  {
+   "t": "The old man took off his own coat... and put it on the boy.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "old",
+     0.5,
+     "warm",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:old",
+   "mood": "hope"
+  },
+  {
+   "t": "{old|Forty years I've driven this road. Nobody freezes on my bus.}",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "old",
+     0.5,
+     "neutral",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:old",
+   "dtone": "warm"
+  },
+  {
+   "t": "He walked two miles through the snow to get help. In a shirt.",
+   "bg": "street",
+   "time": "night",
+   "chars": [
+    [
+     "old",
+     0.5,
+     "neutral",
+     "walk",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "weather": "rain",
+   "sfx": [
+    "rain"
+   ]
+  },
+  {
+   "t": "The next morning, the boy was the first one at the bus stop. With a new coat. For the driver.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "teen",
+     0.4,
+     "warm",
+     "idle",
+     1
+    ],
+    [
+     "old",
+     0.62,
+     "happy",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy"
+  },
+  {
+   "t": "Would you walk two miles for a stranger? Comment below, and follow for more.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "old",
+     0.5,
+     "joy",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "wide"
+  }
+ ]
+}

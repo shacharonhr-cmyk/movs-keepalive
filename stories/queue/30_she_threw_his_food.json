@@ -1,0 +1,204 @@
+{
+ "id": "30_she_threw_his_food",
+ "title": "A Rich Girl Threw The New Kid's Lunch Away... Then Her Dad Came To School 😬 #shorts",
+ "voice": "af_heart",
+ "hook": "SHE THREW HIS LUNCH AWAY",
+ "speed": 1.0,
+ "target": [
+  28,
+  38
+ ],
+ "cast": {
+  "narrator": {
+   "af_heart": 0.75,
+   "af_bella": 0.25
+  },
+  "girl": {
+   "af_nicole": 0.6,
+   "af_sky": 0.4
+  },
+  "dad": {
+   "am_michael": 0.7,
+   "am_echo": 0.3
+  }
+ },
+ "chars": {
+  "girl": {
+   "type": "human",
+   "age": "teen",
+   "skin": "#f2cdb0",
+   "hair": "#e3c06b",
+   "style": "ponytail",
+   "shirt": "#c2185b",
+   "pants": "#2d2d2d",
+   "extras": []
+  },
+  "boy": {
+   "type": "human",
+   "age": "child",
+   "skin": "#a8724f",
+   "hair": "#1c1410",
+   "style": "short_messy",
+   "shirt": "#8a8a8a",
+   "pants": "#4a3a2a",
+   "extras": [
+    "backpack"
+   ]
+  },
+  "dad": {
+   "type": "human",
+   "age": "adult",
+   "skin": "#f2cdb0",
+   "hair": "#c9a24a",
+   "style": "short",
+   "shirt": "#2a2a2a",
+   "pants": "#2a2a2a",
+   "extras": [
+    "glasses"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t": "A rich girl threw the new kid's lunch in the trash... she had no idea who his mom *worked* for.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "girl",
+     0.5,
+     "laugh",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:girl",
+   "mood": "tense",
+   "sfx": [
+    "crowd",
+    "heartbeat"
+   ]
+  },
+  {
+   "t": "{girl|Ew, rice in a jar? Are you poor or something?}",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "girl",
+     0.5,
+     "laugh",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:girl",
+   "dtone": "neutral"
+  },
+  {
+   "t": "He didn't cry. He just picked up the jar and walked away hungry.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "boy",
+     0.5,
+     "sad",
+     "walk",
+     -1
+    ]
+   ],
+   "cam": "med:boy",
+   "mood": "sad"
+  },
+  {
+   "t": "That afternoon, her dad came to pick her up. And froze.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "dad",
+     0.5,
+     "surprised",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:dad",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "t": "The boy's mom made that rice at four AM... in *his* house. She was his cleaner for ten years.",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "boy",
+     0.5,
+     "sad",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "close:boy",
+   "mood": "sad"
+  },
+  {
+   "t": "{dad|That woman raised you while I worked. Apologize. Right now.}",
+   "bg": "street",
+   "time": "day",
+   "chars": [
+    [
+     "dad",
+     0.5,
+     "angry",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "close:dad",
+   "dtone": "neutral"
+  },
+  {
+   "t": "The next day, she brought him lunch. Two jars of rice.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "girl",
+     0.4,
+     "warm",
+     "idle",
+     1
+    ],
+    [
+     "boy",
+     0.62,
+     "happy",
+     "idle",
+     -1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "hope"
+  },
+  {
+   "t": "Was the dad right? Comment below, and follow for more.",
+   "bg": "school",
+   "time": "day",
+   "chars": [
+    [
+     "boy",
+     0.5,
+     "joy",
+     "idle",
+     1
+    ]
+   ],
+   "cam": "wide",
+   "mood": "joy"
+  }
+ ]
+}
