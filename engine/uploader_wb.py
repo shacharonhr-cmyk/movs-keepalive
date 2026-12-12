@@ -22,7 +22,11 @@ def _state():
 
 
 def _channel_titles():
-    res, e = run_composio_tool("YOUTUBE_LIST_CHANNEL_VIDEOS", {"mine": True, "maxResults": 50})
+    res, e = None, "x"
+    for args in ({"channelId": "UCGvixib2F1DjDg-iPQr62xA", "maxResults": 50}, {"mine": True, "maxResults": 50}):
+        res, e = run_composio_tool("YOUTUBE_LIST_CHANNEL_VIDEOS", args)
+        if not e:
+            break
     if e:
         return None
     d = res.get("data", res)
@@ -36,8 +40,8 @@ def upload_next(n=1):
         return {"result": "no manifest"}
     man = json.loads(r.stdout)
     titles = _channel_titles()
-    if titles is None:  # channel listing sometimes forbidden; fall back to the local upload log
-        titles = set()
+    if titles is None:  # can't verify what is already on the channel -> skip this slot rather than risk a duplicate
+        return {"result": "skipped: channel listing unavailable (duplicate guard)"}
     todo = [m for m in man if m["file"] not in st["done"] and m["title"][:100].strip() not in titles][:n]
     if not todo:
         return {"result": "queue empty"}
