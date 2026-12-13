@@ -1,0 +1,11 @@
+{
+ "format": "stare",
+ "emoji": "🍓",
+ "target": [
+  20,
+  35
+ ],
+ "hook_vo": "This strawberry is blue. Stare at the black dot for fifteen seconds.",
+ "sub": "DON'T BLINK",
+ "cta_vo": "What color was the strawberry? Comment below!"
+}

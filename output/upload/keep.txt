@@ -1,7 +1,15 @@
 A03_trapped_first_out_wins
+F01_odd_emoji
+F03_monty_hall_1000
 A04_16_european_countries
+F05_stare_flag
+F07_pause_challenge
 A05_one_ball_is_rigged
+F02_odd_letters
+F04_birthday_paradox
 A06_asia_3_lives
+F06_stare_strawberry
+F08_pause_hard_mode
 A07_the_americas
 A08_underdogs_escape
 A09_6_rivalries

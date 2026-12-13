@@ -1,0 +1,9 @@
+{
+ "format": "monty",
+ "voice": "deep",
+ "seed": 7,
+ "target": [
+  24,
+  45
+ ]
+}

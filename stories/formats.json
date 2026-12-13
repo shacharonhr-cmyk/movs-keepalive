@@ -1,0 +1,20 @@
+{
+ "F01_odd_emoji": "odd",
+ "F02_odd_letters": "odd",
+ "F03_monty_hall_1000": "monty",
+ "F04_birthday_paradox": "bday",
+ "F05_stare_flag": "stare",
+ "F06_stare_strawberry": "stare",
+ "F07_pause_challenge": "pause",
+ "F08_pause_hard_mode": "pause",
+ "A01_12_countries_1_survivor": "arena",
+ "A02_spikes_3_lives": "arena",
+ "A03_trapped_first_out_wins": "arena",
+ "A04_16_european_countries": "arena",
+ "A05_one_ball_is_rigged": "arena",
+ "A06_asia_3_lives": "arena",
+ "A07_the_americas": "arena",
+ "A08_underdogs_escape": "arena",
+ "A09_6_rivalries": "arena",
+ "A10_grand_final": "arena"
+}

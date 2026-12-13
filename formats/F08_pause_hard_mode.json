@@ -1,0 +1,43 @@
+{
+ "format": "pause",
+ "target": [
+  15,
+  40
+ ],
+ "hook_vo": "Hard mode. Three pause challenges. Ready?",
+ "rounds": [
+  {
+   "kind": "watch",
+   "title": "STOP AT EXACTLY 7.77",
+   "target": 7.77,
+   "secs": 8.5,
+   "vo": "Stop the timer at exactly seven point seven seven."
+  },
+  {
+   "kind": "bar",
+   "title": "PAUSE IN THE GREEN",
+   "zone": 0.03,
+   "speed": 7.5,
+   "secs": 4.0,
+   "vo": "Tiny green zone. Pause in it."
+  },
+  {
+   "kind": "scroll",
+   "title": "PAUSE ON THE DIAMOND",
+   "items": [
+    "🪨",
+    "🪨",
+    "💎",
+    "🪨",
+    "🪙",
+    "🪨",
+    "🪨",
+    "🪨"
+   ],
+   "speed": 2100,
+   "secs": 4.0,
+   "vo": "Pause on the diamond."
+  }
+ ],
+ "cta_vo": "Comment your score out of three. Be honest!"
+}

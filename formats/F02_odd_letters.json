@@ -1,0 +1,39 @@
+{
+ "format": "odd",
+ "seed": 11,
+ "target": [
+  18,
+  40
+ ],
+ "levels": [
+  {
+   "base": "O",
+   "odd": "Q",
+   "cols": 6,
+   "rows": 8
+  },
+  {
+   "base": "8",
+   "odd": "B",
+   "cols": 7,
+   "rows": 9
+  },
+  {
+   "base": "N",
+   "odd": "M",
+   "cols": 8,
+   "rows": 10
+  },
+  {
+   "base": "E",
+   "odd": "F",
+   "cols": 9,
+   "rows": 11
+  }
+ ],
+ "hook": [
+  "FIND THE ODD LETTER",
+  "BEFORE TIME RUNS OUT"
+ ],
+ "hook_vo": "Find the odd letter before the time runs out. Level one. Go!"
+}

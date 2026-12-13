@@ -1,0 +1,40 @@
+{
+ "format": "pause",
+ "target": [
+  15,
+  40
+ ],
+ "rounds": [
+  {
+   "kind": "watch",
+   "title": "STOP AT EXACTLY 3.00",
+   "target": 3.0,
+   "secs": 4.2,
+   "vo": "Round one. Stop the timer at exactly three seconds."
+  },
+  {
+   "kind": "bar",
+   "title": "PAUSE IN THE GREEN",
+   "zone": 0.05,
+   "speed": 5.5,
+   "secs": 4.0,
+   "vo": "Round two. Pause in the green."
+  },
+  {
+   "kind": "scroll",
+   "title": "PAUSE ON THE CHERRY",
+   "items": [
+    "🍎",
+    "🍌",
+    "🍇",
+    "🍒",
+    "🍉",
+    "🍍",
+    "🥝"
+   ],
+   "speed": 1500,
+   "secs": 4.0,
+   "vo": "Round three. Pause on the cherry."
+  }
+ ]
+}
