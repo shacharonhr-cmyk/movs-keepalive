@@ -1,0 +1,39 @@
+{
+ "id": "A04_16_european_countries",
+ "ep": 4,
+ "mode": "gate",
+ "entrants": [
+  "FRA",
+  "ITA",
+  "GER",
+  "ESP",
+  "PRT",
+  "NED",
+  "BEL",
+  "POL",
+  "SWE",
+  "NOR",
+  "DEN",
+  "FIN",
+  "IRL",
+  "AUT",
+  "SUI",
+  "GRC"
+ ],
+ "gap": [
+  10,
+  0.75
+ ],
+ "spin": 1.5,
+ "hook": [
+  "16 EUROPEAN COUNTRIES.",
+  "ONLY 1 LEFT."
+ ],
+ "hook_vo": "Sixteen European countries. One ring. Only one is left standing.",
+ "cta_vo": "Comment your country to join the next battle!",
+ "cta_txt": "COMMENT YOUR COUNTRY TO JOIN",
+ "target": [
+  24,
+  34
+ ]
+}

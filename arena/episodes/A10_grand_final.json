@@ -1,0 +1,23 @@
+{
+ "id": "A10_grand_final",
+ "ep": 10,
+ "mode": "gate",
+ "entrants": "season_winners",
+ "gap": [
+  9,
+  0.55
+ ],
+ "spin": 1.6,
+ "seed0": 0,
+ "hook": [
+  "ALL CHAMPIONS.",
+  "1 CROWN."
+ ],
+ "hook_vo": "The grand final. Every champion from this season. Only one gets the crown.",
+ "cta_vo": "Comment your country to enter Season Two!",
+ "cta_txt": "COMMENT YOUR COUNTRY FOR SEASON 2",
+ "target": [
+  24,
+  34
+ ]
+}

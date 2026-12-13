@@ -21,10 +21,10 @@ def font_bold(size):
 
 def draw_outlined(c, txt, x, y, font, fill, stroke_col=skia.ColorBLACK, stroke=10, alpha=255):
     sp = skia.Paint(AntiAlias=True, Color=stroke_col, Style=skia.Paint.kStroke_Style, StrokeWidth=stroke, StrokeJoin=skia.Paint.kRound_Join)
-    sp.setAlpha(alpha)
+    sp.setAlpha(int(max(0, min(255, alpha))))
     c.drawString(txt, x, y, font, sp)
     fp = skia.Paint(AntiAlias=True, Color=fill)
-    fp.setAlpha(alpha)
+    fp.setAlpha(int(max(0, min(255, alpha))))
     c.drawString(txt, x, y, font, fp)
 
 

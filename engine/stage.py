@@ -51,7 +51,7 @@ def main(ids):
         m = meta[sid]
         desc = m["description"].split("\n\n(Original")[0].split("\n\nOriginal")[0]
         tags = [h.lstrip("#") for h in m.get("hashtags", [])][:10]
-        man.append({"file": sid + ".mp4", "title": m["title"][:100], "description": desc + FOOT, "tags": tags})
+        man.append({"file": sid + ".mp4", "title": m["title"][:100], "description": desc + m.get("footer", FOOT), "tags": tags})
     json.dump(man, open(os.path.join(REPO, "manifest.json"), "w"), indent=1, ensure_ascii=False)
     sh(*g, "add", "-A")
     sh(*g, "-c", "user.name=heartflix", "-c", "user.email=noreply@heartflix.local", "commit", "-qm", "stage uploads")

@@ -1,0 +1,30 @@
+{
+ "id": "A07_the_americas",
+ "ep": 7,
+ "mode": "gate",
+ "entrants": [
+  "USA",
+  "MEX",
+  "BRA",
+  "ARG",
+  "COL",
+  "PER",
+  "CHL"
+ ],
+ "gap": [
+  9,
+  0.55
+ ],
+ "spin": 1.6,
+ "hook": [
+  "THE AMERICAS.",
+  "WHO SURVIVES?"
+ ],
+ "hook_vo": "North versus South. Seven countries from the Americas. Who survives?",
+ "cta_vo": "Comment your country to enter round eight!",
+ "cta_txt": "COMMENT YOUR COUNTRY TO ENTER",
+ "target": [
+  24,
+  34
+ ]
+}

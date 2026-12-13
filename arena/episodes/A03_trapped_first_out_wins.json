@@ -1,0 +1,33 @@
+{
+ "id": "A03_trapped_first_out_wins",
+ "ep": 3,
+ "mode": "escape",
+ "entrants": [
+  "PAK",
+  "BGD",
+  "THA",
+  "GHA",
+  "KEN",
+  "PER",
+  "ROU",
+  "GRC"
+ ],
+ "gap": [
+  7,
+  0.25
+ ],
+ "spin": 1.6,
+ "hook": [
+  "8 COUNTRIES TRAPPED.",
+  "FIRST OUT WINS."
+ ],
+ "hook_vo": "Eight countries trapped inside two spinning rings. First one out wins.",
+ "counter": "FIRST OUT WINS",
+ "cta_vo": "Comment your country, and it goes in the cage next time!",
+ "cta_txt": "COMMENT YOUR COUNTRY FOR THE CAGE",
+ "target": [
+  24,
+  34
+ ],
+ "seed": 4
+}

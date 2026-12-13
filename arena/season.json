@@ -1,0 +1,45 @@
+{
+ "season": 1,
+ "episodes": {
+  "A03_trapped_first_out_wins": {
+   "ep": 3,
+   "winner": "ROU"
+  },
+  "A02_spikes_3_lives": {
+   "ep": 2,
+   "winner": "ITA"
+  },
+  "A01_12_countries_1_survivor": {
+   "ep": 1,
+   "winner": "TUR"
+  },
+  "A05_one_ball_is_rigged": {
+   "ep": 5,
+   "winner": "MEX"
+  },
+  "A04_16_european_countries": {
+   "ep": 4,
+   "winner": "ITA"
+  },
+  "A06_asia_3_lives": {
+   "ep": 6,
+   "winner": "BGD"
+  },
+  "A07_the_americas": {
+   "ep": 7,
+   "winner": "MEX"
+  },
+  "A09_6_rivalries": {
+   "ep": 9,
+   "winner": "BRA"
+  },
+  "A08_underdogs_escape": {
+   "ep": 8,
+   "winner": "HUN"
+  },
+  "A10_grand_final": {
+   "ep": 10,
+   "winner": "ITA"
+  }
+ }
+}

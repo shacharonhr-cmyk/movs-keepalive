@@ -1,0 +1,9 @@
+A02_spikes_3_lives
+A03_trapped_first_out_wins
+A04_16_european_countries
+A05_one_ball_is_rigged
+A06_asia_3_lives
+A07_the_americas
+A08_underdogs_escape
+A09_6_rivalries
+A10_grand_final

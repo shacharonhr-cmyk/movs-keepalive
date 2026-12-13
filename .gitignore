@@ -1,4 +1,7 @@
-output/
+output/*
+!output/upload/
+output/upload/*
+!output/upload/keep.txt
 models/
 __pycache__/
 *.pyc

@@ -1,0 +1,36 @@
+{
+ "id": "A09_6_rivalries",
+ "ep": 9,
+ "mode": "gate",
+ "entrants": [
+  "ARG",
+  "BRA",
+  "UK",
+  "FRA",
+  "IND",
+  "PAK",
+  "ESP",
+  "PRT",
+  "GER",
+  "NED",
+  "USA",
+  "MEX"
+ ],
+ "gap": [
+  10,
+  0.7
+ ],
+ "spin": 1.5,
+ "seed0": 300,
+ "hook": [
+  "6 RIVALRIES.",
+  "1 SURVIVOR."
+ ],
+ "hook_vo": "Six of the biggest rivalries. Twelve countries. Only one survives.",
+ "cta_vo": "Which rivalry should go next? Comment below!",
+ "cta_txt": "WHICH RIVALRY IS NEXT?",
+ "target": [
+  24,
+  34
+ ]
+}

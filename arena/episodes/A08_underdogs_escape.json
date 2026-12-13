@@ -1,0 +1,34 @@
+{
+ "id": "A08_underdogs_escape",
+ "ep": 8,
+ "mode": "escape",
+ "entrants": [
+  "IRL",
+  "HUN",
+  "ROU",
+  "GHA",
+  "KEN",
+  "PER",
+  "GRC",
+  "FIN"
+ ],
+ "gap": [
+  7,
+  0.25
+ ],
+ "spin": 1.6,
+ "seed0": 200,
+ "hook": [
+  "8 UNDERDOGS.",
+  "FIRST OUT WINS."
+ ],
+ "hook_vo": "Eight underdogs. Nobody picks them. First one out wins.",
+ "counter": "FIRST OUT WINS",
+ "cta_vo": "Which underdog should come back? Comment below!",
+ "cta_txt": "WHICH UNDERDOG COMES BACK?",
+ "target": [
+  24,
+  34
+ ],
+ "seed": 312
+}

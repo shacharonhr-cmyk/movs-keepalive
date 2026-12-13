@@ -1,0 +1,35 @@
+{
+ "id": "A01_12_countries_1_survivor",
+ "ep": 1,
+ "mode": "gate",
+ "entrants": [
+  "USA",
+  "BRA",
+  "IND",
+  "JPN",
+  "MEX",
+  "GER",
+  "FRA",
+  "NGA",
+  "TUR",
+  "ARG",
+  "IDN",
+  "UK"
+ ],
+ "gap": [
+  10,
+  0.7
+ ],
+ "spin": 1.5,
+ "hook": [
+  "12 COUNTRIES.",
+  "1 SURVIVOR."
+ ],
+ "hook_vo": "Twelve countries. One ring. Only one survives.",
+ "cta_vo": "Comment your country to enter the next round!",
+ "cta_txt": "COMMENT YOUR COUNTRY TO ENTER",
+ "target": [
+  24,
+  34
+ ]
+}

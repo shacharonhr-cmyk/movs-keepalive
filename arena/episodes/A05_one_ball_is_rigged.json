@@ -1,0 +1,41 @@
+{
+ "id": "A05_one_ball_is_rigged",
+ "ep": 5,
+ "mode": "rigged",
+ "entrants": [
+  "USA",
+  "BRA",
+  "IND",
+  "JPN",
+  "MEX",
+  "GER",
+  "FRA",
+  "NGA",
+  "TUR",
+  "ESP",
+  "EGY",
+  "PHL"
+ ],
+ "rigged": "MEX",
+ "rig_mass": 4.0,
+ "rig_should_win": true,
+ "gap": [
+  10,
+  0.7
+ ],
+ "spin": 1.5,
+ "hook": [
+  "ONE BALL IS RIGGED.",
+  "CAN YOU SPOT IT?"
+ ],
+ "hook_vo": "One of these balls is secretly rigged. Watch closely. Can you spot it?",
+ "reveal_vo": "The rigged ball was {R}. Four times heavier!",
+ "reveal_txt": "RIGGED: {R} (4X HEAVIER)",
+ "cta_vo": "Did you spot it? Comment who you guessed!",
+ "cta_txt": "DID YOU SPOT IT? COMMENT YOUR GUESS",
+ "target": [
+  24,
+  34
+ ],
+ "seed": 16
+}

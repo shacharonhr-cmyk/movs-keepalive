@@ -1,0 +1,34 @@
+{
+ "id": "A02_spikes_3_lives",
+ "ep": 2,
+ "mode": "spikes",
+ "entrants": [
+  "ITA",
+  "ESP",
+  "PRT",
+  "NED",
+  "POL",
+  "SWE",
+  "EGY",
+  "PHL",
+  "VNM",
+  "COL"
+ ],
+ "spikes": [
+  14,
+  1.3
+ ],
+ "spin": 1.1,
+ "hook": [
+  "3 LIVES EACH.",
+  "TOUCH RED = LOSE ONE."
+ ],
+ "hook_vo": "Three lives each. Touch the red spikes and you lose one.",
+ "cta_vo": "Which country should face the spikes next? Comment below!",
+ "cta_txt": "WHO FACES THE SPIKES NEXT?",
+ "target": [
+  24,
+  34
+ ],
+ "seed": 63
+}

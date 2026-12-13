@@ -1,0 +1,33 @@
+{
+ "id": "A06_asia_3_lives",
+ "ep": 6,
+ "mode": "spikes",
+ "entrants": [
+  "JPN",
+  "IND",
+  "IDN",
+  "PHL",
+  "VNM",
+  "THA",
+  "PAK",
+  "BGD",
+  "TUR"
+ ],
+ "spikes": [
+  14,
+  1.3
+ ],
+ "spin": 1.1,
+ "hook": [
+  "9 ASIAN COUNTRIES.",
+  "3 LIVES. 1 WINNER."
+ ],
+ "hook_vo": "Nine Asian countries. Three lives each. One winner.",
+ "cta_vo": "Which Asian country wins the rematch? Comment below!",
+ "cta_txt": "WHO WINS THE REMATCH?",
+ "target": [
+  24,
+  34
+ ],
+ "seed": 46
+}
