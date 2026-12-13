@@ -97,3 +97,7 @@ Rotate formats; in any batch no two stories share the same format, main setting 
 - EXPERIMENT A/B (29-32 first in queue): 30-36s karma stories, 8 shots, spoken comment question at the end
   ("Would you have treated him? Comment below"). Compare views/h + comments vs the 50-60s karma winners (cashier 83/h).
 - If short wins: switch default target to [28,38]. If not: keep [48,60]. Always end with a spoken question.
+
+## Channel data 2026-12-13
+Stats call only returned the 6 oldest videos (quota exceeded; stats_wb id list is stale). Top by views/h: Scariest Kid 12.5, Lemonade 11.5, Trash Boy 6.7, Grandpa 5.6, Bus-stop dog 1.9. Bottom: Janitor 0.5.
+Lesson: old videos keep trickling slowly after the ~1000 test pool; A/B result for short karma (29-32) still pending - read it on 12-14.
