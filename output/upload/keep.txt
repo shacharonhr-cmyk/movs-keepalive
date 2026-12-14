@@ -1,9 +1,13 @@
 F01_odd_emoji
+F09_scale_seconds
 F03_monty_hall_1000
 A04_16_european_countries
+F10_would_you_rather
 F05_stare_flag
+F11_mystery_dancing_plague
 F07_pause_challenge
 A05_one_ball_is_rigged
+32_the_tip_she_refused
 F02_odd_letters
 F04_birthday_paradox
 A06_asia_3_lives
