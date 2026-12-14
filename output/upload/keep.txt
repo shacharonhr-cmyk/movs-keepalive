@@ -1,4 +1,3 @@
-F21_copy_faces
 F22_quiz_christmas
 F18_quiz_minecraft
 A04_16_european_countries
