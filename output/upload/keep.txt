@@ -1,4 +1,3 @@
-F09_scale_seconds
 F18_quiz_minecraft
 F03_monty_hall_1000
 F19_quiz_roblox

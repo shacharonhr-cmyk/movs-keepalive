@@ -18,8 +18,8 @@ def _data(r):
 
 
 def research(topics=None, days=14, min_views=1_000_000, per=25):
-    since = (_dt.datetime.utcnow() - _dt.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    ids, src, errors = [], {}, []
+    since = (_dt.datetime.now(_dt.timezone.utc).replace(tzinfo=None) - _dt.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    ids, src, errors, ranked = [], {}, [], []
     for q in (topics or TOPICS):
         r, e = run_composio_tool("YOUTUBE_SEARCH_YOU_TUBE", {"q": q, "type": "video", "order": "viewCount",
                                  "videoDuration": "short", "publishedAfter": since, "maxResults": per,
@@ -35,6 +35,9 @@ def research(topics=None, days=14, min_views=1_000_000, per=25):
             if v and v not in src:
                 src[v] = q
                 ids.append(v)
+                sn = it.get("snippet", {})
+                ranked.append({"id": v, "topic": q, "rank": len([x for x in ranked if x["topic"] == q]) + 1,
+                               "title": sn.get("title"), "channel": sn.get("channelTitle"), "published": sn.get("publishedAt", "")[:10]})
     out = []
     for i in range(0, len(ids), 50):
         r, e = run_composio_tool("YOUTUBE_GET_VIDEO_DETAILS_BATCH", {"id": ids[i:i + 50], "parts": ["snippet", "statistics", "contentDetails"]})
@@ -51,4 +54,5 @@ def research(topics=None, days=14, min_views=1_000_000, per=25):
                             "likes": int(st.get("likeCount", 0)), "comments": int(st.get("commentCount", 0)),
                             "topic": src.get(it["id"])})
     out.sort(key=lambda x: -x["views"])
-    return {"fetched": _dt.datetime.utcnow().isoformat()[:16], "since": since[:10], "videos": out, "errors": errors}
+    # ranked = search results ordered by YouTube by view count (real order, counts unknown if details failed)
+    return {"ranked": ranked, "fetched": _dt.datetime.now(_dt.timezone.utc).replace(tzinfo=None).isoformat()[:16], "since": since[:10], "videos": out, "errors": errors}
