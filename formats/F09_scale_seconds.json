@@ -1,0 +1,40 @@
+{
+ "format": "scale",
+ "voice": "deep",
+ "target": [
+  18,
+  45
+ ],
+ "title": "HOW LONG IS...",
+ "steps": [
+  {
+   "label": "1 THOUSAND SECONDS",
+   "value": 1000.0,
+   "answer": "≈ 17 MINUTES",
+   "vo": "One thousand seconds is about seventeen minutes."
+  },
+  {
+   "label": "1 MILLION SECONDS",
+   "value": 1000000.0,
+   "answer": "≈ 11.5 DAYS",
+   "vo": "One million seconds? Eleven and a half days."
+  },
+  {
+   "label": "1 BILLION SECONDS",
+   "value": 1000000000.0,
+   "answer": "≈ 32 YEARS",
+   "vo": "One billion seconds? Almost thirty two years."
+  },
+  {
+   "label": "1 TRILLION SECONDS",
+   "value": 1000000000000.0,
+   "answer": "≈ 31,700 YEARS",
+   "vo": "And one trillion seconds? About thirty one thousand seven hundred years.",
+   "note": "LONGER THAN ALL OF WRITTEN HISTORY"
+  }
+ ],
+ "hook": [
+  "1 TRILLION SECONDS",
+  "= HOW LONG?"
+ ]
+}

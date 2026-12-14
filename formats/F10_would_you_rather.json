@@ -1,0 +1,33 @@
+{
+ "format": "wyr",
+ "target": [
+  18,
+  45
+ ],
+ "questions": [
+  {
+   "a": "Be able to fly",
+   "ae": "🦅",
+   "b": "Be invisible",
+   "be": "👻"
+  },
+  {
+   "a": "Get $1 million today",
+   "ae": "💵",
+   "b": "Get $1,000 every day forever",
+   "be": "📅"
+  },
+  {
+   "a": "Never use your phone again",
+   "ae": "📵",
+   "b": "Never eat sugar again",
+   "be": "🍩"
+  },
+  {
+   "a": "Live 100 years in the past",
+   "ae": "🏰",
+   "b": "Live 100 years in the future",
+   "be": "🚀"
+  }
+ ]
+}

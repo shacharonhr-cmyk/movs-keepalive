@@ -1,0 +1,46 @@
+{
+ "format": "mystery",
+ "voice": "deep",
+ "target": [
+  25,
+  50
+ ],
+ "beats": [
+  {
+   "vo": "In 1518, a woman stepped into the street and started dancing. She couldn't stop.",
+   "stamp": "JULY 1518 · STRASBOURG",
+   "crowd": 1,
+   "cap": "SHE STARTED DANCING. SHE COULDN'T STOP."
+  },
+  {
+   "vo": "Within a week, dozens of strangers had joined her.",
+   "stamp": "ONE WEEK LATER",
+   "crowd": 34,
+   "big": "DOZENS"
+  },
+  {
+   "vo": "Accounts from the time say hundreds were dancing by August.",
+   "stamp": "AUGUST 1518",
+   "crowd": 60,
+   "big": "HUNDREDS?"
+  },
+  {
+   "vo": "The city's answer? More dancing. Officials set up a stage and hired musicians.",
+   "stamp": "THE CITY'S CURE",
+   "crowd": 60,
+   "cap": "OFFICIALS HIRED MUSICIANS"
+  },
+  {
+   "vo": "Historians still argue about the cause. Mass hysteria? Poisoned bread?",
+   "stamp": "THE CAUSE?",
+   "crowd": 60,
+   "big": "NOBODY KNOWS"
+  },
+  {
+   "vo": "What do you think caused it? Comment below.",
+   "crowd": 60,
+   "big": "WHAT DO YOU THINK?",
+   "cap": "COMMENT YOUR THEORY"
+  }
+ ]
+}

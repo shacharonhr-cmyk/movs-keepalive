@@ -496,5 +496,167 @@ def produce(vid):
                       "fail": {k: v["value"] for k, v in res.items() if isinstance(v, dict) and not v["ok"]}}))
 
 
+
+# ------------------------------------------------------------------ batch-2 formats
+def fmt_scale(spec, X):
+    """'scale shock': each step zooms out a timeline so the previous value shrinks to a dot."""
+    steps = spec["steps"]  # [{label, value (in base units), answer, vo}]
+    lines, sched = [], []
+    t = 0.0
+    for i, s in enumerate(steps):
+        lines.append((t, s["vo"]))
+        d = max(3.2, X.dur(s["vo"]) + 0.5)
+        sched.append((t, t + d, s))
+        t += d
+    cta = spec.get("cta_vo", "Which one surprised you most? Comment below!")
+    lines.append((t, cta))
+    T = t + X.dur(cta) + 0.8
+    sfx = [(a, whoosh()) for (a, _, _) in sched[1:]] + [(a + 0.9, ding()) for (a, _, _) in sched]
+    cols = [skia.Color(90, 200, 255), skia.Color(120, 230, 140), skia.Color(255, 200, 70), skia.Color(255, 90, 110), skia.Color(200, 130, 255)]
+
+    def draw(c, tv):
+        c.clear(skia.Color(16, 18, 32))
+        cur = 0
+        for k, (a, b, s) in enumerate(sched):
+            if tv >= a:
+                cur = k
+        a, b, s = sched[cur]
+        prev_max = sched[cur - 1][2]["value"] if cur else s["value"]
+        z = ease((tv - a) / 0.8)
+        scale_max = math.exp(math.log(prev_max) + (math.log(s["value"]) - math.log(prev_max)) * z)
+        center_text(c, spec.get("title", "HOW LONG IS..."), 230, font_black(80), skia.Color(150, 160, 200), stroke=0)
+        for k in range(cur + 1):
+            sv = sched[k][2]
+            y = 470 + k * 255
+            frac = sv["value"] / scale_max
+            c.drawString(sv["label"], 90, y, font_black(60), P(skia.ColorWHITE))
+            c.drawRoundRect(skia.Rect.MakeXYWH(90, y + 25, 900, 56), 18, 18, P(skia.Color(45, 48, 75)))
+            wbar = max(12, 900 * min(1.0, frac))
+            c.drawRoundRect(skia.Rect.MakeXYWH(90, y + 25, wbar, 56), 18, 18, P(cols[k % len(cols)]))
+            if k < cur or tv - a > 0.9:
+                al = 255 if k < cur else 255 * ease((tv - a - 0.9) / 0.3)
+                f = font_black(52)
+                c.drawString(sv["answer"], 90, y + 140, f, P(cols[k % len(cols)], al))
+        if s.get("note") and tv - a > 1.6:
+            caption(c, s["note"], 1500, 50, skia.ColorWHITE)
+        if spec.get("hook") and tv < 2.6:
+            al = 255 * (1 - ease((tv - 2.2) / 0.4))
+            center_text(c, spec["hook"][0], 1420, font_black(96), skia.ColorWHITE, stroke=12, alpha=al)
+            center_text(c, spec["hook"][1], 1540, font_black(96), skia.Color(255, 90, 110), stroke=12, alpha=al)
+        if tv >= sched[-1][1]:
+            caption(c, "WHICH ONE SURPRISED YOU? COMMENT", 1700, 56)
+    return T, draw, lines, sfx, dict(bpm=96, notes=(57, 64, 67, 71))
+
+
+def fmt_wyr(spec, X):
+    qs = spec["questions"]  # [{a, ae, b, be}]
+    lines = [(0.0, spec.get("hook_vo", "Would you rather? You have five seconds each. Go!"))]
+    t = X.dur(lines[0][1]) + 0.2
+    sched, sfx = [], []
+    for i, q in enumerate(qs):
+        vo = f"{q['a']}, or {q['b']}?"
+        lines.append((t, vo))
+        d = max(spec.get("secs", 4.5), X.dur(vo) + 1.6)
+        sched.append((t, t + d, q))
+        for s in range(1, int(d)):
+            sfx.append((t + s, tick()))
+        sfx.append((t + d - 0.05, whoosh()))
+        t += d
+    cta = spec.get("cta_vo", "Comment your answers, like A, B, A, B!")
+    lines.append((t, cta))
+    T = t + X.dur(cta) + 0.8
+    RED, BLUE = skia.Color(226, 58, 72), skia.Color(40, 110, 230)
+
+    def draw(c, tv):
+        cur = None
+        for s in sched:
+            if s[0] <= tv < s[1]:
+                cur = s
+        if cur is None and tv < sched[0][0]:
+            cur = sched[0]
+        if cur is None:
+            c.clear(skia.Color(25, 25, 40))
+            center_text(c, "COMMENT YOUR", 780, font_black(110), skia.ColorWHITE, stroke=12)
+            center_text(c, "ANSWERS", 900, font_black(110), skia.Color(255, 210, 60), stroke=12)
+            center_text(c, "A or B?", 1040, font_black(84), skia.ColorWHITE, stroke=10)
+            return
+        a, b, q = cur
+        i = sched.index(cur) + 1
+        c.drawRect(skia.Rect.MakeLTRB(0, 0, W, H / 2), P(RED))
+        c.drawRect(skia.Rect.MakeLTRB(0, H / 2, W, H), P(BLUE))
+        for (txt, em, y0, lab) in ((q["a"], q["ae"], 0, "A"), (q["b"], q["be"], H / 2, "B")):
+            draw_glyph(c, em, W / 2, y0 + 330, 230)
+            caption(c, txt, y0 + 600, 62, skia.ColorWHITE)
+            f = font_black(90)
+            c.drawString(lab, 60, y0 + 140, f, P(skia.Color(255, 255, 255, ), 110))
+        c.drawCircle(W / 2, H / 2, 95, P(skia.Color(20, 20, 30)))
+        center_text(c, "OR", H / 2 + 26, font_black(70), skia.ColorWHITE, stroke=0)
+        left = max(0, b - tv)
+        center_text(c, f"{i}/{len(sched)}", 120, font_black(54), skia.ColorWHITE, stroke=8)
+        center_text(c, str(math.ceil(left)) if tv >= a else "", 1860, font_black(70), skia.ColorWHITE, stroke=8)
+        if tv < 2.4:
+            c.drawRoundRect(skia.Rect.MakeXYWH(90, H / 2 - 210, 900, 100), 30, 30, P(skia.Color(20, 20, 30), 230))
+            center_text(c, "WOULD YOU RATHER?", H / 2 - 137, font_black(70), skia.Color(255, 210, 60), stroke=0)
+    return T, draw, lines, sfx, dict(bpm=118, notes=(60, 64, 67, 72))
+
+
+def dancer(c, x, y, s, ph, col):
+    p = skia.Paint(AntiAlias=True, Color=col, StrokeWidth=s * 0.12, StrokeCap=skia.Paint.kRound_Cap)
+    c.drawCircle(x, y - s * 1.55, s * 0.22, P(col))
+    hip = (x + math.sin(ph) * s * 0.08, y - s * 0.55)
+    neck = (x + math.sin(ph * 0.7) * s * 0.12, y - s * 1.28)
+    c.drawLine(*neck, *hip, p)
+    for k, sgn in ((0, 1), (1, -1)):
+        a = ph + k * math.pi
+        c.drawLine(*neck, neck[0] + sgn * s * 0.45, neck[1] - s * 0.35 * math.sin(a) - s * 0.1, p)
+        c.drawLine(*hip, hip[0] + sgn * s * 0.3, y - s * 0.05 * max(0, math.sin(a)) * 3, p)
+
+
+def fmt_mystery(spec, X):
+    beats = spec["beats"]  # [{vo, stamp?, big?, crowd?}]
+    lines, sched = [], []
+    t = 0.0
+    for bt in beats:
+        lines.append((t, bt["vo"]))
+        d = X.dur(bt["vo"]) + 0.35
+        sched.append((t, t + d, bt))
+        t += d
+    T = t + 0.8
+    sfx = [(a, tone(110, 1.2, 0.25, 2)) for (a, _, _) in sched]
+    rng = np.random.default_rng(5)
+    pos = [(rng.uniform(80, 1000), rng.uniform(1150, 1450), rng.uniform(0, 6.28), rng.uniform(0.7, 1.15)) for _ in range(60)]
+
+    def draw(c, tv):
+        c.clear(skia.Color(38, 28, 22))
+        g = skia.GradientShader.MakeRadial((W / 2, 900), 1100, [skia.Color(120, 86, 52), skia.Color(30, 20, 14)])
+        c.drawPaint(skia.Paint(Shader=g))
+        cur = sched[-1]
+        for s in sched:
+            if s[0] <= tv < s[1]:
+                cur = s
+        a, b, bt = cur
+        n = bt.get("crowd", 1)
+        n_prev = n
+        for s in sched:
+            if s is cur:
+                break
+            n_prev = s[2].get("crowd", n_prev)
+        shown = int(n_prev + (n - n_prev) * ease((tv - a) / 1.5))
+        for k in range(min(shown, len(pos))):
+            x, y, ph, sz = pos[k] if k else (W / 2, 1380, 0, 1.4)
+            dancer(c, x, y, 120 * sz, tv * (7 + k % 3) + ph, skia.Color(20, 12, 8))
+        if bt.get("stamp"):
+            center_text(c, bt["stamp"], 250, font_black(66), skia.Color(255, 220, 160), stroke=10)
+        if bt.get("big"):
+            al = 255 * ease((tv - a) / 0.3)
+            center_text(c, bt["big"], 520, font_black(120), skia.ColorWHITE, stroke=14, alpha=al)
+        cap = bt.get("cap", bt["vo"])
+        caption(c, cap, 1620, 50, skia.Color(255, 230, 170))
+    return T, draw, lines, sfx, dict(bpm=72, notes=(57, 60, 64, 63), vol=0.09)
+
+
+FORMATS.update({"scale": fmt_scale, "wyr": fmt_wyr, "mystery": fmt_mystery})
+
+
 if __name__ == "__main__":
     produce(sys.argv[1])
