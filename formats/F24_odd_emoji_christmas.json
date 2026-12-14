@@ -1,0 +1,39 @@
+{
+ "format": "odd",
+ "seed": 25,
+ "target": [
+  18,
+  40
+ ],
+ "levels": [
+  {
+   "base": "🎄",
+   "odd": "🌲",
+   "cols": 5,
+   "rows": 7
+  },
+  {
+   "base": "🎅",
+   "odd": "🤶",
+   "cols": 6,
+   "rows": 8
+  },
+  {
+   "base": "⛄",
+   "odd": "☃️",
+   "cols": 7,
+   "rows": 9
+  },
+  {
+   "base": "🔔",
+   "odd": "🛎️",
+   "cols": 8,
+   "rows": 10
+  }
+ ],
+ "hook": [
+  "FIND THE ODD ONE",
+  "CHRISTMAS EDITION"
+ ],
+ "hook_vo": "Christmas edition! Find the odd emoji. Four levels. Go!"
+}

@@ -1,0 +1,80 @@
+{
+ "format": "quiz",
+ "target": [
+  25,
+  55
+ ],
+ "label": "CHRISTMAS QUIZ",
+ "bg": [
+  110,
+  20,
+  30
+ ],
+ "acc": [
+  255,
+  215,
+  90
+ ],
+ "hook": [
+  "CHRISTMAS QUIZ",
+  "CAN YOU GET 4/4?"
+ ],
+ "hook_vo": "Christmas quiz! Four questions. Can you get them all?",
+ "words": [
+  "KFC",
+  "Bing",
+  "Crosby",
+  "Rudolph",
+  "santa's"
+ ],
+ "questions": [
+  {
+   "q": "How many reindeer pull Santa's sleigh, with Rudolph?",
+   "q_vo": "How many reindeer pull Santa's sleigh, counting Rudolph?",
+   "opts": [
+    "6",
+    "8",
+    "9",
+    "12"
+   ],
+   "ans": 2,
+   "say": "Nine!"
+  },
+  {
+   "q": "Which country started the Christmas tree tradition?",
+   "q_vo": "Which country started the Christmas tree tradition?",
+   "opts": [
+    "USA",
+    "Germany",
+    "England",
+    "Canada"
+   ],
+   "ans": 1,
+   "say": "Germany!"
+  },
+  {
+   "q": "In which country is KFC a Christmas tradition?",
+   "q_vo": "In which country is eating KFC a Christmas tradition?",
+   "opts": [
+    "Japan",
+    "Brazil",
+    "Italy",
+    "Mexico"
+   ],
+   "ans": 0,
+   "say": "Japan!"
+  },
+  {
+   "q": "The best-selling single of all time is...",
+   "q_vo": "What's the best-selling single of all time?",
+   "opts": [
+    "Jingle Bells",
+    "White Christmas",
+    "Last Christmas",
+    "Silent Night"
+   ],
+   "ans": 1,
+   "say": "White Christmas, by Bing Crosby!"
+  }
+ ]
+}

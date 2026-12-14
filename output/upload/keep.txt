@@ -1,9 +1,12 @@
 F21_copy_faces
+F22_quiz_christmas
 F18_quiz_minecraft
 A04_16_european_countries
+F23_would_you_rather_christmas
 F19_quiz_roblox
 F20_would_you_rather_gamer
 F12_mystery_mary_celeste
+F24_odd_emoji_christmas
 A05_one_ball_is_rigged
 F16_odd_emoji_hard
 F15_would_you_rather_2
