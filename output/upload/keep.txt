@@ -1,4 +1,3 @@
-A03_trapped_first_out_wins
 F01_odd_emoji
 F03_monty_hall_1000
 A04_16_european_countries
