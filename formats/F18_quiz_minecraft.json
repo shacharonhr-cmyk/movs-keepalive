@@ -1,0 +1,80 @@
+{
+ "format": "quiz",
+ "target": [
+  25,
+  55
+ ],
+ "label": "MINECRAFT QUIZ",
+ "bg": [
+  24,
+  40,
+  30
+ ],
+ "acc": [
+  120,
+  220,
+  90
+ ],
+ "hook": [
+  "ONLY REAL PLAYERS",
+  "GET 4/4"
+ ],
+ "hook_vo": "Minecraft quiz. Four questions. Let's see if you're a real player.",
+ "words": [
+  "Minecraft",
+  "Nether",
+  "Creeper",
+  "Creepers",
+  "obsidian"
+ ],
+ "questions": [
+  {
+   "q": "How many hearts does a player have?",
+   "q_vo": "How many hearts does a player have?",
+   "opts": [
+    "8",
+    "10",
+    "12",
+    "20"
+   ],
+   "ans": 1,
+   "say": "Ten hearts!"
+  },
+  {
+   "q": "The Creeper was made from a failed model of which mob?",
+   "q_vo": "The Creeper was made from a failed model of which mob?",
+   "opts": [
+    "Zombie",
+    "Cow",
+    "Pig",
+    "Chicken"
+   ],
+   "ans": 2,
+   "say": "A pig! The model came out tall by mistake."
+  },
+  {
+   "q": "Minimum obsidian blocks for a Nether portal?",
+   "q_vo": "What's the minimum obsidian you need for a Nether portal?",
+   "opts": [
+    "8",
+    "10",
+    "12",
+    "14"
+   ],
+   "ans": 1,
+   "say": "Ten! The corners aren't needed."
+  },
+  {
+   "q": "What's the weakest pickaxe that can mine diamonds?",
+   "q_vo": "What's the weakest pickaxe that can mine diamonds?",
+   "opts": [
+    "Wood",
+    "Stone",
+    "Iron",
+    "Gold"
+   ],
+   "ans": 2,
+   "say": "Iron!"
+  }
+ ]
+}

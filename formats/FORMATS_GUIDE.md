@@ -20,3 +20,8 @@ New probability ideas: Gambler's ruin, Simpson's paradox, random walk home, coin
 
 ## Allocation
 Until 2026-12-20: equal mix (alternate arena with one other format). After: give 60% of new videos to the top 2 formats by views/h, 20% to the rest, 20% to one brand-new format from STRATEGY_RESET.md. Drop a format after 3 videos that all perform below the channel median.
+
+## quiz (added 2026-12-14, owner asked for Roblox/Minecraft)
+- `format: quiz`: 4 multiple-choice questions, 3 s timer, green reveal, "comment your score" CTA.
+- Gaming topics (Minecraft, Roblox) allowed as TOPICS only: no game art, logos, characters or footage; text + emoji only; footer says "Not affiliated with…".
+- Every answer must be a well-documented fact. Add unusual words to spec "words" for the spell-check.

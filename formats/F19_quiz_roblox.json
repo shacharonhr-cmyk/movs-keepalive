@@ -1,0 +1,84 @@
+{
+ "format": "quiz",
+ "target": [
+  25,
+  55
+ ],
+ "label": "ROBLOX QUIZ",
+ "bg": [
+  30,
+  24,
+  44
+ ],
+ "acc": [
+  255,
+  90,
+  90
+ ],
+ "hook": [
+  "ONLY REAL PLAYERS",
+  "GET 4/4"
+ ],
+ "hook_vo": "Roblox quiz. Four questions. Let's see if you're a real player.",
+ "words": [
+  "Roblox",
+  "Robux",
+  "Lua",
+  "Builderman",
+  "Baszucki",
+  "oof",
+  "builderman's",
+  "ceo",
+  "cofounder"
+ ],
+ "questions": [
+  {
+   "q": "What year did Roblox launch?",
+   "q_vo": "What year did Roblox launch?",
+   "opts": [
+    "2004",
+    "2006",
+    "2010",
+    "2012"
+   ],
+   "ans": 1,
+   "say": "Two thousand six!"
+  },
+  {
+   "q": "Which language are Roblox games coded in?",
+   "q_vo": "Which language are Roblox games coded in?",
+   "opts": [
+    "Python",
+    "Java",
+    "Lua",
+    "C#"
+   ],
+   "ans": 2,
+   "say": "Lua! Roblox uses its own version of it."
+  },
+  {
+   "q": "What year was the classic OOF sound replaced?",
+   "q_vo": "What year was the classic oof sound replaced?",
+   "opts": [
+    "2019",
+    "2020",
+    "2022",
+    "2024"
+   ],
+   "ans": 2,
+   "say": "Twenty twenty two."
+  },
+  {
+   "q": "Builderman's real name?",
+   "q_vo": "What's Builderman's real name?",
+   "opts": [
+    "David Baszucki",
+    "Erik Cassel",
+    "John Doe",
+    "Mark Smith"
+   ],
+   "ans": 0,
+   "say": "David Baszucki, the co-founder and CEO!"
+  }
+ ]
+}

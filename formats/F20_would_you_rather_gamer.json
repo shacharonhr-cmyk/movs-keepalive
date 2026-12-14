@@ -1,0 +1,39 @@
+{
+ "format": "wyr",
+ "target": [
+  18,
+  45
+ ],
+ "hook_vo": "Would you rather, gamer edition! Five seconds each. Go!",
+ "words": [
+  "Minecraft",
+  "Roblox",
+  "Robux"
+ ],
+ "questions": [
+  {
+   "a": "Only play Minecraft forever",
+   "ae": "⛏️",
+   "b": "Only play Roblox forever",
+   "be": "🎮"
+  },
+  {
+   "a": "Unlimited Robux",
+   "ae": "💰",
+   "b": "Unlimited diamonds",
+   "be": "💎"
+  },
+  {
+   "a": "Live inside your favorite game",
+   "ae": "🌍",
+   "b": "Get its powers in real life",
+   "be": "⚡"
+  },
+  {
+   "a": "Never lose a game",
+   "ae": "🏆",
+   "b": "Never need to sleep",
+   "be": "🌙"
+  }
+ ]
+}

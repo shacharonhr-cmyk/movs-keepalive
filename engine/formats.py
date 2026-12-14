@@ -481,7 +481,7 @@ def produce(vid):
     lufs = float(m[-1]) if m else -99
     from spellchecker import SpellChecker
     spc = SpellChecker()
-    spc.word_frequency.load_words(["emoji", "screenshot", "emojis"])
+    spc.word_frequency.load_words(["emoji", "screenshot", "emojis"] + [w.lower() for w in spec.get("words", [])])
     toks = {re.sub(r"[^A-Za-z']", "", w).lower().strip("'") for (_, txt, _) in placed for w in txt.split()}
     bad = sorted(spc.unknown({x for x in toks if x}))
     res = {"duration": {"ok": lo <= dur <= hi, "value": round(dur, 1), "target": [lo, hi]},
@@ -656,6 +656,72 @@ def fmt_mystery(spec, X):
 
 
 FORMATS.update({"scale": fmt_scale, "wyr": fmt_wyr, "mystery": fmt_mystery})
+
+
+# ------------------------------------------------------------------ quiz (gamer trivia)
+def fmt_quiz(spec, X):
+    qs = spec["questions"]  # [{q, opts[4], ans idx, say}]
+    lines = [(0.0, spec["hook_vo"])]
+    t = X.dur(lines[0][1]) + 0.15
+    sched, sfx = [], []
+    for q in qs:
+        lines.append((t, q["q_vo"]))
+        t_open = t + X.dur(q["q_vo"]) + 0.1
+        t_rev = t_open + spec.get("secs", 3.0)
+        for s in range(int(spec.get("secs", 3.0))):
+            sfx.append((t_open + s, tick()))
+        sfx.append((t_rev, ding()))
+        lines.append((t_rev + 0.1, q["say"]))
+        t_end = t_rev + 0.2 + X.dur(q["say"]) + 0.35
+        sched.append((t, t_open, t_rev, t_end, q))
+        t = t_end
+    cta = spec.get("cta_vo", "How many did you get? Comment your score!")
+    lines.append((t, cta))
+    T = t + X.dur(cta) + 0.8
+    BG, ACC = skia.Color(*spec.get("bg", (22, 28, 48))), skia.Color(*spec.get("acc", (255, 210, 60)))
+    TILE = [skia.Color(226, 58, 72), skia.Color(40, 110, 230), skia.Color(240, 160, 30), skia.Color(150, 70, 210)]
+    GREEN = skia.Color(40, 190, 90)
+
+    def draw(c, tv):
+        c.clear(BG)
+        cur = next((s for s in sched if s[0] <= tv < s[3]), None)
+        if cur is None and tv < sched[0][0]:
+            cur = sched[0]
+        if cur is None:
+            center_text(c, "HOW MANY", 760, font_black(120), skia.ColorWHITE, stroke=12)
+            center_text(c, "DID YOU GET?", 890, font_black(120), ACC, stroke=12)
+            center_text(c, "COMMENT YOUR SCORE", 1040, font_black(62), skia.ColorWHITE, stroke=8)
+            center_text(c, "  ".join(f"{k}/{len(sched)}" for k in range(len(sched) + 1)), 1140, font_black(48), skia.Color(200, 200, 220), stroke=0)
+            return
+        t0, to, tr, te, q = cur
+        i = sched.index(cur) + 1
+        center_text(c, spec.get("label", "QUIZ"), 150, font_black(52), ACC, stroke=0)
+        center_text(c, f"QUESTION {i}/{len(sched)}", 225, font_black(46), skia.Color(200, 200, 220), stroke=0)
+        caption(c, q["q"], 420, 66, skia.ColorWHITE)
+        for k, o in enumerate(q["opts"]):
+            y = 760 + k * 185
+            col = TILE[k]
+            a = 255
+            if tv >= tr:
+                col = GREEN if k == q["ans"] else skia.Color(70, 70, 85)
+            r = skia.Rect.MakeXYWH(110, y, 860, 150)
+            c.drawRoundRect(r, 36, 36, P(col, a))
+            c.drawString("ABCD"[k], 150, y + 100, font_black(70), P(skia.Color(255, 255, 255), 150))
+            center_text(c, o, y + 100, font_black(64 if len(o) < 18 else 52), skia.ColorWHITE, stroke=6)
+            if tv >= tr and k == q["ans"]:
+                draw_glyph(c, "✅", 905, y + 75, 80)
+        if to <= tv < tr:
+            frac = (tr - tv) / (tr - to)
+            c.drawRoundRect(skia.Rect.MakeXYWH(110, 1540, 860 * frac, 30), 15, 15, P(ACC))
+            center_text(c, str(math.ceil(tr - tv)), 1690, font_black(110), skia.ColorWHITE, stroke=10)
+        if tv < 2.6:
+            c.drawRoundRect(skia.Rect.MakeXYWH(60, 1500, 960, 230), 40, 40, P(skia.Color(10, 10, 20), 235))
+            center_text(c, spec["hook"][0], 1600, font_black(76), ACC, stroke=0)
+            center_text(c, spec["hook"][1], 1690, font_black(60), skia.ColorWHITE, stroke=0)
+    return T, draw, lines, sfx, dict(bpm=124, notes=(62, 66, 69, 74), vol=0.075)
+
+
+FORMATS["quiz"] = fmt_quiz
 
 
 if __name__ == "__main__":

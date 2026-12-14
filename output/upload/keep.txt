@@ -1,7 +1,10 @@
 F09_scale_seconds
+F18_quiz_minecraft
 F03_monty_hall_1000
+F19_quiz_roblox
 A04_16_european_countries
 F10_would_you_rather
+F20_would_you_rather_gamer
 F05_stare_flag
 F11_mystery_dancing_plague
 F07_pause_challenge
