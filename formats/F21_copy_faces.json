@@ -1,0 +1,50 @@
+{
+ "format": "copy",
+ "target": [
+  20,
+  40
+ ],
+ "hook": [
+  "COPY THESE 8 FACES",
+  "...IF YOU CAN!"
+ ],
+ "hook_vo": "Copy these faces. If you can't, stay home! Ready? Go!",
+ "words": [
+  "Uh"
+ ],
+ "faces": [
+  {
+   "e": "😜",
+   "say": "Wink and stick your tongue out!"
+  },
+  {
+   "e": "🤪",
+   "say": "Crazy eyes!"
+  },
+  {
+   "e": "😝",
+   "say": "Squeeze your eyes and tongue out!"
+  },
+  {
+   "e": "🤨",
+   "say": "One eyebrow up. Only one!"
+  },
+  {
+   "e": "😬",
+   "say": "Show all your teeth!"
+  },
+  {
+   "e": "🥴",
+   "say": "Now look dizzy!"
+  },
+  {
+   "e": "😗",
+   "say": "Whistle face!"
+  },
+  {
+   "e": "🫨",
+   "say": "Now shake your head super fast!",
+   "cap": "SHAKE IT!"
+  }
+ ]
+}

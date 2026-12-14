@@ -724,5 +724,55 @@ def fmt_quiz(spec, X):
 FORMATS["quiz"] = fmt_quiz
 
 
+# ------------------------------------------------------------------ copy (imitation challenge)
+def fmt_copy(spec, X):
+    lv = spec["faces"]  # [{e, say}]
+    lines = [(0.0, spec["hook_vo"])]
+    t = X.dur(lines[0][1]) + 0.1
+    sched, sfx = [], []
+    for k, f in enumerate(lv):
+        lines.append((t, f["say"]))
+        d = max(spec.get("secs", 2.6), X.dur(f["say"]) + 1.2)
+        sched.append((t, t + d, f))
+        sfx.append((t, whoosh()))
+        sfx.append((t + d - 0.25, ding()))
+        t += d
+    cta = spec.get("cta_vo", "How many could you copy? Comment your score!")
+    lines.append((t, cta))
+    T = t + X.dur(cta) + 0.8
+    BG = [skia.Color(255, 214, 64), skia.Color(120, 210, 255), skia.Color(255, 140, 180), skia.Color(150, 235, 140)]
+
+    def draw(c, tv):
+        cur = next((s for s in sched if s[0] <= tv < s[1]), None)
+        if cur is None and tv < sched[0][0]:
+            cur = sched[0]
+        if cur is None:
+            c.clear(skia.Color(30, 30, 46))
+            center_text(c, "HOW MANY", 760, font_black(120), skia.ColorWHITE, stroke=12)
+            center_text(c, "DID YOU COPY?", 890, font_black(120), skia.Color(255, 214, 64), stroke=12)
+            center_text(c, "COMMENT YOUR SCORE", 1040, font_black(62), skia.ColorWHITE, stroke=8)
+            return
+        a, b, f = cur
+        i = sched.index(cur)
+        c.clear(BG[i % 4])
+        p = min(1, (tv - a) / 0.25)
+        wob = math.sin((tv - a) * 9) * 6 * (1 - p * 0.5)
+        c.save(); c.rotate(wob, W / 2, 900)
+        draw_glyph(c, f["e"], W / 2, 900, 520 * (0.6 + 0.4 * ease(p)))
+        c.restore()
+        center_text(c, f"FACE {i + 1}/{len(sched)}", 230, font_black(60), INK, stroke=0)
+        center_text(c, f.get("cap", "COPY THIS FACE!"), 1380, font_black(82), skia.ColorWHITE, stroke=12)
+        frac = min(1, max(0, (b - tv) / (b - a)))
+        c.drawRoundRect(skia.Rect.MakeXYWH(140, 1520, 800 * frac, 34), 17, 17, P(INK, 200))
+        if tv < 2.6:
+            c.drawRoundRect(skia.Rect.MakeXYWH(60, 1620, 960, 210), 40, 40, P(skia.Color(20, 20, 30), 235))
+            center_text(c, spec["hook"][0], 1715, font_black(72), skia.Color(255, 214, 64), stroke=0)
+            center_text(c, spec["hook"][1], 1795, font_black(56), skia.ColorWHITE, stroke=0)
+    return T, draw, lines, sfx, dict(bpm=128, notes=(60, 64, 67, 72), vol=0.08)
+
+
+FORMATS["copy"] = fmt_copy
+
+
 if __name__ == "__main__":
     produce(sys.argv[1])
