@@ -1,0 +1,35 @@
+{
+ "id": "A11_hot_vs_cold",
+ "ep": 11,
+ "mode": "gate",
+ "entrants": [
+  "SWE",
+  "FIN",
+  "NOR",
+  "DEN",
+  "IRL",
+  "NED",
+  "BRA",
+  "NGA",
+  "IND",
+  "EGY",
+  "THA",
+  "KEN"
+ ],
+ "gap": [
+  10,
+  0.7
+ ],
+ "spin": 1.6,
+ "hook": [
+  "HOT COUNTRIES",
+  "VS COLD COUNTRIES"
+ ],
+ "hook_vo": "Six hot countries. Six cold countries. Only one survives.",
+ "cta_vo": "Hot or cold? Comment who you're rooting for!",
+ "cta_txt": "COMMENT: HOT OR COLD?",
+ "target": [
+  24,
+  34
+ ]
+}

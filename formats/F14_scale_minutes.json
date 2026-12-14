@@ -1,0 +1,40 @@
+{
+ "format": "scale",
+ "voice": "deep",
+ "target": [
+  18,
+  45
+ ],
+ "title": "HOW LONG IS...",
+ "steps": [
+  {
+   "label": "1 THOUSAND MINUTES",
+   "value": 1000.0,
+   "answer": "≈ 17 HOURS",
+   "vo": "One thousand minutes is about seventeen hours."
+  },
+  {
+   "label": "1 MILLION MINUTES",
+   "value": 1000000.0,
+   "answer": "≈ 1.9 YEARS",
+   "vo": "One million minutes? Almost two years."
+  },
+  {
+   "label": "1 BILLION MINUTES",
+   "value": 1000000000.0,
+   "answer": "≈ 1,900 YEARS",
+   "vo": "One billion minutes? About nineteen hundred years."
+  },
+  {
+   "label": "1 TRILLION MINUTES",
+   "value": 1000000000000.0,
+   "answer": "≈ 1.9 MILLION YEARS",
+   "vo": "And one trillion minutes? About one point nine million years.",
+   "note": "LONGER THAN HUMANS HAVE EXISTED"
+  }
+ ],
+ "hook": [
+  "1 TRILLION MINUTES",
+  "= HOW LONG?"
+ ]
+}

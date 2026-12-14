@@ -1,0 +1,46 @@
+{
+ "format": "mystery",
+ "voice": "deep",
+ "target": [
+  25,
+  50
+ ],
+ "beats": [
+  {
+   "vo": "In 1959, nine hikers cut their tent open from the inside and ran into the snow.",
+   "stamp": "FEBRUARY 1959 · URAL MOUNTAINS",
+   "crowd": 9,
+   "cap": "THEY CUT THE TENT FROM INSIDE"
+  },
+  {
+   "vo": "Most of them had no boots. It was far below freezing.",
+   "stamp": "THAT NIGHT",
+   "crowd": 9,
+   "big": "NO BOOTS"
+  },
+  {
+   "vo": "Weeks later, searchers found them. Not one of the nine survived.",
+   "stamp": "THE SEARCH",
+   "crowd": 9,
+   "big": "0 SURVIVORS"
+  },
+  {
+   "vo": "Some had serious injuries, but no sign of a fight.",
+   "stamp": "THE INJURIES",
+   "crowd": 9,
+   "cap": "NO SIGN OF A FIGHT"
+  },
+  {
+   "vo": "In 2021, scientists argued a small avalanche caused it. Many people still aren't convinced.",
+   "stamp": "DYATLOV PASS",
+   "crowd": 9,
+   "big": "AVALANCHE?"
+  },
+  {
+   "vo": "What do you think happened? Comment below.",
+   "crowd": 9,
+   "big": "WHAT HAPPENED?",
+   "cap": "COMMENT YOUR THEORY"
+  }
+ ]
+}

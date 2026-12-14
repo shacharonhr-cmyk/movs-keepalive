@@ -1,0 +1,33 @@
+{
+ "format": "wyr",
+ "target": [
+  18,
+  45
+ ],
+ "questions": [
+  {
+   "a": "Read minds",
+   "ae": "🧠",
+   "b": "See the future",
+   "be": "🔮"
+  },
+  {
+   "a": "Never sleep again",
+   "ae": "🌙",
+   "b": "Never eat again",
+   "be": "🍔"
+  },
+  {
+   "a": "Live in a jungle",
+   "ae": "🌴",
+   "b": "Live on a snowy mountain",
+   "be": "🏔️"
+  },
+  {
+   "a": "Talk to animals",
+   "ae": "🐶",
+   "b": "Speak every language",
+   "be": "🌍"
+  }
+ ]
+}

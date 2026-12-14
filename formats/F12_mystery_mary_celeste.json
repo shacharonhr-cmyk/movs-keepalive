@@ -1,0 +1,46 @@
+{
+ "format": "mystery",
+ "voice": "deep",
+ "target": [
+  25,
+  50
+ ],
+ "beats": [
+  {
+   "vo": "In 1872, a ship was found drifting in the Atlantic. Nobody was on board.",
+   "stamp": "DECEMBER 1872 · ATLANTIC",
+   "crowd": 1,
+   "cap": "A SHIP WITH NOBODY ON BOARD"
+  },
+  {
+   "vo": "Ten people had sailed on her: the captain, his wife, their two year old daughter, and seven crew.",
+   "stamp": "THE MARY CELESTE",
+   "crowd": 10,
+   "big": "10 PEOPLE"
+  },
+  {
+   "vo": "The cargo of alcohol was almost untouched. There was food and water for six months.",
+   "stamp": "WHAT WAS LEFT",
+   "crowd": 10,
+   "cap": "FOOD FOR 6 MONTHS"
+  },
+  {
+   "vo": "But the lifeboat was gone. And none of the ten were ever seen again.",
+   "stamp": "THE LIFEBOAT",
+   "crowd": 1,
+   "big": "GONE"
+  },
+  {
+   "vo": "Storm? Mutiny? Fear of an explosion? To this day, nobody knows.",
+   "stamp": "THE CAUSE?",
+   "crowd": 1,
+   "big": "NOBODY KNOWS"
+  },
+  {
+   "vo": "What do you think happened? Comment below.",
+   "crowd": 1,
+   "big": "WHAT HAPPENED?",
+   "cap": "COMMENT YOUR THEORY"
+  }
+ ]
+}

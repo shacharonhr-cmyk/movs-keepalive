@@ -105,6 +105,8 @@ We need formats whose **first frame** already shows the payoff (motion, a questi
 - **The Data API quota is shared and often exhausted in the evening.** Uploads and analytics still usually work.
 
 ## 7. Lessons learned
+- 2026-12-14 (owner: "too slow"): cadence raised from ~6 to up to 16 uploads/day (hourly, 12:23–03:23 UTC); daily production raised to fill the queue. Risk noted: per-video reach may drop with volume (3rd-party data, unverified) — compare views/h of 12-15+ uploads vs earlier ones before keeping this pace.
+- 2026-12-14: Batch 1b added: 2 more mysteries (Mary Celeste, Dyatlov), scale-minutes, WYR 2, odd emoji hard, stare UK, Arena hot-vs-cold. Research (vendor blogs, unverified): story hook→reveal, horror/true mystery and rapid facts are the most-cited faceless formats in 2026.
 - 2026-12-09: a burst of uploads (many in a few hours) → near-zero views. Space them out (~1 per 2 h).
 - 2026-12-12: karma/justice stories beat other stories, but all of them plateau at ~1k.
 - 2026-12-14: the analytics audit shows the ceiling comes from a weak first 2 seconds (engaged ≤ 59%) plus zero shares or comments.

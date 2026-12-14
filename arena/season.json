@@ -40,6 +40,10 @@
   "A10_grand_final": {
    "ep": 10,
    "winner": "ITA"
+  },
+  "A11_hot_vs_cold": {
+   "ep": 11,
+   "winner": "EGY"
   }
  }
 }
