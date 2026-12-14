@@ -84,7 +84,8 @@ We need formats whose **first frame** already shows the payoff (motion, a questi
 | 9 | F11 | true mystery | "SHE STARTED DANCING. SHE COULDN'T STOP." | Curiosity gap; theory comments |
 | 10 | 32 | emotional story (control) | 30 s karma story | Baseline for the old niche at short length |
 
-## 5. Next experiments (after the batch 1 data)
+## 5. Next experiments
+- PRIORITY (owner 2026-12-14, from experiments/VIRAL.md): (1) participation challenges the viewer does (copy faces, copy poses, quizzes with a score); (2) Christmas versions of every format until Dec 25, then New Year until Jan 1; (3) kid/family-friendly universal content. Drop slow "lecture" content (scale, stare) to at most 10%. (after the batch 1 data)
 - Hook A/B: the same video with two different first-2-second hooks (text vs. motion-only).
 - Length A/B: the 15 s vs. 30 s version of the winning format.
 - Arena with viewer-submitted countries (comments feed episodes).
@@ -105,6 +106,7 @@ We need formats whose **first frame** already shows the payoff (motion, a questi
 - **The Data API quota is shared and often exhausted in the evening.** Uploads and analytics still usually work.
 
 ## 7. Lessons learned
+- 2026-12-14: owner: scale video (trillion seconds) "boring, won't catch". Real top-10 Shorts data: 100M+ = real people/family/kids; the only animated one is an imitation challenge (3.74B). We made F21 copy faces + a Christmas batch and moved the engaging videos to the front of the queue.
 - 2026-12-14 (owner: "too slow"): cadence raised from ~6 to up to 16 uploads/day (hourly, 12:23–03:23 UTC); daily production raised to fill the queue. Risk noted: per-video reach may drop with volume (3rd-party data, unverified) — compare views/h of 12-15+ uploads vs earlier ones before keeping this pace.
 - 2026-12-14: Batch 1b added: 2 more mysteries (Mary Celeste, Dyatlov), scale-minutes, WYR 2, odd emoji hard, stare UK, Arena hot-vs-cold. Research (vendor blogs, unverified): story hook→reveal, horror/true mystery and rapid facts are the most-cited faceless formats in 2026.
 - 2026-12-09: a burst of uploads (many in a few hours) → near-zero views. Space them out (~1 per 2 h).
