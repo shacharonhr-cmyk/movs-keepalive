@@ -6,3 +6,4 @@
 2026-12-12 PASS 0/0 (queue 15 > 12; deleted 4, requeued 3)
 2026-12-13 PASS 0/0 (uploaded 31 Xf_kbqbPBeQ; delete quota-blocked; pending 14)
 2026-12-13 ARENA PASS 10/10 (Season 1 rendered; A01 uploaded fqy73fNcEtA; legacy story queue parked in stories/legacy_story_queue.txt)
+2026-12-14 PASS 0/0 (uploaded F01 _70DkkGub2U; pending 18 > 12 so no new renders; analytics already pulled 06:25 today; delete swQickeM1gc quota-blocked)
