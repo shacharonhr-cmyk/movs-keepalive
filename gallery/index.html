@@ -4,60 +4,78 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>גלריית ציורים</title>
-<meta name="claude:search" content="גלריה דיגיטלית למכירת ציורים מקוריים על קנבס: כל הציורים תלויים יחד על קיר מואר בזרקורים. לחיצה על ציור עושה זום-אין חלק אל עמוד המוצר שלו, עם מחיר, פרטים וטופס פנייה לרכישה. Art gallery, online art shop, painting store.">
+<meta name="claude:search" content="גלריה וירטואלית למכירת ציורים מקוריים: חדר גלריה עם קיר, זרקורים מהתקרה, רצפת עץ, ספסל ושלטים קטנים ליד כל ציור. לחיצה על ציור מפעילה זום-אין איטי של המצלמה אל הציור, ואז נפתח עמוד המוצר עם מחיר, פרטים וטופס פנייה. Virtual art gallery, online painting shop.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
- --wall:light-dark(#efebe5,#15130f);--ink:light-dark(#17140f,#f2ede6);--mute:light-dark(#6b645a,#a9a093);
- --card:light-dark(#fff,#1f1c17);--line:light-dark(#ddd6cc,#34302a);--acc:#d23f26;--glow:light-dark(rgba(255,246,225,.95),rgba(255,232,190,.13))}
+ --wall:light-dark(#e9e4dc,#2a2621);--wall2:light-dark(#d9d2c7,#1c1915);--ink:light-dark(#17140f,#f2ede6);--mute:light-dark(#6b645a,#a9a093);
+ --card:light-dark(#fff,#1f1c17);--line:light-dark(#ddd6cc,#3a352e);--acc:#c8381f;
+ --glow:light-dark(rgba(255,247,228,.95),rgba(255,226,175,.2));--wood:light-dark(#b48a5e,#4b3727);--wood2:light-dark(#a57b51,#40301f);
+ --page:light-dark(#efebe5,#16130f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}html{overflow-x:clip}
-body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.6 Heebo,system-ui,sans-serif;overflow-x:clip}
-h1,h2{font-family:"Frank Ruhl Libre",Georgia,serif;font-weight:700;line-height:1.05;margin:0}
-button{font:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+html,body{height:100%;margin:0;overflow:hidden}
+body{background:var(--wall);color:var(--ink);font:16px/1.6 Heebo,system-ui,sans-serif}
+h1,h2,h3{font-family:"Frank Ruhl Libre",Georgia,serif;font-weight:700;line-height:1.05;margin:0}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
 
-header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;max-width:1400px;margin:auto;padding:22px clamp(16px,4vw,48px)}
-.logo{font-family:"Frank Ruhl Libre",serif;font-size:24px;font-weight:700;letter-spacing:.01em}
-header nav{display:flex;gap:22px;color:var(--mute)}
-header nav a{color:inherit;text-decoration:none}header nav a:hover{color:var(--ink)}
+/* ---------- the room ---------- */
+#room{position:fixed;inset:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+#room::-webkit-scrollbar{display:none}
+#cam{position:relative;height:100%;min-width:100%;width:max-content;transform-origin:0 0}
+.wall{position:absolute;inset:0 0 21% 0;background:
+ radial-gradient(ellipse 70% 90% at 50% 45%,transparent 40%,var(--wall2)),var(--wall)}
+.ceiling{position:absolute;inset:0 0 auto;height:4%;background:linear-gradient(light-dark(#f4f1ec,#1a1713),light-dark(#e6e1d8,#221e1a));box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.base{position:absolute;inset:auto 0 21% 0;height:1.4%;background:light-dark(#f7f4ef,#1d1a16);box-shadow:0 -1px 0 rgba(0,0,0,.12),0 3px 6px rgba(0,0,0,.2)}
+.floor{position:absolute;inset:auto 0 0 0;height:21%;overflow:hidden;perspective:420px;perspective-origin:50% 0}
+.floor::before{content:"";position:absolute;inset:-10% -60% -40%;transform:rotateX(58deg);transform-origin:50% 0;
+ background:repeating-linear-gradient(90deg,var(--wood) 0 118px,rgba(0,0,0,.25) 118px 120px,var(--wood2) 120px 238px,rgba(0,0,0,.25) 238px 240px)}
+.floor::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.28),transparent 45%,rgba(0,0,0,.18)),
+ radial-gradient(ellipse 60% 70% at 50% 0,rgba(255,240,210,.18),transparent)}
+.bench{position:absolute;bottom:7%;left:50%;translate:-50% 0;width:min(340px,28vw);height:3.4%;min-height:18px;border-radius:6px;
+ background:linear-gradient(light-dark(#3a3632,#141210),light-dark(#25221f,#0b0a09));box-shadow:0 14px 18px -6px rgba(0,0,0,.5)}
+.bench::before,.bench::after{content:"";position:absolute;top:100%;width:10px;height:2.6vh;background:light-dark(#2b2825,#0e0d0c);inset-inline-start:12%}
+.bench::after{inset-inline-start:auto;inset-inline-end:12%}
+.letters{position:absolute;top:7.5%;inset-inline-start:max(5vw,40px);z-index:2}
+.letters h1{font-size:clamp(26px,3.4vw,44px);color:light-dark(#2a251f,#e9e2d6)}
+.letters p{margin:6px 0 0;font-size:15px;color:var(--mute)}
 
-#stage{position:relative;transform-origin:50% 50%}
-.intro{position:relative;z-index:2;max-width:1400px;margin:auto;padding:18px clamp(16px,4vw,48px) 0;display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.intro h1{font-size:clamp(34px,5vw,52px)}
-.intro p{margin:10px 0 0;color:var(--mute);max-width:46ch}
-.hint{color:var(--mute);font-size:14px}
+.hang{position:relative;z-index:1;height:79%;display:flex;align-items:center;justify-content:center;
+ gap:clamp(36px,4vw,80px);padding:0 max(4vw,40px);min-width:100%;width:max-content}
+.slot{position:relative;height:100%;display:flex;align-items:center;padding-top:5vh}
+.slot::before{content:"";position:absolute;top:4%;left:50%;width:300%;height:88%;translate:-50% 0;pointer-events:none;
+ background:radial-gradient(ellipse 34% 78% at 50% 0,var(--glow),transparent 72%);transition:opacity .5s;opacity:.85}
+.slot::after{content:"";position:absolute;top:4%;left:50%;translate:-50% 0;width:44px;height:9px;border-radius:0 0 22px 22px;background:light-dark(#2b2824,#0d0c0b);box-shadow:0 4px 10px rgba(255,236,190,.6)}
+.slot:hover::before{opacity:1}
+.art{position:relative;border:0;padding:0;background:none;display:block;cursor:zoom-in}
+.art img{display:block;height:var(--h);width:auto;
+ box-shadow:1px 1px 0 rgba(0,0,0,.35),3px 3px 0 rgba(0,0,0,.18),10px 22px 26px -8px rgba(0,0,0,.5),24px 40px 60px -20px rgba(0,0,0,.35);transition:filter .5s}
+.art::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),inset -6px 0 10px -6px rgba(0,0,0,.4);pointer-events:none}
+.art:hover img{filter:brightness(1.06)}
+.plac{position:absolute;top:calc(100% + 22px);inset-inline-start:0;width:max-content;max-width:190px;padding:8px 12px;background:light-dark(#fbfaf7,#e8e2d8);color:#1b1814;
+ font-size:13px;line-height:1.35;text-align:start;box-shadow:0 2px 4px rgba(0,0,0,.18)}
+.plac b{display:block;font-size:14px}.plac span{color:#6c655b;white-space:nowrap}.plac i{font-style:normal;display:block;margin-top:3px;font-weight:500}
 
-/* the wall */
-.wall{position:relative;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:clamp(24px,3vw,52px);
- max-width:1400px;margin:auto;padding:clamp(40px,7vw,90px) clamp(16px,4vw,48px) 70px;}
-.art{position:relative;border:0;padding:0;background:none;display:block;text-align:center;color:inherit}
-.art::before{content:"";position:absolute;left:50%;top:-34%;width:180%;height:120%;translate:-50% 0;pointer-events:none;
- background:radial-gradient(ellipse 50% 45% at 50% 0,var(--glow),transparent 70%);z-index:0}
-.art img{position:relative;z-index:1;display:block;height:var(--h);width:auto;max-width:100%;
- box-shadow:0 2px 3px rgba(0,0,0,.25),12px 22px 38px -12px rgba(0,0,0,.45);transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
-.art:hover img,.art:focus-visible img{transform:translateY(-6px) scale(1.025);box-shadow:0 2px 3px rgba(0,0,0,.25),16px 32px 50px -14px rgba(0,0,0,.55)}
-.label{position:relative;z-index:1;margin-top:16px;font-size:14px;color:var(--mute);display:flex;gap:10px;justify-content:center}
-.label b{color:var(--ink);font-weight:500}
-.sold{color:var(--acc)}
-.sample{max-width:1400px;margin:auto;padding:0 clamp(16px,4vw,48px) 40px;font-size:13px;color:var(--mute)}
-@media(max-width:700px){.wall{gap:28px 18px}.art{flex:0 1 calc(50% - 9px)}.art img{height:auto;width:100%}.art:first-child{flex-basis:100%}.art:first-child img{width:auto;max-height:60vh;margin:auto}}
+#top{position:fixed;top:0;inset-inline:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:18px max(4vw,16px);pointer-events:none}
+.logo{font-family:"Frank Ruhl Libre",serif;font-size:22px;font-weight:700;pointer-events:auto}
+#hint{position:fixed;bottom:16px;left:50%;translate:-50% 0;z-index:5;padding:8px 16px;border-radius:99px;background:rgba(20,17,13,.62);color:#f3eee6;font-size:13px;white-space:nowrap;backdrop-filter:blur(6px)}
+.sw{display:none}@media(max-width:1000px){.sw{display:inline}}
+@media(max-width:600px){#hint{white-space:normal;width:max-content;max-width:92vw;text-align:center}}
 
-/* product page */
-#view{position:fixed;inset:0;z-index:20;display:none;background:var(--wall);overflow:auto}
+/* ---------- product page ---------- */
+#view{position:fixed;inset:0;z-index:20;display:none;background:var(--page);overflow:auto}
 #view.on{display:block}
-.pbar{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,4vw,48px);background:linear-gradient(var(--wall) 70%,transparent)}
-.ib{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;font-size:20px}
+.pbar{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:14px max(4vw,16px);background:linear-gradient(var(--page) 70%,transparent)}
+.ib{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;font-size:20px}
 .ib:hover{border-color:var(--ink)}
-.back{display:flex;align-items:center;gap:10px;border:0;background:none;color:var(--ink);padding:10px 0;min-height:44px}
+.back{display:flex;align-items:center;gap:10px;border:0;background:none;padding:0;min-height:44px}
 .pnav{display:flex;gap:10px}
 .prod{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center;
- max-width:1300px;margin:auto;padding:0 clamp(16px,4vw,48px) 60px;min-height:calc(100vh - 80px)}
+ max-width:1300px;margin:auto;padding:0 max(4vw,16px) 60px;min-height:calc(100vh - 80px)}
 .frame{position:relative;display:flex;align-items:center;justify-content:center;height:min(80vh,860px);padding:10px 34px 44px;overflow:hidden;cursor:zoom-in}
-.frame::before{content:"";position:absolute;inset:-10% -20% 40%;background:radial-gradient(ellipse 50% 60% at 50% 0,var(--glow),transparent 70%)}
-#big{position:relative;max-height:100%;max-width:100%;width:auto;height:auto;object-fit:contain;box-shadow:12px 24px 48px -14px rgba(0,0,0,.5);transition:transform .35s}
+#big{max-height:100%;max-width:100%;width:auto;height:auto;box-shadow:10px 22px 40px -12px rgba(0,0,0,.5);transition:transform .35s}
 .frame.z{cursor:zoom-out}.frame.z #big{transform:scale(2.2)}
 .info .num{color:var(--mute);font-size:14px}
 .info h2{font-size:clamp(36px,4.6vw,52px);margin:8px 0 14px}
@@ -67,54 +85,48 @@ header nav a{color:inherit;text-decoration:none}header nav a:hover{color:var(--i
 dl{display:grid;grid-template-columns:auto 1fr;gap:8px 24px;margin:0 0 26px;padding:18px 0;border-block:1px solid var(--line)}
 dt{color:var(--mute)}dd{margin:0}
 .buy{display:flex;gap:12px;flex-wrap:wrap}
-.btn{min-height:52px;padding:0 28px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--wall);font-weight:500;font-size:16px}
+.btn{min-height:52px;padding:0 28px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--page);font-weight:500;font-size:16px}
 .btn.alt{background:none;color:var(--ink)}
 .btn:hover{background:var(--acc);border-color:var(--acc);color:#fff}
-.info .ship{font-size:14px;color:var(--mute);margin-top:18px}
-.info>*{opacity:0;translate:0 14px;transition:opacity .5s,translate .5s}
+.note{font-size:14px;color:var(--mute);margin-top:18px}
+.info>*{opacity:0;translate:0 14px;transition:opacity .6s,translate .6s}
 #view.ready .info>*{opacity:1;translate:0 0}
-#view.ready .info>*:nth-child(2){transition-delay:.05s}#view.ready .info>*:nth-child(3){transition-delay:.1s}
-#view.ready .info>*:nth-child(4){transition-delay:.15s}#view.ready .info>*:nth-child(5){transition-delay:.2s}#view.ready .info>*:nth-child(n+6){transition-delay:.25s}
+#view.ready .info>*:nth-child(2){transition-delay:.06s}#view.ready .info>*:nth-child(3){transition-delay:.12s}
+#view.ready .info>*:nth-child(4){transition-delay:.18s}#view.ready .info>*:nth-child(n+5){transition-delay:.24s}
 @media(max-width:820px){.prod{grid-template-columns:minmax(0,1fr);min-height:0}.frame{height:62vh}}
 
-.fly{position:fixed;z-index:30;pointer-events:none;box-shadow:12px 24px 48px -14px rgba(0,0,0,.5);transform-origin:0 0}
+.fly{position:fixed;z-index:30;pointer-events:none;transform-origin:0 0;box-shadow:10px 22px 40px -12px rgba(0,0,0,.5)}
 
-/* inquiry dialog */
 dialog{border:0;border-radius:18px;padding:28px;width:min(440px,92vw);background:var(--card);color:var(--ink)}
 dialog::backdrop{background:rgba(10,8,5,.55)}
-dialog h3{margin:0 0 4px;font-family:"Frank Ruhl Libre",serif;font-size:26px}
+dialog h3{margin:0 0 4px;font-size:26px}
 dialog label{display:block;margin-top:14px;font-size:14px;color:var(--mute)}
-dialog input,dialog textarea{width:100%;margin-top:6px;font:16px Heebo,sans-serif;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--wall);color:var(--ink)}
+dialog input,dialog textarea{width:100%;margin-top:6px;font:16px Heebo,sans-serif;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--page);color:var(--ink)}
 dialog .row{display:flex;gap:10px;margin-top:20px}
+.sub{color:var(--mute);font-size:14px}
 .ok{padding:12px;border-radius:10px;background:light-dark(#f6efe4,#2a251d);margin-top:14px;font-size:14px}
-
-footer{max-width:1400px;margin:auto;padding:30px clamp(16px,4vw,48px);border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<header>
-  <div class="logo">הגלריה</div>
-  <nav><a href="#">ציורים</a><a href="#about-me">אודות</a><a href="#contact">צור קשר</a></nav>
-</header>
 
-<main id="stage">
-  <section class="intro">
-    <div>
+<div id="room">
+  <div id="cam">
+    <div class="wall"></div>
+    <div class="ceiling"></div>
+    <div class="base"></div>
+    <div class="floor"></div>
+    <div class="bench"></div>
+    <div class="letters">
       <h1>ציורים מקוריים על קנבס</h1>
-      <p>דיוקנאות נשיים, ניגודים של שחור ולבן ונגיעות צבע חזקות. כל ציור הוא עבודה יחידה, חתומה ביד.</p>
+      <p>תערוכה קבועה · כל העבודות למכירה</p>
     </div>
-    <span class="hint">לחצו על ציור כדי להתקרב</span>
-  </section>
-  <section class="wall" id="wall"></section>
-  <p class="sample">מחירים, מידות ושמות הציורים הם לדוגמה — יש לעדכן אותם בקובץ.</p>
-  <footer id="about-me">
-    <span>כל העבודות צוירו ביד, בעבודת מכחול על קנבס מתוח.</span>
-    <span id="contact">משלוח עם עטיפה מוגנת לכל הארץ · איסוף עצמי בתיאום</span>
-  </footer>
-</main>
+    <div class="hang" id="hang"></div>
+  </div>
+</div>
+<div id="hint">לחצו על ציור כדי להתקרב<span class="sw"> · החליקו לאורך הקיר</span> · מחירים ומידות לדוגמה</div>
 
-<section id="view" aria-modal="true" role="dialog" aria-label="עמוד ציור">
+<section id="view" role="dialog" aria-modal="true" aria-label="עמוד ציור">
   <div class="pbar">
     <button class="back" id="back"><span class="ib">→</span>חזרה לגלריה</button>
     <div class="pnav"><button class="ib" id="prev" aria-label="הציור הקודם">›</button><button class="ib" id="next" aria-label="הציור הבא">‹</button></div>
@@ -128,7 +140,7 @@ footer{max-width:1400px;margin:auto;padding:30px clamp(16px,4vw,48px);border-top
       <p id="pdesc"></p>
       <dl id="pspec"></dl>
       <div class="buy"><button class="btn" id="buy">לרכישה</button><button class="btn alt" id="ask">שאלה על הציור</button></div>
-      <div class="ship">לחיצה על הציור מגדילה לפרטים קטנים.</div>
+      <div class="note">לחיצה על הציור מגדילה לפרטים קטנים. מחירים ומידות לדוגמה.</div>
     </div>
   </div>
 </section>
@@ -136,7 +148,7 @@ footer{max-width:1400px;margin:auto;padding:30px clamp(16px,4vw,48px);border-top
 <dialog id="dlg">
   <form id="form" method="dialog">
     <h3 id="dtitle"></h3>
-    <div class="hint" id="dsub"></div>
+    <div class="sub" id="dsub"></div>
     <label>שם מלא<input id="fname" name="fname" required autocomplete="name"></label>
     <label>טלפון<input id="fphone" name="fphone" type="tel" required autocomplete="tel"></label>
     <label>הודעה<textarea id="fmsg" name="fmsg" rows="3"></textarea></label>
@@ -148,25 +160,42 @@ footer{max-width:1400px;margin:auto;padding:30px clamp(16px,4vw,48px);border-top
 <script>
 {
 const P=[
- {id:'swan',t:'ברבור לבן',p:4800,w:630,h:900,s:100,size:'70×100 ס״מ',d:'אישה בפרופיל, עיניים עצומות, עטופה בצוואר ובכנפיים של ברבור לבן. נוצות בגווני לבן ותכלת על רקע שחור עמוק — העבודה הגדולה בסדרה.'},
- {id:'lipstick',t:'שפתון אדום',p:3900,w:660,h:900,s:76,size:'60×80 ס״מ',d:'מגבת לבנה על הראש, משקפי שמש אדומים ושפתון ביד. רגע של הכנה לפני יציאה, בפלטה של אדום, עור חם ופרווה לבנה.'},
- {id:'twofaces',t:'שני פנים',p:3600,w:588,h:900,s:74,size:'60×90 ס״מ',d:'פנים של גבר ופנים של אישה נפגשים לאורך קו אחד. מונוכרום אפור עם טקסטורה מוגבהת בצד וכתם ורוד קטן בצווארון.'},
- {id:'butterfly',t:'פרפר סגול',p:3400,w:520,h:900,s:72,size:'50×90 ס״מ',d:'דיוקן בשחור-לבן שעיניו מוסתרות בפרפר סגול גדול. כנפי הפרפר מודגשות בקו כסוף שתופס את האור.'},
- {id:'redhair',t:'על רקע אדום',p:3400,w:464,h:900,s:72,size:'50×100 ס״מ',d:'דמות שקועה במחשבות, עיניים עצומות ויד על הלחי, עם שיער פרוע ופרוע עוד יותר על רקע אדום בוער.'}
+ {id:'swan',t:'ברבור לבן',p:4800,w:630,h:900,s:42,size:'70×100 ס״מ',d:'אישה בפרופיל, עיניים עצומות, עטופה בצוואר ובכנפיים של ברבור לבן. נוצות בגווני לבן ותכלת על רקע שחור עמוק — העבודה הגדולה בסדרה.'},
+ {id:'lipstick',t:'שפתון אדום',p:3900,w:660,h:900,s:32,size:'60×80 ס״מ',d:'מגבת לבנה על הראש, משקפי שמש אדומים ושפתון ביד. רגע של הכנה לפני יציאה, בפלטה של אדום, עור חם ופרווה לבנה.'},
+ {id:'twofaces',t:'שני פנים',p:3600,w:588,h:900,s:33,size:'60×90 ס״מ',d:'פנים של גבר ופנים של אישה נפגשים לאורך קו אחד. מונוכרום אפור עם טקסטורה מוגבהת בצד וכתם ורוד קטן בצווארון.'},
+ {id:'butterfly',t:'פרפר סגול',p:3400,w:520,h:900,s:33,size:'50×90 ס״מ',d:'דיוקן בשחור-לבן שעיניו מוסתרות בפרפר סגול גדול. כנפי הפרפר מודגשות בקו כסוף שתופס את האור.'},
+ {id:'redhair',t:'על רקע אדום',p:3400,w:464,h:900,s:35,size:'50×100 ס״מ',d:'דמות שקועה במחשבות, עיניים עצומות ויד על הלחי, עם שיער פרוע על רקע אדום בוער.'}
 ];
 const ils=n=>'₪'+n.toLocaleString('he-IL');
 const $=i=>document.getElementById(i);
-const wall=$('wall'),view=$('view'),stage=$('stage'),big=$('big'),frame=$('frame');
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const E='cubic-bezier(.75,0,.2,1)',D=reduce?0:820;
+const room=$('room'),cam=$('cam'),hang=$('hang'),view=$('view'),big=$('big'),frame=$('frame');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ZOOM=RM?0:2000,FLY=RM?0:800,EASE='cubic-bezier(.55,0,.2,1)';
 
-wall.innerHTML=P.map((a,i)=>`<button class="art" data-id="${a.id}" aria-label="${a.t}, ${ils(a.p)}">
- <img src="img/${a.id}.jpg" width="${a.w}" height="${a.h}" style="--h:clamp(200px,${a.s*0.3}vw,${a.s*4.6}px)" alt="${a.t}">
- <div class="label"><b>${a.t}</b><span>${ils(a.p)}</span></div></button>`).join('');
+hang.innerHTML=P.map(a=>`<div class="slot"><button class="art" data-id="${a.id}" aria-label="${a.t}, ${ils(a.p)}">
+ <img src="img/${a.id}.jpg" width="${a.w}" height="${a.h}" style="--h:${a.s}svh" alt="${a.t}">
+ <span class="plac"><b>${a.t}</b><span>צבע על קנבס, ${a.size}</span><i>${ils(a.p)}</i></span></button></div>`).join('');
 
-let cur=-1,busy=false;
-const thumb=id=>wall.querySelector(`[data-id="${id}"] img`);
+let cur=-1,busy=false,camAnim=null;
+const thumb=i=>hang.querySelector(`[data-id="${P[i].id}"] img`);
+const fade=(el,to,d)=>el.animate([{opacity:to?0:1},{opacity:to}],{duration:d,fill:'forwards',easing:'ease'});
 
+function camTo(i,dur){
+ camAnim?.cancel();
+ const t=thumb(i),r=t.getBoundingClientRect(),c=cam.getBoundingClientRect(),vw=innerWidth,vh=innerHeight;
+ const s=Math.min(.84*vh/r.height,.8*vw/r.width);
+ const cx=r.left+r.width/2-c.left,cy=r.top+r.height/2-c.top;
+ const tx=vw/2-c.left-cx*s,ty=vh/2-c.top-cy*s;
+ camAnim=cam.animate([{transform:'none'},{transform:`translate(${tx}px,${ty}px) scale(${s})`}],{duration:dur,easing:EASE,fill:'forwards'});
+ return camAnim.finished;
+}
+function fly(from,to,src){
+ const f=new Image();f.src=src.src;f.className='fly';
+ Object.assign(f.style,{left:from.left+'px',top:from.top+'px',width:from.width+'px',height:from.height+'px'});
+ document.body.append(f);
+ const a=f.animate([{transform:'none'},{transform:`translate(${to.left-from.left}px,${to.top-from.top}px) scale(${to.width/from.width},${to.height/from.height})`}],{duration:FLY,easing:EASE,fill:'forwards'});
+ return a.finished.then(()=>f.remove());
+}
 function fill(i){
  const a=P[i];cur=i;
  big.src=`img/${a.id}.jpg`;big.alt=a.t;big.width=a.w;big.height=a.h;
@@ -176,95 +205,90 @@ function fill(i){
   .map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('');
  frame.classList.remove('z');document.title=a.t+' · גלריית ציורים';
 }
-function fly(from,to,img,rev){
- const f=img.cloneNode();f.className='fly';f.removeAttribute('style');
- Object.assign(f.style,{left:from.left+'px',top:from.top+'px',width:from.width+'px',height:from.height+'px'});
- document.body.append(f);
- const dx=to.left-from.left,dy=to.top-from.top,sx=to.width/from.width,sy=to.height/from.height;
- const an=f.animate([{transform:'none'},{transform:`translate(${dx}px,${dy}px) scale(${sx},${sy})`}],{duration:D,easing:E,fill:'forwards'});
- return an.finished.then(()=>f.remove());
-}
+const chrome=on=>['hint'].forEach(id=>fade($(id),on?1:0,on?500:400));
+
 async function open(i,anim=true){
  if(busy)return;busy=true;
- const a=P[i],t=thumb(a.id),r=t.getBoundingClientRect();
- fill(i);view.classList.add('on');view.scrollTop=0;view.classList.remove('ready');
- document.body.style.overflow='hidden';
- if(!anim||!D){view.classList.add('ready');busy=false;return}
- if(!big.complete)await new Promise(ok=>big.onload=ok);
- const to=big.getBoundingClientRect();
- big.style.visibility='hidden';t.style.visibility='hidden';
- const ox=r.left+r.width/2,oy=r.top+r.height/2;
- stage.style.transformOrigin=`${ox}px ${oy+scrollY}px`;
- const s=Math.min(3,to.height/r.height);
- stage.animate([{transform:'none',opacity:1,filter:'blur(0)'},{transform:`scale(${s})`,opacity:0,filter:'blur(6px)'}],{duration:D,easing:E,fill:'forwards'});
- view.animate([{opacity:0},{opacity:0,offset:.35},{opacity:1}],{duration:D,easing:'ease-out'});
- await fly(r,to,t,false);
- big.style.visibility='';t.style.visibility='';view.classList.add('ready');busy=false;
+ const t=thumb(i);
+ room.style.overflow='hidden';
+ if(!anim){t.scrollIntoView({inline:'center',block:'nearest'});await camTo(i,0);chrome(0)}
+ else{chrome(0);await camTo(i,ZOOM)}          // 1. slow camera zoom into the painting
+ const zr=t.getBoundingClientRect();
+ fill(i);view.classList.remove('ready');view.classList.add('on');view.scrollTop=0;
+ if(!big.complete)await new Promise(ok=>{big.onload=big.onerror=ok});
+ if(anim&&FLY){                                 // 2. the painting settles into its page
+  const to=big.getBoundingClientRect();
+  big.style.visibility='hidden';t.style.visibility='hidden';
+  fade(view,1,FLY*.8);
+  await fly(zr,to,t);
+  big.style.visibility='';t.style.visibility='';
+ }
+ view.getAnimations().forEach(a=>a.cancel());
+ view.classList.add('ready');busy=false;
 }
 async function close(){
  if(busy||cur<0)return;busy=true;
- const a=P[cur],t=thumb(a.id);
- document.body.style.overflow='';
- const done=()=>{stage.getAnimations().forEach(x=>x.cancel());view.classList.remove('on','ready');document.title='גלריית ציורים';cur=-1;busy=false};
- if(!D){done();return}
- view.scrollTop=0;
- const from=big.getBoundingClientRect();
- stage.getAnimations().forEach(x=>x.cancel());
- t.scrollIntoView({block:'nearest'});
- const r=t.getBoundingClientRect(),s=Math.min(3,from.height/r.height);
- stage.style.transformOrigin=`${r.left+r.width/2}px ${r.top+r.height/2+scrollY}px`;
- t.style.visibility='hidden';big.style.visibility='hidden';
- stage.animate([{transform:`scale(${s})`,opacity:0,filter:'blur(6px)'},{transform:'none',opacity:1,filter:'blur(0)'}],{duration:D,easing:E,fill:'forwards'});
- view.animate([{opacity:1},{opacity:0}],{duration:D*.45,easing:'ease-in',fill:'forwards'}).finished.then(a=>a.cancel());
- await fly(from,r,big,true);
- t.style.visibility='';big.style.visibility='';done();
+ const t=thumb(cur);
+ view.classList.remove('ready');view.scrollTop=0;frame.classList.remove('z');
+ const from=big.getBoundingClientRect(),zr=t.getBoundingClientRect();
+ if(FLY){
+  big.style.visibility='hidden';t.style.visibility='hidden';
+  fade(view,0,FLY*.8);
+  await fly(from,zr,big);
+  t.style.visibility='';big.style.visibility='';
+ }
+ view.classList.remove('on');view.getAnimations().forEach(a=>a.cancel());
+ document.title='גלריית ציורים';cur=-1;
+ chrome(1);
+ if(camAnim&&ZOOM){camAnim.updatePlaybackRate(-1.35);camAnim.play();await camAnim.finished}
+ camAnim?.cancel();camAnim=null;room.style.overflow='';busy=false;
 }
 async function step(d){
- if(busy||cur<0)return;
+ if(busy||cur<0)return;busy=true;
  const i=(cur+d+P.length)%P.length;
- if(D)await big.animate([{opacity:1,transform:'none'},{opacity:0,transform:`translateX(${d*30}px)`}],{duration:220}).finished;
- view.classList.remove('ready');fill(i);history.replaceState(null,'','#'+P[i].id);
- if(D)big.animate([{opacity:0,transform:`translateX(${-d*30}px)`},{opacity:1,transform:'none'}],{duration:320,easing:'ease-out'});
- requestAnimationFrame(()=>view.classList.add('ready'));
+ if(!RM)await big.animate([{opacity:1,transform:'none'},{opacity:0,transform:`translateX(${d*30}px)`}],{duration:220,fill:'forwards'}).finished;
+ view.classList.remove('ready');
+ camAnim?.cancel();thumb(i).scrollIntoView({inline:'center',block:'nearest'});await camTo(i,0);
+ fill(i);history.replaceState(null,'','#'+P[i].id);
+ big.getAnimations().forEach(a=>a.cancel());
+ if(!RM)big.animate([{opacity:0,transform:`translateX(${-d*30}px)`},{opacity:1,transform:'none'}],{duration:320,easing:'ease-out'});
+ requestAnimationFrame(()=>view.classList.add('ready'));busy=false;
 }
 
-function route(anim=true){
+function route(anim){
  const i=P.findIndex(a=>'#'+a.id===location.hash);
- if(i>=0&&cur<0)open(i,anim);
- else if(i>=0&&i!==cur)fill(i);
- else if(i<0&&cur>=0)close();
+ if(i>=0&&cur<0)open(i,anim);else if(i<0&&cur>=0)close();
 }
-wall.addEventListener('click',e=>{const b=e.target.closest('.art');if(b&&!busy)location.hash=b.dataset.id});
+hang.addEventListener('click',e=>{const b=e.target.closest('.art');if(b&&!busy&&cur<0)location.hash=b.dataset.id});
 $('back').onclick=()=>{location.hash=''};
 $('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
-frame.onclick=e=>{
- const z=frame.classList.toggle('z');
- if(z){const r=frame.getBoundingClientRect();big.style.transformOrigin=`${(e.clientX-r.left)/r.width*100}% ${(e.clientY-r.top)/r.height*100}%`}
-};
-frame.onmousemove=e=>{if(!frame.classList.contains('z'))return;const r=frame.getBoundingClientRect();big.style.transformOrigin=`${(e.clientX-r.left)/r.width*100}% ${(e.clientY-r.top)/r.height*100}%`};
+const lens=e=>{const r=frame.getBoundingClientRect();big.style.transformOrigin=`${(e.clientX-r.left)/r.width*100}% ${(e.clientY-r.top)/r.height*100}%`};
+frame.onclick=e=>{if(frame.classList.toggle('z'))lens(e)};
+frame.onmousemove=e=>{if(frame.classList.contains('z'))lens(e)};
 addEventListener('keydown',e=>{
  if(cur<0||$('dlg').open)return;
  if(e.key==='Escape')location.hash='';
  if(e.key==='ArrowLeft')step(1);if(e.key==='ArrowRight')step(-1);
 });
 addEventListener('hashchange',()=>route(true));
+addEventListener('resize',()=>{if(cur>=0&&!busy)camTo(cur,0)});
 
 const dlg=$('dlg');
-function ask(kind){
+function ask(buy){
  const a=P[cur];
- $('dtitle').textContent=kind?`רכישת "${a.t}"`:`שאלה על "${a.t}"`;
+ $('dtitle').textContent=buy?`רכישת "${a.t}"`:`שאלה על "${a.t}"`;
  $('dsub').textContent=`${a.size} · ${ils(a.p)}`;
- $('fmsg').value=kind?'אשמח לרכוש את הציור.':'';$('done').innerHTML='';
+ $('fmsg').value=buy?'אשמח לרכוש את הציור.':'';$('done').innerHTML='';
  try{dlg.showModal()}catch{dlg.setAttribute('open','')}
 }
 $('buy').onclick=()=>ask(1);$('ask').onclick=()=>ask(0);
 $('cancel').onclick=()=>dlg.close();
 $('form').addEventListener('submit',e=>{
  e.preventDefault();
- $('done').innerHTML='<div class="ok">הפרטים נקלטו בדף הזה בלבד. כדי שפניות יגיעו אליך באמת, יש לחבר את הטופס לוואטסאפ, למייל או לחנות.</div>';
+ $('done').innerHTML='<div class="ok">הפרטים נקלטו בדף הזה בלבד. כדי שפניות יגיעו באמת, יש לחבר את הטופס לוואטסאפ, למייל או לחנות.</div>';
 });
 
-route(false);
+addEventListener('load',()=>route(false));
 }
 </script>
 </body>
